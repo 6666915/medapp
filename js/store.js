@@ -4,7 +4,7 @@ const REGEN_MS = 30 * 60 * 1000;
 export const META_XP = 50;
 
 export const NIVELES = [
-  { xp: 0, nombre: 'Estudiante de 1.er año', outfit: 'estudiante' },
+  { xp: 0, nombre: 'Primer año', outfit: 'estudiante' },
   { xp: 100, nombre: 'Estudiante', outfit: 'estudiante' },
   { xp: 250, nombre: 'Estudiante clínico', outfit: 'estudiante' },
   { xp: 500, nombre: 'Interno', outfit: 'interno' },

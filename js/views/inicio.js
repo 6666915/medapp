@@ -1,6 +1,6 @@
 import * as store from '../store.js';
 import * as nav from '../nav.js';
-import { h, esc, ico, llamaSVG, hoja, confeti, xpPop } from '../ui.js';
+import { h, esc, ico, llamaSVG, hoja, confeti, xpPop, toast, mmss } from '../ui.js';
 import { sistemas, todosLosCasos, barajar, rng } from '../content.js';
 import { miMascota, animoMascota, procesarEventos } from './comun.js';
 import { vistaQuiz, preguntasRepaso } from './quiz.js';
@@ -78,7 +78,7 @@ export function vistaInicio() {
         <div class="sub">${saludo()}${s.perfil?.nombre ? ', ' + esc(s.perfil.nombre) : ''}</div>
         <div class="fila" style="gap:8px">
           <button class="pill" data-racha style="color:#FDBA74" aria-label="Racha de ${s.racha} días">${llamaSVG(s.racha, metaHoy, 22)}${s.racha}</button>
-          <div class="pill" style="color:#FDA4AF" aria-label="${s.vidas} vidas"><span style="color:#FB7185">${ico('corazon', { fill: true, size: 20 })}</span>${s.vidas}</div>
+          <button class="pill" data-vidas style="color:#FDA4AF" aria-label="${s.vidas} vidas"><span style="color:#FB7185">${ico('corazon', { fill: true, size: 20 })}</span>${s.vidas}</button>
         </div>
       </div>
       <h1 class="titulo-grande">Med<em>App</em></h1>
@@ -128,6 +128,10 @@ export function vistaInicio() {
     cont.querySelector('[data-reto]').addEventListener('click', abrirReto);
     cont.querySelector('[data-instalar]')?.addEventListener('click', instrucciones);
     cont.querySelector('[data-racha]').addEventListener('click', () => nav.cambiarTab('racha'));
+    cont.querySelector('[data-vidas]').addEventListener('click', () => {
+      const ms = store.siguienteVidaMs();
+      toast(ms ? `❤️ ${store.estado().vidas}/${store.VIDAS} · siguiente vida en ${mmss(ms)}` : `❤️ Vidas llenas (${store.estado().vidas}). Se usan en el reto y el simulacro.`);
+    });
     cont.querySelector('[data-cofre]')?.addEventListener('click', (e) => {
       abrirCofre(e.currentTarget);
       pintar();

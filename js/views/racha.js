@@ -2,7 +2,7 @@ import * as store from '../store.js';
 import { h, esc, ico, llamaSVG, etapaLlama } from '../ui.js';
 
 const ETAPAS = [
-  { r: 0, hecha: false, t: 'Apagándose', d: 'No cumples la meta' },
+  { r: 0, hecha: false, t: 'Apagada', d: 'Sin meta hoy' },
   { r: 1, hecha: true, t: '1 – 6 días', d: 'Llamita' },
   { r: 7, hecha: true, t: '7 – 29 días', d: 'Con chispas' },
   { r: 30, hecha: true, t: '30 – 99', d: 'Llama azul' },
