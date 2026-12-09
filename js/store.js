@@ -204,7 +204,12 @@ export function abrirCofre() {
   else if (r < 0.9) premio = { tipo: 'comodin', c: 'saltar' };
   else premio = { tipo: 'vida' };
   if (premio.tipo === 'comodin') s.comodines[premio.c] = (s.comodines[premio.c] || 0) + 1;
-  if (premio.tipo === 'vida') s.vidas = Math.min(VIDAS_MAX + 1, s.vidas + 1);
+  if (premio.tipo === 'vida') {
+    if (s.vidas >= VIDAS_MAX) {
+      premio = { tipo: 'comodin', c: 'pista' };
+      s.comodines.pista++;
+    } else s.vidas++;
+  }
   logro('cofre');
   guardar();
   if (premio.tipo === 'xp') sumarXP(premio.n);

@@ -2,6 +2,7 @@ import * as store from '../store.js';
 import { h, esc, ico, hoja, toast } from '../ui.js';
 import { mascota, MASCOTAS } from '../mascota.js';
 import { miMascota } from './comun.js';
+import { instrucciones } from './inicio.js';
 
 export function vistaPerfil() {
   const el = h('<div class="vista"><div class="contenido"></div></div>');
@@ -66,14 +67,7 @@ export function vistaPerfil() {
         pintar();
       });
     }
-    if (a === 'instalar') {
-      const sh = hoja(`<h2>📲 Instálala como app</h2>
-        <div class="exp"><b>iPhone (Safari):</b> toca el botón Compartir <span style="font-size:18px">⎋</span> → <b>Agregar a pantalla de inicio</b> → Agregar.<br><br>
-        <b>Android (Chrome):</b> menú <b>⋮</b> → <b>Instalar app</b> (o "Agregar a pantalla principal").<br><br>
-        Se abre en pantalla completa, como app normal, y funciona sin internet.</div>
-        <button class="btn" data-x>Entendido</button>`);
-      sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
-    }
+    if (a === 'instalar') instrucciones();
     if (a === 'acerca') {
       const sh = hoja(`<h2>MedApp</h2><div class="exp">App de estudio para medicina: casos clínicos, juegos, flashcards y mnemotecnias.<br><br>
         El contenido está revisado con guías actuales (BTS, KDIGO, ESC, ACC/AHA, IDSA, entre otras), pero es material de estudio: no sustituye tus clases, guías oficiales ni el criterio médico.<br><br>

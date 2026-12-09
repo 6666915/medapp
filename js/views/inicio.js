@@ -109,12 +109,18 @@ export function vistaInicio() {
         <span style="flex:1"><b style="display:block;font-size:17px;font-weight:900">Repaso de errores</b><small class="sub" style="font-size:13px">${s.errores.length} ${s.errores.length === 1 ? 'pregunta pendiente' : 'preguntas pendientes'}</small></span>
         ${ico('chev', { cls: 'chev' })}
       </button>` : ''}
+      ${instalable() ? `<button class="card fila" data-instalar style="width:100%;text-align:left;border:2px solid #4C1D95;background:#1E1636">
+        <span style="font-size:30px">📲</span>
+        <span style="flex:1"><b style="display:block;font-size:16px;font-weight:900">Instala MedApp</b><small class="sub" style="font-size:13px">Pantalla completa y sin internet</small></span>
+        ${ico('chev', { cls: 'chev' })}
+      </button>` : ''}
       <div class="seccion">Practica por sistema</div>
       <div class="chips">
         ${lista.map((x) => `<button class="chip" data-sis="${x.id}"><span class="punto" style="background:${x.color}"></span>${esc(x.nombre)}</button>`).join('')}
       </div>`;
 
     cont.querySelector('[data-reto]').addEventListener('click', abrirReto);
+    cont.querySelector('[data-instalar]')?.addEventListener('click', instrucciones);
     cont.querySelector('[data-racha]').addEventListener('click', () => nav.cambiarTab('racha'));
     cont.querySelector('[data-cofre]')?.addEventListener('click', (e) => {
       abrirCofre(e.currentTarget);
@@ -126,6 +132,21 @@ export function vistaInicio() {
 
   pintar();
   return { el, onShow: pintar };
+}
+
+function instalable() {
+  return !(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone);
+}
+
+export function instrucciones() {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const sh = hoja(`<h2>📲 Instala MedApp</h2>
+    <div class="exp">${ios
+      ? '1. Abre esta página en <b>Safari</b>.<br>2. Toca el botón <b>Compartir</b> (el cuadrito con flecha hacia arriba).<br>3. Elige <b>Agregar a pantalla de inicio</b> y luego <b>Agregar</b>.'
+      : '1. Abre esta página en <b>Chrome</b>.<br>2. Toca el menú <b>⋮</b> (arriba a la derecha).<br>3. Elige <b>Instalar app</b> o <b>Agregar a pantalla principal</b>.'}
+    <br><br>Se abre en pantalla completa, como app normal, y funciona sin internet.</div>
+    <button class="btn" data-x>Entendido</button>`);
+  sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
 }
 
 export async function irA(dest) {

@@ -79,7 +79,7 @@
     {
       "id": "neumo-c06",
       "titulo": "Neumonía que se interna",
-      "caso": "Hombre de 70 años con fiebre, tos productiva y consolidación lobar. CURB-65 de 3. Sin factores de riesgo para Pseudomonas ni MRSA. Se decide hospitalizar en piso.",
+      "caso": "Hombre de 70 años con fiebre, tos productiva y consolidación lobar. CURB-65 de 2. Sin factores de riesgo para Pseudomonas ni MRSA. Se decide hospitalizar en piso.",
       "pregunta": "¿Cuál es un esquema empírico adecuado?",
       "opciones": [
         "Amoxicilina oral sola",

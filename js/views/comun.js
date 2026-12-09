@@ -1,5 +1,5 @@
 import * as store from '../store.js';
-import { toast, confeti, esc, vibrar } from '../ui.js';
+import { toast, confeti, esc, vibrar, hoja } from '../ui.js';
 import { mascota } from '../mascota.js';
 
 export function miMascota(estado, size = 140) {
@@ -30,8 +30,14 @@ export function procesarEventos() {
         vibrar([10, 40, 10]);
       } else if (e.tipo === 'nivel') {
         confeti(90);
-        toast(`<span style="font-size:26px">🎓</span><span>¡Subiste de nivel!<br><b style="color:#FDE047">${esc(e.nivel.nombre)}</b></span>`, 3000);
         vibrar([20, 50, 20, 50, 40]);
+        const sh = hoja(`<div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+          ${miMascota('fiesta', 150)}
+          <div class="sub">¡Subiste al nivel ${e.nivel.num}!</div>
+          <h2 style="justify-content:center;font-size:26px;color:#FDE047">${esc(e.nivel.nombre)}</h2>
+          <div class="exp">${ROPA[e.nivel.outfit] || ''}</div></div>
+          <button class="btn" data-x>¡Vamos!</button>`);
+        sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
       } else if (e.tipo === 'meta') {
         confeti(50);
         toast(`<span style="font-size:26px">🔥</span><span>¡Meta diaria cumplida!<br><b style="color:#FDBA74">Racha: ${e.racha} ${e.racha === 1 ? 'día' : 'días'}</b></span>`, 2800);
@@ -40,5 +46,12 @@ export function procesarEventos() {
     t += 1400;
   }
 }
+
+const ROPA = {
+  estudiante: 'Tu compañero estrena sus lentes de desvelado 🤓',
+  interno: 'Ya trae gorro quirúrgico, cubrebocas y gafete del hospital 🏥',
+  residente: 'Ahora usa bata blanca, gorro de quirófano y estetoscopio 🩺',
+  adscrito: 'Espejo frontal, bata bordada y estetoscopio dorado. ¡Eres leyenda! 👑'
+};
 
 export const LETRAS = ['A', 'B', 'C', 'D', 'E'];

@@ -53,7 +53,7 @@ export function vistaFlash({ sistema: sistemaId = null, filtro = 'todas' } = {})
         <button class="btn sec" data-otra>${ico('repaso', { size: 20 })}Repasar</button>
         <button class="btn" data-sabe>${ico('check', { size: 20, sw: 3 })}Me la sé</button>
       </div>
-      <div class="puntos">${lista.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).slice(Math.max(0, i - 6), i + 7).join('')}</div>`;
+      <div class="puntos">${lista.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).slice(Math.max(0, Math.min(i - 3, lista.length - 7)), Math.max(0, Math.min(i - 3, lista.length - 7)) + 7).join('')}</div>`;
     enlazarSeg();
     const carta = cont.querySelector('[data-carta]');
     carta.addEventListener('click', () => {
