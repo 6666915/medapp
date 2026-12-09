@@ -23,6 +23,7 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
   const vidasEl = el.querySelector('[data-vidas]');
   let i = 0, aciertos = 0, combo = 0, mejorCombo = 0, xpGanada = 0, saltadas = 0;
   let enPausa = false;
+  let usados = new Set();
   const lista = preguntas.slice();
 
   function pintarVidas(golpe) {
@@ -40,6 +41,7 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
     const s = nombresSistema[q.sistema];
     const orden = barajar(q.opciones.map((t, k) => ({ t, k })));
     const com = store.estado().comodines;
+    usados = new Set();
     cont.innerHTML = `
       <div class="juego-top">
         <div class="barra"><i style="width:${(i / lista.length) * 100}%;animation:none"></i></div>
@@ -66,7 +68,8 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
   }
 
   function usar(q, c) {
-    if (!store.usarComodin(c)) return;
+    if (usados.has(c) || !store.usarComodin(c)) return;
+    usados.add(c);
     vibrar();
     if (c === 'mitad') {
       const malas = [...cont.querySelectorAll('.opcion')].filter((b) => +b.dataset.k !== q.correcta);
@@ -82,7 +85,7 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
     cont.querySelectorAll('.comodin').forEach((b) => {
       const n = store.estado().comodines[b.dataset.c];
       b.querySelector('.n').textContent = '×' + n;
-      b.disabled = !n || b.dataset.c === c;
+      b.disabled = !n || usados.has(b.dataset.c);
     });
   }
 
