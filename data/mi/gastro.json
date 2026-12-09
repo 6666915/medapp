@@ -117,7 +117,12 @@
         "Bajo la ceruloplasmina.",
         "Dejo un anillo de Kayser-Fleischer en tu córnea."
       ],
-      "opciones": ["Hemocromatosis", "Enfermedad de Wilson", "Hepatitis autoinmune", "Déficit de alfa-1 antitripsina"]
+      "opciones": [
+        "Hemocromatosis",
+        "Enfermedad de Wilson",
+        "Hepatitis autoinmune",
+        "Déficit de alfa-1 antitripsina"
+      ]
     },
     {
       "id": "gastro-q02",
@@ -128,7 +133,12 @@
         "Mi saturación de transferrina es mayor a 45 %.",
         "Me quitan con flebotomías."
       ],
-      "opciones": ["Hemocromatosis hereditaria", "Enfermedad de Wilson", "Porfiria", "Talasemia"]
+      "opciones": [
+        "Hemocromatosis hereditaria",
+        "Enfermedad de Wilson",
+        "Porfiria",
+        "Talasemia"
+      ]
     },
     {
       "id": "gastro-q03",
@@ -139,7 +149,12 @@
         "Si agregas confusión e hipotensión, soy la péntada de Reynolds.",
         "Me tratas con antibiótico y CPRE."
       ],
-      "opciones": ["Colecistitis", "Colangitis aguda", "Pancreatitis", "Hepatitis viral"]
+      "opciones": [
+        "Colecistitis",
+        "Colangitis aguda",
+        "Pancreatitis",
+        "Hepatitis viral"
+      ]
     }
   ],
   "flashcards": [

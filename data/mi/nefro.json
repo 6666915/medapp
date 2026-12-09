@@ -75,6 +75,21 @@
       "correcta": 1,
       "pista": "Fíjate en el tiempo desde la faringitis.",
       "explicacion": "GN postestreptocócica: síndrome nefrítico 1–3 semanas después de faringitis (3–6 semanas tras impétigo), con C3 bajo que se normaliza en 6–8 semanas. La nefropatía por IgA da hematuria a los pocos días de la infección (sinfaringítica) y con complemento normal."
+    },
+    {
+      "id": "nefro-c06",
+      "titulo": "Tres meses después",
+      "caso": "Hombre de 60 años con diabetes e hipertensión. Su tasa de filtración glomerular estimada ha sido de 48 mL/min/1.73 m² en tres mediciones durante los últimos 5 meses, con albuminuria persistente.",
+      "pregunta": "¿Qué criterio confirma enfermedad renal crónica según KDIGO?",
+      "opciones": [
+        "Cualquier creatinina elevada en una sola medición",
+        "Alteración de la función o estructura renal por más de 3 meses",
+        "TFG menor de 15 mL/min",
+        "Necesidad de diálisis"
+      ],
+      "correcta": 1,
+      "pista": "La palabra clave es 'crónica'.",
+      "explicacion": "KDIGO define ERC como alteración de la estructura o función renal presente por más de 3 meses (p. ej., TFG < 60 mL/min/1.73 m² o albuminuria ≥ 30 mg/g). Este paciente está en G3a (TFG 45–59). La TFG < 15 es G5 (falla renal)."
     }
   ],
   "quiensoy": [
@@ -87,7 +102,12 @@
         "Bajo tu albúmina y subo tu colesterol.",
         "Mi proteinuria es mayor a 3.5 g en 24 h."
       ],
-      "opciones": ["Síndrome nefrítico", "Síndrome nefrótico", "Lesión renal aguda", "Infección urinaria"]
+      "opciones": [
+        "Síndrome nefrítico",
+        "Síndrome nefrótico",
+        "Lesión renal aguda",
+        "Infección urinaria"
+      ]
     },
     {
       "id": "nefro-q02",
@@ -98,7 +118,12 @@
         "En el ECG hago ondas T picudas.",
         "Antes de bajarme, te ponen gluconato de calcio."
       ],
-      "opciones": ["Hipokalemia", "Hipocalcemia", "Hiperkalemia", "Hiponatremia"]
+      "opciones": [
+        "Hipokalemia",
+        "Hipocalcemia",
+        "Hiperkalemia",
+        "Hiponatremia"
+      ]
     },
     {
       "id": "nefro-q03",
@@ -109,7 +134,12 @@
         "Subo la presión y doy edema.",
         "Consumo el C3, pero se recupera en semanas."
       ],
-      "opciones": ["Nefropatía por IgA", "Glomerulonefritis postestreptocócica", "Lupus renal", "Cambios mínimos"]
+      "opciones": [
+        "Nefropatía por IgA",
+        "Glomerulonefritis postestreptocócica",
+        "Lupus renal",
+        "Cambios mínimos"
+      ]
     }
   ],
   "flashcards": [
@@ -142,6 +172,12 @@
       "tipo": "concepto",
       "frente": "GN postestreptocócica vs nefropatía por IgA",
       "reverso": "Postestreptocócica: 1–3 semanas después de la faringitis, C3 bajo.\nIgA: hematuria a los 1–3 días de la infección, complemento normal."
+    },
+    {
+      "id": "nefro-f06",
+      "tipo": "concepto",
+      "frente": "Estadios de ERC por TFG (KDIGO)",
+      "reverso": "G1 ≥ 90 · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · G5 < 15 (mL/min/1.73 m²).\nERC = alteración > 3 meses."
     }
   ]
 }

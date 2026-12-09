@@ -102,7 +102,12 @@
         "Detrás de mí hay una descendente anterior casi cerrada.",
         "Si me haces prueba de esfuerzo, puedes provocar un infarto."
       ],
-      "opciones": ["Brugada", "Síndrome de Wellens", "Pericarditis", "Repolarización precoz"]
+      "opciones": [
+        "Brugada",
+        "Síndrome de Wellens",
+        "Pericarditis",
+        "Repolarización precoz"
+      ]
     },
     {
       "id": "cardio-q02",
@@ -113,7 +118,12 @@
         "Doy un soplo sistólico eyectivo que se va a las carótidas.",
         "Mi pulso es parvus et tardus."
       ],
-      "opciones": ["Insuficiencia mitral", "Estenosis aórtica", "Miocardiopatía hipertrófica", "Insuficiencia aórtica"]
+      "opciones": [
+        "Insuficiencia mitral",
+        "Estenosis aórtica",
+        "Miocardiopatía hipertrófica",
+        "Insuficiencia aórtica"
+      ]
     },
     {
       "id": "cardio-q03",
@@ -124,7 +134,12 @@
         "Me escuchas como un frote.",
         "En el ECG elevo el ST en casi todas las derivaciones y bajo el PR."
       ],
-      "opciones": ["Pericarditis aguda", "IAM anterior", "Disección aórtica", "TEP"]
+      "opciones": [
+        "Pericarditis aguda",
+        "IAM anterior",
+        "Disección aórtica",
+        "TEP"
+      ]
     }
   ],
   "flashcards": [

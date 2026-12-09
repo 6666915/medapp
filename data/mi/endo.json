@@ -105,6 +105,51 @@
       "correcta": 1,
       "pista": "El problema está en el receptor de GH.",
       "explicacion": "Síndrome de Laron: resistencia a la GH por defecto en su receptor → GH alta, IGF-1 baja. Dar GH no sirve; el tratamiento es IGF-1 recombinante (mecasermina)."
+    },
+    {
+      "id": "endo-c08",
+      "titulo": "Piedras, huesos y quejidos",
+      "caso": "Mujer de 58 años con litiasis renal recurrente, osteoporosis y estreñimiento. Calcio sérico 11.6 mg/dL, PTH elevada, fósforo bajo.",
+      "pregunta": "¿Cuál es el tratamiento definitivo?",
+      "opciones": [
+        "Paratiroidectomía",
+        "Levotiroxina",
+        "Bisfosfonatos de por vida sin cirugía",
+        "Suplementar calcio y vitamina D"
+      ],
+      "correcta": 0,
+      "pista": "Calcio alto con PTH alta: el problema está en la glándula.",
+      "explicacion": "Hiperparatiroidismo primario (casi siempre un adenoma paratiroideo): hipercalcemia con PTH elevada o inapropiadamente normal y fósforo bajo. Si es sintomático (litiasis, osteoporosis) el tratamiento definitivo es la paratiroidectomía. Suplementar calcio estaría contraindicado."
+    },
+    {
+      "id": "endo-c09",
+      "titulo": "Todo bajito",
+      "caso": "Hombre de 52 años con cefalea crónica, hemianopsia bitemporal, disminución de la libido, fatiga e hipotensión. Laboratorio: cortisol, T4 libre y testosterona bajos con TSH, ACTH y LH inapropiadamente normales/bajas.",
+      "pregunta": "¿Cuál es la causa más frecuente de este cuadro en adultos?",
+      "opciones": [
+        "Síndrome de Sheehan",
+        "Adenoma hipofisario",
+        "Traumatismo craneoencefálico",
+        "Craneofaringioma"
+      ],
+      "correcta": 1,
+      "pista": "La hemianopsia bitemporal habla de algo que comprime el quiasma.",
+      "explicacion": "Panhipopituitarismo: en adultos la causa más frecuente es el adenoma hipofisario (macroadenoma) que comprime la hipófisis normal y el quiasma óptico (hemianopsia bitemporal). Sheehan es posparto y el craneofaringioma es más típico de niños."
+    },
+    {
+      "id": "endo-c10",
+      "titulo": "Frío y cansancio",
+      "caso": "Mujer de 45 años con fatiga, intolerancia al frío, estreñimiento, piel seca y aumento de peso. TSH 18 mUI/L, T4 libre baja. Anticuerpos anti-TPO positivos.",
+      "pregunta": "¿Cuál es el tratamiento?",
+      "opciones": [
+        "Metimazol",
+        "Levotiroxina",
+        "Yodo radiactivo",
+        "Propranolol"
+      ],
+      "correcta": 1,
+      "pista": "TSH alta + T4 libre baja.",
+      "explicacion": "Hipotiroidismo primario por tiroiditis de Hashimoto (anti-TPO positivos): TSH alta con T4 libre baja. Cursa con aumento de peso, frío, estreñimiento y piel seca. Tratamiento: levotiroxina, ajustando la dosis según la TSH."
     }
   ],
   "quiensoy": [
@@ -117,7 +162,12 @@
         "Dejo estrías violáceas anchas.",
         "Me buscas con cortisol libre urinario o supresión con dexametasona."
       ],
-      "opciones": ["Enfermedad de Addison", "Síndrome de Cushing", "Hipotiroidismo", "Acromegalia"]
+      "opciones": [
+        "Enfermedad de Addison",
+        "Síndrome de Cushing",
+        "Hipotiroidismo",
+        "Acromegalia"
+      ]
     },
     {
       "id": "endo-q02",
@@ -128,7 +178,12 @@
         "Bajo el sodio y subo el potasio.",
         "Me tratan con hidrocortisona y fludrocortisona."
       ],
-      "opciones": ["Feocromocitoma", "Hiperaldosteronismo", "Enfermedad de Addison", "Síndrome de Cushing"]
+      "opciones": [
+        "Feocromocitoma",
+        "Hiperaldosteronismo",
+        "Enfermedad de Addison",
+        "Síndrome de Cushing"
+      ]
     },
     {
       "id": "endo-q03",
@@ -139,7 +194,12 @@
         "Me tamizas con IGF-1.",
         "La glucosa no logra suprimir mi GH."
       ],
-      "opciones": ["Gigantismo constitucional", "Síndrome de Laron", "Acromegalia", "Prolactinoma"]
+      "opciones": [
+        "Gigantismo constitucional",
+        "Síndrome de Laron",
+        "Acromegalia",
+        "Prolactinoma"
+      ]
     }
   ],
   "flashcards": [
@@ -178,6 +238,12 @@
       "tipo": "concepto",
       "frente": "Nódulo tiroideo: ¿BAAF o gammagrama?",
       "reverso": "TSH normal/alta + nódulo sospechoso → BAAF.\nTSH baja → gammagrama (nódulo caliente casi nunca es maligno)."
+    },
+    {
+      "id": "endo-f07",
+      "tipo": "concepto",
+      "frente": "Hipo vs hipertiroidismo: el peso",
+      "reverso": "Hipotiroidismo: ↑ peso, frío, estreñimiento, bradicardia.\nHipertiroidismo: ↓ peso, calor, diarrea, taquicardia."
     }
   ]
 }

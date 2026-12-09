@@ -102,7 +102,12 @@
         "Me gusta vivir en los vértices pulmonares y hacer cavernas.",
         "Me encuentras con baciloscopia: soy ácido-alcohol resistente."
       ],
-      "opciones": ["Neumonía neumocócica", "Tuberculosis pulmonar", "Sarcoidosis", "Cáncer pulmonar"]
+      "opciones": [
+        "Neumonía neumocócica",
+        "Tuberculosis pulmonar",
+        "Sarcoidosis",
+        "Cáncer pulmonar"
+      ]
     },
     {
       "id": "neumo-q02",
@@ -113,7 +118,12 @@
         "Wells me calcula la probabilidad.",
         "Me confirmas con angioTAC; si el dímero D sale negativo, me descartas."
       ],
-      "opciones": ["Neumotórax", "Infarto agudo", "Tromboembolia pulmonar", "Crisis asmática"]
+      "opciones": [
+        "Neumotórax",
+        "Infarto agudo",
+        "Tromboembolia pulmonar",
+        "Crisis asmática"
+      ]
     },
     {
       "id": "neumo-q03",
@@ -124,7 +134,12 @@
         "La fibrosis quística y las infecciones previas me causan.",
         "En la TACAR me ves como anillo de sello."
       ],
-      "opciones": ["EPOC", "Bronquiectasias", "Asma", "Fibrosis pulmonar"]
+      "opciones": [
+        "EPOC",
+        "Bronquiectasias",
+        "Asma",
+        "Fibrosis pulmonar"
+      ]
     }
   ],
   "flashcards": [
