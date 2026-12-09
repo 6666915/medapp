@@ -9,10 +9,12 @@ import { vistaPerfil } from './views/perfil.js';
 
 installDefs();
 
+const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
 function ajustarAlto() {
   const app = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   const vertical = window.innerHeight >= window.innerWidth;
-  const alto = app && vertical ? Math.max(window.innerHeight, screen.height) : window.innerHeight;
+  const alto = IOS && app && vertical ? Math.max(window.innerHeight, screen.height) : window.innerHeight;
   document.documentElement.style.setProperty('--app-h', alto + 'px');
 }
 ajustarAlto();
@@ -46,5 +48,13 @@ document.addEventListener('visibilitychange', () => {
 });
 
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
+  const habiaVersion = !!navigator.serviceWorker.controller;
+  let recargado = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (habiaVersion && !recargado) {
+      recargado = true;
+      location.reload();
+    }
+  });
+  navigator.serviceWorker.register('sw.js').then((r) => r.update()).catch(() => {});
 }

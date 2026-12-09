@@ -7,6 +7,8 @@ let saltarAnim = false;
 let ocupado = false;
 
 const DUR = 380;
+const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const HIST = !IOS;
 
 function crearPantalla(vista, args, esRaiz) {
   const el = document.createElement('section');
@@ -47,9 +49,11 @@ export function cambiarTab(nombre, forzar) {
       pila.splice(1).forEach((p) => p.remove());
       pila[0].classList.remove('atras');
       tabbar().classList.remove('oculta');
-      saltarAnim = true;
-      history.go(-n);
-      setTimeout(() => (saltarAnim = false), 50);
+      if (HIST) {
+        saltarAnim = true;
+        history.go(-n);
+        setTimeout(() => (saltarAnim = false), 50);
+      }
     }
     pila[0]?._vista?.onShow?.();
     pila[0]?.querySelector('.contenido')?.scrollTo({ top: 0, behavior: 'smooth' });
@@ -57,7 +61,7 @@ export function cambiarTab(nombre, forzar) {
   }
   const extra = pila.length - 1;
   pila.splice(0).forEach((p) => p.remove());
-  if (extra > 0) {
+  if (extra > 0 && HIST) {
     saltarAnim = true;
     history.go(-extra);
     setTimeout(() => (saltarAnim = false), 50);
@@ -77,7 +81,7 @@ export function abrir(vista, ...args) {
   const prev = pila[pila.length - 1];
   stackEl().appendChild(el);
   pila.push(el);
-  history.pushState({ n: pila.length }, '');
+  if (HIST) history.pushState({ n: pila.length }, '');
   tabbar().classList.add('oculta');
   ocupado = true;
   el.classList.add('entrando');
@@ -95,7 +99,8 @@ export function abrir(vista, ...args) {
 
 export function atras() {
   if (pila.length <= 1 || ocupado) return;
-  history.back();
+  if (HIST) history.back();
+  else pop();
 }
 
 function pop() {

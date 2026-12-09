@@ -1,4 +1,4 @@
-const VERSION = 'medapp-v1.0.5';
+const VERSION = 'medapp-v1.0.6';
 const ARCHIVOS = [
   './',
   'index.html',
@@ -32,7 +32,7 @@ const ARCHIVOS = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ARCHIVOS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
