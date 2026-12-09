@@ -1,0 +1,168 @@
+{
+  "id": "cardio",
+  "casos": [
+    {
+      "id": "cardio-c01",
+      "titulo": "Dolor que aprieta",
+      "caso": "Hombre de 56 años, diabético, con dolor opresivo retroesternal de 2 horas de evolución, irradiado a brazo izquierdo, con diaforesis. ECG: elevación del ST de V1 a V4. Llega a un hospital con sala de hemodinamia disponible las 24 h.",
+      "pregunta": "¿Cuál es la estrategia de reperfusión de elección?",
+      "opciones": [
+        "Fibrinólisis y alta en 24 h",
+        "Angioplastia primaria (puerta-balón ≤ 90 min)",
+        "Prueba de esfuerzo urgente",
+        "Solo antiagregación y observación"
+      ],
+      "correcta": 1,
+      "pista": "Tiene hemodinamia en el mismo hospital.",
+      "explicacion": "En IAMCEST de < 12 h la angioplastia primaria es de elección si se puede hacer a tiempo (puerta-balón ≤ 90 min). Si no hay acceso oportuno a hemodinamia, se da fibrinólisis con meta puerta-aguja ≤ 30 min. La prueba de esfuerzo está contraindicada en un infarto agudo."
+    },
+    {
+      "id": "cardio-c02",
+      "titulo": "Ya no le duele…",
+      "caso": "Hombre de 49 años que acudió por dolor torácico que ya cedió. Troponina levemente elevada. En el ECG sin dolor: ondas T bifásicas en V2–V3, sin ondas Q y sin elevación significativa del ST.",
+      "pregunta": "¿Qué sugiere este patrón y qué arteria está comprometida?",
+      "opciones": [
+        "Pericarditis; ninguna arteria",
+        "Síndrome de Wellens; estenosis crítica proximal de la descendente anterior",
+        "Infarto inferior; coronaria derecha",
+        "Repolarización precoz benigna"
+      ],
+      "correcta": 1,
+      "pista": "Un patrón 'engañoso' que aparece cuando ya no hay dolor.",
+      "explicacion": "Wellens: T bifásicas (tipo A) o profundamente invertidas (tipo B) en V2–V3 en un paciente sin dolor, que indican estenosis crítica proximal de la DA con alto riesgo de infarto anterior extenso. Requiere coronariografía; la prueba de esfuerzo está contraindicada."
+    },
+    {
+      "id": "cardio-c03",
+      "titulo": "Se desmaya al caminar",
+      "caso": "Hombre de 78 años con síncope de esfuerzo y angina. Soplo sistólico eyectivo en foco aórtico irradiado a carótidas, con segundo ruido disminuido y pulso parvus et tardus.",
+      "pregunta": "¿Cuál es la causa más frecuente de esta valvulopatía a su edad?",
+      "opciones": [
+        "Fiebre reumática",
+        "Válvula aórtica bicúspide",
+        "Degenerativa (calcificación)",
+        "Endocarditis"
+      ],
+      "correcta": 2,
+      "pista": "Piensa en la edad: 78 años.",
+      "explicacion": "Estenosis aórtica. En mayores de 70 años la causa más frecuente es degenerativa-calcificada. La bicúspide domina en < 70 años, y la reumática es más común en países en desarrollo y casi siempre se acompaña de afección mitral. La tríada clásica: angina, síncope y disnea."
+    },
+    {
+      "id": "cardio-c04",
+      "titulo": "La FEVI del eco",
+      "caso": "Mujer de 66 años con disnea de medianos esfuerzos y edema de miembros inferiores. Ecocardiograma: FEVI 45 %.",
+      "pregunta": "¿Cómo se clasifica su insuficiencia cardiaca por FEVI?",
+      "opciones": [
+        "IC con FE reducida",
+        "IC con FE levemente reducida",
+        "IC con FE preservada",
+        "IC con FE mejorada"
+      ],
+      "correcta": 1,
+      "pista": "El rango intermedio va de 41 a 49 %.",
+      "explicacion": "Clasificación por FEVI: reducida ≤ 40 %, levemente reducida 41–49 %, preservada ≥ 50 %. 'Mejorada' es cuando una FEVI previa ≤ 40 % sube > 40 % en un control posterior."
+    },
+    {
+      "id": "cardio-c05",
+      "titulo": "MAPA de 24 horas",
+      "caso": "Paciente de 52 años con hipertensión. En el monitoreo ambulatorio (MAPA), la presión arterial nocturna desciende 24 % respecto a la diurna.",
+      "pregunta": "¿Cómo se clasifica este patrón?",
+      "opciones": [
+        "Non-dipper",
+        "Dipper normal",
+        "Dipper extremo",
+        "Riser (inverso)"
+      ],
+      "correcta": 2,
+      "pista": "Normal es 10–20 % de descenso.",
+      "explicacion": "Descenso nocturno: dipper 10–20 %, dipper extremo > 20 %, non-dipper 0–10 % y riser (inverso) cuando la presión nocturna sube. Los patrones non-dipper y riser se asocian a mayor riesgo cardiovascular."
+    },
+    {
+      "id": "cardio-c06",
+      "titulo": "Duele menos inclinado",
+      "caso": "Hombre de 30 años con dolor torácico punzante tras un cuadro viral, que empeora al acostarse y mejora al inclinarse hacia adelante. Frote a la auscultación. ECG: elevación difusa del ST cóncava con descenso del PR.",
+      "pregunta": "¿Cuál es el tratamiento de primera línea?",
+      "opciones": [
+        "Fibrinólisis",
+        "AINE (ibuprofeno o aspirina) + colchicina",
+        "Anticoagulación plena",
+        "Angioplastia primaria"
+      ],
+      "correcta": 1,
+      "pista": "No es un infarto: el ST está elevado en casi todas las derivaciones.",
+      "explicacion": "Pericarditis aguda: dolor pleurítico que mejora al inclinarse, frote pericárdico, ST elevado difuso y PR descendido. Primera línea: AINE o aspirina + colchicina (reduce recurrencias). La fibrinólisis está contraindicada."
+    }
+  ],
+  "quiensoy": [
+    {
+      "id": "cardio-q01",
+      "respuesta": "Síndrome de Wellens",
+      "pistas": [
+        "Aparezco cuando el dolor ya se fue.",
+        "Mi ECG muestra T bifásicas o muy invertidas en V2–V3.",
+        "Detrás de mí hay una descendente anterior casi cerrada.",
+        "Si me haces prueba de esfuerzo, puedes provocar un infarto."
+      ],
+      "opciones": ["Brugada", "Síndrome de Wellens", "Pericarditis", "Repolarización precoz"]
+    },
+    {
+      "id": "cardio-q02",
+      "respuesta": "Estenosis aórtica",
+      "pistas": [
+        "Soy más común en adultos mayores.",
+        "Mi tríada es angina, síncope y disnea.",
+        "Doy un soplo sistólico eyectivo que se va a las carótidas.",
+        "Mi pulso es parvus et tardus."
+      ],
+      "opciones": ["Insuficiencia mitral", "Estenosis aórtica", "Miocardiopatía hipertrófica", "Insuficiencia aórtica"]
+    },
+    {
+      "id": "cardio-q03",
+      "respuesta": "Pericarditis aguda",
+      "pistas": [
+        "Muchas veces llego después de una infección viral.",
+        "Mi dolor mejora si te inclinas hacia adelante.",
+        "Me escuchas como un frote.",
+        "En el ECG elevo el ST en casi todas las derivaciones y bajo el PR."
+      ],
+      "opciones": ["Pericarditis aguda", "IAM anterior", "Disección aórtica", "TEP"]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cardio-f01",
+      "tipo": "concepto",
+      "frente": "Tiempos de reperfusión en IAMCEST",
+      "reverso": "Angioplastia primaria: puerta-balón ≤ 90 min.\nFibrinólisis (si no hay hemodinamia a tiempo): puerta-aguja ≤ 30 min."
+    },
+    {
+      "id": "cardio-f02",
+      "tipo": "concepto",
+      "frente": "Clasificación de IC por FEVI",
+      "reverso": "Reducida ≤ 40 %\nLevemente reducida 41–49 %\nPreservada ≥ 50 %"
+    },
+    {
+      "id": "cardio-f03",
+      "tipo": "mnemotecnia",
+      "frente": "Tríada de Beck (taponamiento)",
+      "reverso": "'Baja, Sube, Calla':\nBaja la presión (hipotensión), Sube la yugular (ingurgitación), se Callan los ruidos (ruidos cardiacos apagados)."
+    },
+    {
+      "id": "cardio-f04",
+      "tipo": "mnemotecnia",
+      "frente": "Estenosis aórtica: síntomas",
+      "reverso": "ASD → Angina, Síncope, Disnea (insuficiencia cardiaca). La disnea es la de peor pronóstico."
+    },
+    {
+      "id": "cardio-f05",
+      "tipo": "concepto",
+      "frente": "Patrones del MAPA (descenso nocturno)",
+      "reverso": "Dipper 10–20 %\nDipper extremo > 20 %\nNon-dipper < 10 %\nRiser: sube de noche"
+    },
+    {
+      "id": "cardio-f06",
+      "tipo": "concepto",
+      "frente": "Estadios de insuficiencia cardiaca (ACC/AHA)",
+      "reverso": "A: en riesgo (sin daño estructural ni síntomas).\nB: pre-IC (daño estructural, sin síntomas).\nC: IC sintomática.\nD: IC avanzada."
+    }
+  ]
+}

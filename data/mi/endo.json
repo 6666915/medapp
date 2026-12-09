@@ -1,0 +1,183 @@
+{
+  "id": "endo",
+  "casos": [
+    {
+      "id": "endo-c01",
+      "titulo": "Ya no le quedan los anillos",
+      "caso": "Hombre de 44 años con crecimiento de manos y pies, prognatismo, separación de dientes y sudoración excesiva. IGF-1 elevado para su edad y sexo.",
+      "pregunta": "¿Qué prueba confirma el diagnóstico?",
+      "opciones": [
+        "GH basal aislada",
+        "Falta de supresión de GH en la curva de tolerancia oral a la glucosa",
+        "Cortisol libre urinario",
+        "Prolactina sérica"
+      ],
+      "correcta": 1,
+      "pista": "Normalmente la glucosa suprime la GH.",
+      "explicacion": "Acromegalia: el tamizaje es IGF-1 (estable durante el día). Se confirma cuando la GH NO se suprime tras la carga oral de 75 g de glucosa. Después se hace RM de hipófisis para buscar el adenoma."
+    },
+    {
+      "id": "endo-c02",
+      "titulo": "Cara de luna",
+      "caso": "Mujer de 36 años con obesidad central, facies de luna llena, estrías violáceas anchas, debilidad muscular proximal e hipertensión. No toma esteroides.",
+      "pregunta": "¿Cuál de estas NO es una prueba de tamizaje para hipercortisolismo?",
+      "opciones": [
+        "Cortisol libre en orina de 24 h",
+        "Cortisol salival a medianoche",
+        "Supresión con 1 mg de dexametasona nocturna",
+        "ACTH plasmática"
+      ],
+      "correcta": 3,
+      "pista": "Una de estas sirve para saber el ORIGEN, no para confirmar.",
+      "explicacion": "Tamizaje de Cushing: cortisol libre urinario de 24 h, cortisol salival nocturno y supresión con 1 mg de dexametasona. La ACTH se mide después de confirmar el hipercortisolismo, para saber si es ACTH-dependiente (hipófisis/ectópico) o independiente (suprarrenal)."
+    },
+    {
+      "id": "endo-c03",
+      "titulo": "Bronceado y cansado",
+      "caso": "Mujer de 41 años con fatiga, pérdida de peso, hipotensión ortostática, antojo de sal e hiperpigmentación de pliegues y mucosas. Na⁺ 128 mEq/L, K⁺ 5.9 mEq/L.",
+      "pregunta": "¿Cuál es el tratamiento de mantenimiento?",
+      "opciones": [
+        "Levotiroxina",
+        "Hidrocortisona + fludrocortisona",
+        "Espironolactona",
+        "Solo dieta alta en sal"
+      ],
+      "correcta": 1,
+      "pista": "Le faltan glucocorticoide y mineralocorticoide.",
+      "explicacion": "Insuficiencia suprarrenal primaria (Addison): falta cortisol y aldosterona → hiponatremia, hiperkalemia e hipotensión; la ACTH alta causa la hiperpigmentación. Tratamiento: hidrocortisona (glucocorticoide) + fludrocortisona (mineralocorticoide)."
+    },
+    {
+      "id": "endo-c04",
+      "titulo": "Hormigueo tras la cirugía",
+      "caso": "Mujer de 47 años, 24 h después de una tiroidectomía total, refiere parestesias peribucales. Al percutir delante del trago se contrae la comisura labial; al inflar el baumanómetro aparece espasmo del carpo.",
+      "pregunta": "¿Qué alteración presenta?",
+      "opciones": [
+        "Hipercalcemia",
+        "Hipocalcemia por hipoparatiroidismo posquirúrgico",
+        "Hipokalemia",
+        "Tormenta tiroidea"
+      ],
+      "correcta": 1,
+      "pista": "Signos de Chvostek y Trousseau.",
+      "explicacion": "Chvostek (contracción facial al percutir el nervio facial) y Trousseau (espasmo carpal con el manguito) indican hipocalcemia. Tras tiroidectomía, la causa típica es lesión o retiro de las paratiroides. Si es sintomática se trata con gluconato de calcio IV."
+    },
+    {
+      "id": "endo-c05",
+      "titulo": "Bolita en el cuello",
+      "caso": "Mujer de 39 años con nódulo tiroideo de 2 cm, sólido, hipoecoico y con microcalcificaciones en el ultrasonido. TSH normal.",
+      "pregunta": "¿Cuál es el siguiente paso?",
+      "opciones": [
+        "Gammagrama tiroideo",
+        "Biopsia por aspiración con aguja fina (BAAF)",
+        "Tiroidectomía total inmediata",
+        "Repetir ultrasonido en 5 años"
+      ],
+      "correcta": 1,
+      "pista": "Con TSH normal y datos sospechosos, se necesita citología.",
+      "explicacion": "Nódulo con TSH normal y características sospechosas en el ultrasonido (sólido, hipoecoico, microcalcificaciones) → BAAF. El gammagrama se reserva para TSH baja (buscar nódulo hiperfuncionante)."
+    },
+    {
+      "id": "endo-c06",
+      "titulo": "Calcitonina alta",
+      "caso": "Hombre de 30 años con nódulo tiroideo. Su padre tuvo feocromocitoma. La citología sugiere carcinoma y la calcitonina está muy elevada.",
+      "pregunta": "¿Qué afirmación sobre este tumor es correcta?",
+      "opciones": [
+        "Se origina en células foliculares y responde a yodo radiactivo",
+        "Se origina en células C (parafoliculares), no capta yodo y se asocia a MEN 2",
+        "Es el cáncer de tiroides más frecuente",
+        "Se trata solo con levotiroxina"
+      ],
+      "correcta": 1,
+      "pista": "Calcitonina = células C.",
+      "explicacion": "Carcinoma medular de tiroides: nace de células parafoliculares (C), produce calcitonina (marcador) y ACE, no capta yodo (el I-131 no sirve) y se asocia a MEN 2 (mutación RET). Tratamiento: tiroidectomía total con disección ganglionar."
+    },
+    {
+      "id": "endo-c07",
+      "titulo": "Talla baja con GH alta",
+      "caso": "Niño de 6 años con talla muy baja, frente prominente y facies de muñeca. GH elevada con IGF-1 muy baja, sin respuesta a la administración de GH.",
+      "pregunta": "¿Cuál es el tratamiento?",
+      "opciones": [
+        "Hormona de crecimiento recombinante",
+        "Mecasermina (IGF-1 recombinante)",
+        "Levotiroxina",
+        "Testosterona"
+      ],
+      "correcta": 1,
+      "pista": "El problema está en el receptor de GH.",
+      "explicacion": "Síndrome de Laron: resistencia a la GH por defecto en su receptor → GH alta, IGF-1 baja. Dar GH no sirve; el tratamiento es IGF-1 recombinante (mecasermina)."
+    }
+  ],
+  "quiensoy": [
+    {
+      "id": "endo-q01",
+      "respuesta": "Síndrome de Cushing",
+      "pistas": [
+        "Tengo demasiado de una hormona del estrés.",
+        "Te doy cara de luna y joroba de búfalo.",
+        "Dejo estrías violáceas anchas.",
+        "Me buscas con cortisol libre urinario o supresión con dexametasona."
+      ],
+      "opciones": ["Enfermedad de Addison", "Síndrome de Cushing", "Hipotiroidismo", "Acromegalia"]
+    },
+    {
+      "id": "endo-q02",
+      "respuesta": "Enfermedad de Addison",
+      "pistas": [
+        "Mis glándulas suprarrenales ya no trabajan.",
+        "Te pongo moreno de pliegues y encías.",
+        "Bajo el sodio y subo el potasio.",
+        "Me tratan con hidrocortisona y fludrocortisona."
+      ],
+      "opciones": ["Feocromocitoma", "Hiperaldosteronismo", "Enfermedad de Addison", "Síndrome de Cushing"]
+    },
+    {
+      "id": "endo-q03",
+      "respuesta": "Acromegalia",
+      "pistas": [
+        "Casi siempre me causa un adenoma hipofisario.",
+        "Te crecen las manos, los pies y la mandíbula.",
+        "Me tamizas con IGF-1.",
+        "La glucosa no logra suprimir mi GH."
+      ],
+      "opciones": ["Gigantismo constitucional", "Síndrome de Laron", "Acromegalia", "Prolactinoma"]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "endo-f01",
+      "tipo": "mnemotecnia",
+      "frente": "Chvostek y Trousseau",
+      "reverso": "Chvostek = Cara (percutes el facial → contracción de la comisura).\nTrousseau = Tensiómetro (inflas el manguito → espasmo del carpo).\nAmbos = hipocalcemia."
+    },
+    {
+      "id": "endo-f02",
+      "tipo": "concepto",
+      "frente": "Tamizaje de síndrome de Cushing",
+      "reverso": "• Cortisol libre urinario 24 h\n• Cortisol salival nocturno\n• Supresión con 1 mg de dexametasona\n(La ACTH es para localizar, no para tamizar.)"
+    },
+    {
+      "id": "endo-f03",
+      "tipo": "concepto",
+      "frente": "Acromegalia: tamizaje y confirmación",
+      "reverso": "Tamizaje: IGF-1.\nConfirmación: GH no se suprime tras CTOG de 75 g."
+    },
+    {
+      "id": "endo-f04",
+      "tipo": "mnemotecnia",
+      "frente": "MEN 2A vs MEN 2B",
+      "reverso": "Ambos: carcinoma medular de tiroides + feocromocitoma.\n2A: + hiperparatiroidismo.\n2B: + neuromas mucosos y hábito marfanoide."
+    },
+    {
+      "id": "endo-f05",
+      "tipo": "concepto",
+      "frente": "Addison: laboratorio y tratamiento",
+      "reverso": "Na⁺ ↓, K⁺ ↑, hipoglucemia, ACTH ↑ (hiperpigmentación).\nTratamiento: hidrocortisona + fludrocortisona."
+    },
+    {
+      "id": "endo-f06",
+      "tipo": "concepto",
+      "frente": "Nódulo tiroideo: ¿BAAF o gammagrama?",
+      "reverso": "TSH normal/alta + nódulo sospechoso → BAAF.\nTSH baja → gammagrama (nódulo caliente casi nunca es maligno)."
+    }
+  ]
+}

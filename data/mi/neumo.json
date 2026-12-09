@@ -1,0 +1,168 @@
+{
+  "id": "neumo",
+  "casos": [
+    {
+      "id": "neumo-c01",
+      "titulo": "Derrame que no mejora",
+      "caso": "Hombre de 58 años hospitalizado por neumonía adquirida en la comunidad. Al tercer día persiste con fiebre. La radiografía muestra derrame pleural derecho moderado. Toracocentesis: líquido turbio, pH 7.08, glucosa 35 mg/dL, LDH 1,400 U/L. Gram negativo.",
+      "pregunta": "¿Cuál es la conducta más adecuada?",
+      "opciones": [
+        "Continuar solo con antibiótico y repetir radiografía en 72 h",
+        "Colocar sonda (tubo) de drenaje pleural además del antibiótico",
+        "Pleurodesis química inmediata",
+        "Cambiar el antibiótico y vigilar"
+      ],
+      "correcta": 1,
+      "pista": "Fíjate en el pH del líquido pleural.",
+      "explicacion": "Un pH pleural ≤ 7.2 en un derrame paraneumónico indica derrame complicado y requiere drenaje con sonda pleural además del antibiótico (BTS 2023). La glucosa baja y la LDH alta lo apoyan. La pleurodesis no está indicada en derrames infecciosos."
+    },
+    {
+      "id": "neumo-c02",
+      "titulo": "¿Trasudado o exudado?",
+      "caso": "Mujer de 64 años con derrame pleural izquierdo. Resultados: proteínas pleurales 4.2 g/dL, proteínas séricas 6.0 g/dL; LDH pleural 140 U/L, LDH sérica 280 U/L (límite superior normal sérico 250 U/L).",
+      "pregunta": "Según los criterios de Light, ¿qué hallazgo lo clasifica como exudado?",
+      "opciones": [
+        "LDH pleural mayor a 2/3 del límite superior normal sérico",
+        "Relación LDH pleural/sérica mayor a 0.6",
+        "Relación proteínas pleurales/séricas mayor a 0.5",
+        "Ninguno, es un trasudado"
+      ],
+      "correcta": 2,
+      "pista": "Calcula la relación de proteínas: 4.2 / 6.0.",
+      "explicacion": "Proteínas P/S = 4.2/6.0 = 0.7 (> 0.5): criterio positivo. LDH P/S = 140/280 = 0.5 (no > 0.6) y LDH pleural 140 no supera 2/3 de 250 (≈ 167). Basta un solo criterio de Light positivo para clasificarlo como exudado."
+    },
+    {
+      "id": "neumo-c03",
+      "titulo": "Disnea posoperatoria",
+      "caso": "Mujer de 68 años, 5 días después de una artroplastia de cadera, presenta disnea súbita leve. FC 96 lpm, SatO2 94 %. La probabilidad clínica de TEP se considera baja-intermedia (no alta). Dímero D: 620 ng/mL.",
+      "pregunta": "¿Cómo interpretas el dímero D?",
+      "opciones": [
+        "Positivo: el corte es 500 ng/mL, hay que hacer angioTAC",
+        "Negativo con corte ajustado por edad (68 × 10 = 680 ng/mL)",
+        "No sirve en mayores de 50 años",
+        "Positivo, inicia trombólisis"
+      ],
+      "correcta": 1,
+      "pista": "En mayores de 50 años el corte se ajusta por edad.",
+      "explicacion": "En pacientes > 50 años con probabilidad no alta se usa el corte ajustado: edad × 10 ng/mL. Para 68 años el corte es 680; 620 queda por debajo y permite descartar TEP sin angioTAC. Si la probabilidad clínica fuera alta, se haría la imagen directamente."
+    },
+    {
+      "id": "neumo-c04",
+      "titulo": "Tos con flemas de años",
+      "caso": "Hombre de 45 años con tos productiva diaria con expectoración abundante desde hace 4 años e infecciones respiratorias recurrentes. Crepitantes en bases. Antecedente de tosferina en la infancia.",
+      "pregunta": "¿Cuál es el estudio de elección para confirmar el diagnóstico más probable?",
+      "opciones": [
+        "Radiografía de tórax",
+        "Espirometría",
+        "Broncoscopia",
+        "Tomografía de alta resolución (TACAR)"
+      ],
+      "correcta": 3,
+      "pista": "Sospechas bronquiectasias.",
+      "explicacion": "Las bronquiectasias se confirman con TACAR: bronquio dilatado más grande que la arteria acompañante (signo del anillo de sello), falta de afilamiento y bronquios visibles en la periferia. La radiografía puede ser normal."
+    },
+    {
+      "id": "neumo-c05",
+      "titulo": "Veo los colores raros",
+      "caso": "Paciente de 39 años en la fase intensiva del tratamiento antituberculoso (HRZE) refiere visión borrosa y dificultad para distinguir el rojo del verde.",
+      "pregunta": "¿Qué fármaco es el responsable más probable?",
+      "opciones": [
+        "Isoniazida",
+        "Rifampicina",
+        "Pirazinamida",
+        "Etambutol"
+      ],
+      "correcta": 3,
+      "pista": "E de Etambutol, E de 'Eyes'.",
+      "explicacion": "El etambutol causa neuritis óptica retrobulbar: disminución de agudeza visual y discromatopsia rojo-verde. Se suspende y se vigila la agudeza visual. Isoniazida: neuropatía periférica (dar piridoxina) y hepatitis; rifampicina: secreciones naranjas e inducción enzimática; pirazinamida: hiperuricemia y hepatotoxicidad."
+    },
+    {
+      "id": "neumo-c06",
+      "titulo": "Neumonía que se interna",
+      "caso": "Hombre de 70 años con fiebre, tos productiva y consolidación lobar. CURB-65 de 3. Sin factores de riesgo para Pseudomonas ni MRSA. Se decide hospitalizar en piso.",
+      "pregunta": "¿Cuál es un esquema empírico adecuado?",
+      "opciones": [
+        "Amoxicilina oral sola",
+        "Ceftriaxona + azitromicina",
+        "Vancomicina sola",
+        "Oseltamivir solo"
+      ],
+      "correcta": 1,
+      "pista": "Betalactámico + algo que cubra atípicos.",
+      "explicacion": "En NAC hospitalizada sin riesgo de Pseudomonas/MRSA se usa betalactámico (ceftriaxona) + macrólido (azitromicina), o una fluoroquinolona respiratoria sola (levofloxacino/moxifloxacino). Ambas opciones son válidas en las guías ATS/IDSA."
+    }
+  ],
+  "quiensoy": [
+    {
+      "id": "neumo-q01",
+      "respuesta": "Tuberculosis pulmonar",
+      "pistas": [
+        "Me transmito por gotitas al toser.",
+        "Doy fiebre vespertina, diaforesis nocturna y pérdida de peso.",
+        "Me gusta vivir en los vértices pulmonares y hacer cavernas.",
+        "Me encuentras con baciloscopia: soy ácido-alcohol resistente."
+      ],
+      "opciones": ["Neumonía neumocócica", "Tuberculosis pulmonar", "Sarcoidosis", "Cáncer pulmonar"]
+    },
+    {
+      "id": "neumo-q02",
+      "respuesta": "Tromboembolia pulmonar",
+      "pistas": [
+        "Aparezco de golpe, muchas veces después de una cirugía o inmovilización.",
+        "Causo disnea súbita, taquicardia y dolor pleurítico.",
+        "Wells me calcula la probabilidad.",
+        "Me confirmas con angioTAC; si el dímero D sale negativo, me descartas."
+      ],
+      "opciones": ["Neumotórax", "Infarto agudo", "Tromboembolia pulmonar", "Crisis asmática"]
+    },
+    {
+      "id": "neumo-q03",
+      "respuesta": "Bronquiectasias",
+      "pistas": [
+        "Soy una dilatación permanente.",
+        "Te hago toser con mucha flema todos los días.",
+        "La fibrosis quística y las infecciones previas me causan.",
+        "En la TACAR me ves como anillo de sello."
+      ],
+      "opciones": ["EPOC", "Bronquiectasias", "Asma", "Fibrosis pulmonar"]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "neumo-f01",
+      "tipo": "mnemotecnia",
+      "frente": "Efectos adversos de HRZE",
+      "reverso": "H (Isoniazida): neuropatía periférica → piridoxina; hepatitis.\nR (Rifampicina): orina/lágrimas naranjas, inductor enzimático.\nZ (Pirazinamida): hiperuricemia, hepatotoxicidad.\nE (Etambutol): 'Eyes' → neuritis óptica."
+    },
+    {
+      "id": "neumo-f02",
+      "tipo": "concepto",
+      "frente": "Criterios de Light (exudado si hay ≥ 1)",
+      "reverso": "• Proteínas pleura/suero > 0.5\n• LDH pleura/suero > 0.6\n• LDH pleural > 2/3 del límite superior normal sérico"
+    },
+    {
+      "id": "neumo-f03",
+      "tipo": "concepto",
+      "frente": "Derrame paraneumónico: ¿cuándo drenar?",
+      "reverso": "pH ≤ 7.2, pus franca o Gram/cultivo positivo → sonda pleural (BTS 2023). Glucosa baja apoya."
+    },
+    {
+      "id": "neumo-f04",
+      "tipo": "concepto",
+      "frente": "Dímero D ajustado por edad",
+      "reverso": "En > 50 años con probabilidad no alta: corte = edad × 10 ng/mL. Si es menor → descartas TEP."
+    },
+    {
+      "id": "neumo-f05",
+      "tipo": "mnemotecnia",
+      "frente": "Trasudado vs exudado en una frase",
+      "reverso": "Trasudado = 'se sale por presión' (↑ hidrostática o ↓ oncótica: IC, cirrosis, nefrótico).\nExudado = 'se sale porque la pleura está enferma' (infección, cáncer, TEP)."
+    },
+    {
+      "id": "neumo-f06",
+      "tipo": "concepto",
+      "frente": "Estudio de elección en bronquiectasias",
+      "reverso": "TACAR: bronquio más ancho que su arteria (anillo de sello), sin afilamiento distal."
+    }
+  ]
+}

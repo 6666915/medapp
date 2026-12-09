@@ -1,0 +1,147 @@
+{
+  "id": "nefro",
+  "casos": [
+    {
+      "id": "nefro-c01",
+      "titulo": "La creatinina subió",
+      "caso": "Hombre de 72 años hospitalizado por neumonía. Creatinina basal 1.0 mg/dL; 36 horas después, 1.4 mg/dL. Uresis conservada.",
+      "pregunta": "¿Cumple criterios KDIGO de lesión renal aguda?",
+      "opciones": [
+        "No, la creatinina debe duplicarse",
+        "Sí: aumento ≥ 0.3 mg/dL en 48 h",
+        "No, necesita oliguria",
+        "Solo si la creatinina supera 2.0 mg/dL"
+      ],
+      "correcta": 1,
+      "pista": "Revisa la definición por cambio absoluto en 48 h.",
+      "explicacion": "KDIGO define LRA con cualquiera de: ↑ creatinina ≥ 0.3 mg/dL en 48 h, ↑ ≥ 1.5 veces la basal en 7 días, o uresis < 0.5 mL/kg/h por 6 h. Aquí subió 0.4 mg/dL en 36 h: LRA estadio 1."
+    },
+    {
+      "id": "nefro-c02",
+      "titulo": "Potasio en 7.2",
+      "caso": "Paciente con enfermedad renal crónica que llega con debilidad. K⁺ 7.2 mEq/L. ECG con ondas T picudas y QRS que empieza a ensancharse.",
+      "pregunta": "¿Cuál es el PRIMER fármaco que debes administrar?",
+      "opciones": [
+        "Gluconato de calcio IV",
+        "Furosemida IV",
+        "Resinas de intercambio (patiromer)",
+        "Bicarbonato oral"
+      ],
+      "correcta": 0,
+      "pista": "Primero protege el corazón; luego baja el potasio.",
+      "explicacion": "Con cambios en el ECG, lo primero es estabilizar la membrana miocárdica con gluconato de calcio IV (no baja el K⁺). Después se mete el K⁺ a la célula (insulina + glucosa, salbutamol) y se elimina (diuréticos, resinas o diálisis si es refractaria)."
+    },
+    {
+      "id": "nefro-c03",
+      "titulo": "¿Cuándo dializar?",
+      "caso": "Paciente con lesión renal aguda que, a pesar del tratamiento, presenta acidosis metabólica grave refractaria, edema pulmonar que no responde a diuréticos y alteración del estado de alerta con frote pericárdico.",
+      "pregunta": "En la mnemotecnia AEIOU de diálisis urgente, ¿qué significa la 'I'?",
+      "opciones": [
+        "Insuficiencia cardiaca",
+        "Infección",
+        "Intoxicaciones (dializables)",
+        "Isquemia"
+      ],
+      "correcta": 2,
+      "pista": "Litio, metanol, etilenglicol, salicilatos…",
+      "explicacion": "AEIOU: Acidosis refractaria, Electrolitos (hiperkalemia refractaria), Intoxicaciones por sustancias dializables (litio, metanol, etilenglicol, salicilatos), Overload (sobrecarga de volumen refractaria) y Uremia (encefalopatía, pericarditis)."
+    },
+    {
+      "id": "nefro-c04",
+      "titulo": "Niño hinchado",
+      "caso": "Niño de 4 años con edema palpebral matutino que progresa a anasarca. Proteinuria 4.5 g/24 h, albúmina 1.9 g/dL, colesterol elevado. Sin hematuria ni hipertensión. Complemento normal.",
+      "pregunta": "¿Cuál es la causa más probable y su tratamiento inicial?",
+      "opciones": [
+        "GN postestreptocócica; antibiótico",
+        "Enfermedad de cambios mínimos; corticoesteroides",
+        "Nefropatía por IgA; IECA",
+        "Nefropatía diabética; insulina"
+      ],
+      "correcta": 1,
+      "pista": "Nefrótico puro en un niño pequeño.",
+      "explicacion": "En niños, la causa más común de síndrome nefrótico es la enfermedad de cambios mínimos: proteinuria masiva, hipoalbuminemia, edema e hiperlipidemia, sin hematuria ni HTA. Responde muy bien a prednisona; por eso en niños se trata sin biopsia inicial."
+    },
+    {
+      "id": "nefro-c05",
+      "titulo": "Orina color coca",
+      "caso": "Niño de 8 años, 2 semanas después de una faringoamigdalitis, presenta orina oscura, edema facial e hipertensión. Examen general de orina con cilindros eritrocitarios. C3 disminuido.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Nefropatía por IgA",
+        "Glomerulonefritis postestreptocócica",
+        "Síndrome de Alport",
+        "Enfermedad de cambios mínimos"
+      ],
+      "correcta": 1,
+      "pista": "Fíjate en el tiempo desde la faringitis.",
+      "explicacion": "GN postestreptocócica: síndrome nefrítico 1–3 semanas después de faringitis (3–6 semanas tras impétigo), con C3 bajo que se normaliza en 6–8 semanas. La nefropatía por IgA da hematuria a los pocos días de la infección (sinfaringítica) y con complemento normal."
+    }
+  ],
+  "quiensoy": [
+    {
+      "id": "nefro-q01",
+      "respuesta": "Síndrome nefrótico",
+      "pistas": [
+        "Te hincho los párpados en la mañana.",
+        "Hago orina espumosa.",
+        "Bajo tu albúmina y subo tu colesterol.",
+        "Mi proteinuria es mayor a 3.5 g en 24 h."
+      ],
+      "opciones": ["Síndrome nefrítico", "Síndrome nefrótico", "Lesión renal aguda", "Infección urinaria"]
+    },
+    {
+      "id": "nefro-q02",
+      "respuesta": "Hiperkalemia",
+      "pistas": [
+        "Me ves mucho en enfermedad renal y con IECA o espironolactona.",
+        "Doy debilidad muscular.",
+        "En el ECG hago ondas T picudas.",
+        "Antes de bajarme, te ponen gluconato de calcio."
+      ],
+      "opciones": ["Hipokalemia", "Hipocalcemia", "Hiperkalemia", "Hiponatremia"]
+    },
+    {
+      "id": "nefro-q03",
+      "respuesta": "Glomerulonefritis postestreptocócica",
+      "pistas": [
+        "Llego después de una infección de garganta o de piel.",
+        "Pinto la orina color refresco de cola.",
+        "Subo la presión y doy edema.",
+        "Consumo el C3, pero se recupera en semanas."
+      ],
+      "opciones": ["Nefropatía por IgA", "Glomerulonefritis postestreptocócica", "Lupus renal", "Cambios mínimos"]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "nefro-f01",
+      "tipo": "mnemotecnia",
+      "frente": "AEIOU: diálisis urgente",
+      "reverso": "A: Acidosis refractaria\nE: Electrolitos (hiperkalemia refractaria)\nI: Intoxicaciones dializables\nO: Overload (sobrecarga de volumen)\nU: Uremia (encefalopatía, pericarditis)"
+    },
+    {
+      "id": "nefro-f02",
+      "tipo": "concepto",
+      "frente": "Definición KDIGO de lesión renal aguda",
+      "reverso": "Cualquiera de:\n• ↑ creatinina ≥ 0.3 mg/dL en 48 h\n• ↑ ≥ 1.5 veces la basal en 7 días\n• Uresis < 0.5 mL/kg/h por 6 h"
+    },
+    {
+      "id": "nefro-f03",
+      "tipo": "mnemotecnia",
+      "frente": "Hiperkalemia: orden del tratamiento",
+      "reverso": "'Protege, Mete, Saca':\nProtege el corazón (gluconato de calcio) → Mete el K⁺ a la célula (insulina + glucosa, salbutamol) → Saca el K⁺ (diuréticos, resinas, diálisis)."
+    },
+    {
+      "id": "nefro-f04",
+      "tipo": "concepto",
+      "frente": "Nefrótico vs nefrítico",
+      "reverso": "Nefrótico: proteinuria > 3.5 g/día, hipoalbuminemia, edema, hiperlipidemia.\nNefrítico: hematuria con cilindros eritrocitarios, HTA, oliguria, edema."
+    },
+    {
+      "id": "nefro-f05",
+      "tipo": "concepto",
+      "frente": "GN postestreptocócica vs nefropatía por IgA",
+      "reverso": "Postestreptocócica: 1–3 semanas después de la faringitis, C3 bajo.\nIgA: hematuria a los 1–3 días de la infección, complemento normal."
+    }
+  ]
+}

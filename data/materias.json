@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "materias": [
+    {
+      "id": "mi",
+      "nombre": "Medicina Interna",
+      "sistemas": [
+        { "id": "neumo", "nombre": "Neumología", "corto": "Neumo", "color": "#22D3EE", "icono": "pulmon", "archivo": "data/mi/neumo.json" },
+        { "id": "cardio", "nombre": "Cardiología", "corto": "Cardio", "color": "#FB7185", "icono": "corazon", "archivo": "data/mi/cardio.json" },
+        { "id": "nefro", "nombre": "Nefrología", "corto": "Nefro", "color": "#4ADE80", "icono": "gota", "archivo": "data/mi/nefro.json" },
+        { "id": "gastro", "nombre": "Gastroenterología", "corto": "Gastro", "color": "#FB923C", "icono": "estomago", "archivo": "data/mi/gastro.json" },
+        { "id": "endo", "nombre": "Endocrinología", "corto": "Endocrino", "color": "#A78BFA", "icono": "tubo", "archivo": "data/mi/endo.json" }
+      ]
+    }
+  ]
+}
