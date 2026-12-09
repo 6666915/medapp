@@ -9,6 +9,8 @@ import { vistaPerfil } from './views/perfil.js';
 
 installDefs();
 
+if (/iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) document.documentElement.classList.add('ipad');
+
 function ajustarAlto() {
   document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px');
 }

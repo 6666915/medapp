@@ -332,3 +332,7 @@ h1, h2, h3, p { margin: 0; }
 }
 
 .codigo { font-size: 11px; font-weight: 800; color: #5B6573; letter-spacing: .04em; font-family: ui-monospace, Menlo, monospace; align-self: flex-end; }
+
+/* iPad: los botones de ventana de iPadOS tapan la esquina superior izquierda */
+html.ipad { --sat: max(env(safe-area-inset-top, 0px), 34px); }
+html.ipad .nav-back { padding-left: 6px; }
