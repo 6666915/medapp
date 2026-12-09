@@ -10,6 +10,7 @@ import { vistaFlash } from './flash.js';
 
 function saludo() {
   const hr = new Date().getHours();
+  if (hr < 5) return 'Buenas noches';
   if (hr < 12) return 'Buenos días';
   if (hr < 19) return 'Buenas tardes';
   return 'Buenas noches';

@@ -9,6 +9,16 @@ import { vistaPerfil } from './views/perfil.js';
 
 installDefs();
 
+function ajustarAlto() {
+  const app = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  const vertical = window.innerHeight >= window.innerWidth;
+  const alto = app && vertical ? Math.max(window.innerHeight, screen.height) : window.innerHeight;
+  document.documentElement.style.setProperty('--app-h', alto + 'px');
+}
+ajustarAlto();
+window.addEventListener('resize', ajustarAlto);
+window.addEventListener('orientationchange', () => setTimeout(ajustarAlto, 300));
+
 const TABS = { inicio: vistaInicio, juegos: vistaJuegos, racha: vistaRacha, perfil: vistaPerfil };
 
 function arrancar() {
