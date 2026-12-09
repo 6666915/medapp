@@ -15,30 +15,36 @@ function saludo() {
   return 'Buenas noches';
 }
 
+function sinVidas() {
+  const sh = hoja(`<div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">${miMascota('triste', 100)}<h2>Sin vidas</h2><div class="sub">Este modo usa vidas. Recupera una primero o espera a que se recarguen (1 cada 30 min).</div></div>
+    <button class="btn" data-op="rescate">${ico('repaso')}Repasa un error · +1 ❤️</button>
+    <button class="btn sec" data-op="mini">${ico('diana')}Mini-reto: 3 seguidas · +1 ❤️</button>`);
+  sh.querySelectorAll('[data-op]').forEach((b) => b.addEventListener('click', async () => {
+    sh.cerrar();
+    if (b.dataset.op === 'rescate') {
+      const qs = await preguntasRepaso();
+      nav.abrir(vistaQuiz, { titulo: 'Recupera una vida', preguntas: qs.length ? qs.slice(0, 1) : barajar(await todosLosCasos()).slice(0, 1), modo: 'rescate' });
+    } else nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: barajar(await todosLosCasos()).slice(0, 3), modo: 'mini' });
+  }));
+}
+
 export async function abrirReto() {
-  const s = store.estado();
   if (store.retoHoy()) {
     const r = store.retoHoy();
-    const sh = hoja(`<h2>🎯 Reto de hoy completado</h2><div class="exp">Sacaste ${r.aciertos}/${r.total}. Mañana hay uno nuevo. Mientras, practica por sistema o repasa tus errores.</div><button class="btn" data-x>Va</button>`);
+    const sh = hoja(`<h2>🎯 Reto de hoy completado</h2><div class="exp">Sacaste ${r.aciertos}/${r.total}. Mañana hay uno nuevo. Mientras, prueba un simulacro, practica por sistema o repasa tus errores.</div><button class="btn" data-x>Va</button>`);
     sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
     return;
   }
-  if (s.vidas === 0) {
-    const sh = hoja(`<div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">${miMascota('triste', 100)}<h2>Sin vidas</h2><div class="sub">El reto usa vidas. Recupera una primero.</div></div>
-      <button class="btn" data-op="rescate">${ico('repaso')}Repasa un error · +1 ❤️</button>
-      <button class="btn sec" data-op="mini">${ico('diana')}Mini-reto: 3 seguidas · +1 ❤️</button>`);
-    sh.querySelectorAll('[data-op]').forEach((b) => b.addEventListener('click', async () => {
-      sh.cerrar();
-      if (b.dataset.op === 'rescate') {
-        const qs = await preguntasRepaso();
-        nav.abrir(vistaQuiz, { titulo: 'Recupera una vida', preguntas: qs.length ? qs.slice(0, 1) : barajar(await todosLosCasos()).slice(0, 1), modo: 'rescate' });
-      } else nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: barajar(await todosLosCasos()).slice(0, 3), modo: 'mini' });
-    }));
-    return;
-  }
+  if (store.estado().vidas === 0) return sinVidas();
   const casos = await todosLosCasos();
   const preguntas = barajar(casos, rng('reto-' + store.fechaHoy())).slice(0, 5);
   nav.abrir(vistaQuiz, { titulo: 'Reto del día', preguntas, modo: 'reto' });
+}
+
+export async function abrirSimulacro() {
+  if (store.estado().vidas === 0) return sinVidas();
+  const casos = await todosLosCasos();
+  nav.abrir(vistaQuiz, { titulo: 'Simulacro', preguntas: barajar(casos).slice(0, 15), modo: 'simulacro' });
 }
 
 export function abrirCofre(boton) {
@@ -160,4 +166,5 @@ export async function irA(dest) {
   }
   if (dest === 'mini') nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: barajar(await todosLosCasos()).slice(0, 3), modo: 'mini' });
   if (dest === 'reto') abrirReto();
+  if (dest === 'simulacro') abrirSimulacro();
 }

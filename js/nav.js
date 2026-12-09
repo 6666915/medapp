@@ -99,6 +99,7 @@ export function atras() {
 }
 
 function pop() {
+  document.querySelectorAll('.hoja.on').forEach((x) => x.cerrar?.());
   const el = pila.pop();
   const prev = pila[pila.length - 1];
   el._vista?.onHide?.();

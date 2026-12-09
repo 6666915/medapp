@@ -7,6 +7,7 @@ import { miMascota, procesarEventos, LETRAS } from './comun.js';
 const MODOS = {
   practica: { vidas: false, comodines: false, xp: 10 },
   reto: { vidas: true, comodines: true, xp: 15, bonus: 30 },
+  simulacro: { vidas: true, comodines: true, xp: 12 },
   repaso: { vidas: false, comodines: false, xp: 8 },
   mini: { vidas: false, comodines: false, xp: 5 },
   rescate: { vidas: false, comodines: false, xp: 5 }
@@ -155,12 +156,12 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
       <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
         ${miMascota('triste', 110)}
         <h2 style="justify-content:center">Te quedaste sin vidas</h2>
-        <div class="sub">Recupera una para seguir con el reto</div>
+        <div class="sub">Recupera una para seguir</div>
       </div>
       <button class="btn" data-op="rescate">${ico('repaso')}Repasa un error · +1 ❤️</button>
       <button class="btn sec" data-op="mini">${ico('diana')}Mini-reto: 3 seguidas · +1 ❤️</button>
       <div class="sub" style="text-align:center" data-espera>${ico('reloj', { size: 16 })} Siguiente vida en ${mmss(store.siguienteVidaMs())}</div>
-      <button class="btn sec" data-op="salir">Salir del reto</button>`, { cerrable: false });
+      <button class="btn sec" data-op="salir">Salir</button>`, { cerrable: false });
     const t = setInterval(() => {
       const ms = store.siguienteVidaMs();
       const e = sheet.querySelector('[data-espera]');

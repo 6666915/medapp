@@ -15,6 +15,7 @@ export function vistaJuegos() {
     const mats = await materias();
     const modos = [
       ['reto', 'diana', '#2DD4BF', 'Reto del día', reto ? `Completado · ${reto.aciertos}/${reto.total}` : '5 casos · usa vidas y comodines'],
+      ['simulacro', 'trofeo', '#FBBF24', 'Simulacro de examen', '15 casos mixtos · usa vidas y comodines'],
       ['casos', 'steto', '#FB7185', 'Casos clínicos', 'Practica sin perder vidas'],
       ['quien', 'pregunta', '#60A5FA', '¿Quién soy?', 'Adivina con la menor cantidad de pistas'],
       ['mnemo', 'foco', '#FB923C', 'Mnemotecnias', 'Trucos para no olvidar'],
