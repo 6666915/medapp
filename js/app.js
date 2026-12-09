@@ -13,13 +13,18 @@ const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform 
 
 function ajustarAlto() {
   const app = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  const vertical = window.innerHeight >= window.innerWidth;
+  const vertical = window.matchMedia('(orientation: portrait)').matches;
   const alto = IOS && app && vertical ? Math.max(window.innerHeight, screen.height) : window.innerHeight;
   document.documentElement.style.setProperty('--app-h', alto + 'px');
 }
+function reajustar() {
+  ajustarAlto();
+  [60, 250, 600, 1000].forEach((t) => setTimeout(ajustarAlto, t));
+}
 ajustarAlto();
-window.addEventListener('resize', ajustarAlto);
-window.addEventListener('orientationchange', () => setTimeout(ajustarAlto, 300));
+window.addEventListener('resize', reajustar);
+window.addEventListener('orientationchange', reajustar);
+window.visualViewport?.addEventListener('resize', reajustar);
 
 const TABS = { inicio: vistaInicio, juegos: vistaJuegos, racha: vistaRacha, perfil: vistaPerfil };
 

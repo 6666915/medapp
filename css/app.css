@@ -303,6 +303,16 @@ h1, h2, h3, p { margin: 0; }
 @keyframes caer { to { transform: translate(var(--x), 105vh) rotate(var(--r)); } }
 .llama { transform-origin: 50% 90%; }
 
+@media (orientation: landscape) {
+  #app { max-width: 760px; }
+  .contenido { padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); }
+  .navbar { padding-left: max(8px, env(safe-area-inset-left)); padding-right: max(8px, env(safe-area-inset-right)); }
+  .raiz .contenido { padding-top: calc(10px + var(--sat)); }
+  .grid2 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tile { min-height: 100px; }
+  .flash-escena { height: 260px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
