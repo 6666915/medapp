@@ -120,6 +120,336 @@
       "correcta": 1,
       "pista": "La alfafetoproteína es del hígado.",
       "explicacion": "Adenocarcinoma ductal de la cabeza del páncreas: ictericia indolora con vesícula palpable (signo de Courvoisier-Terrier). El marcador es el CA 19-9, útil para pronóstico y seguimiento (no para tamizaje). Se diagnostica con TAC contrastada y biopsia por ultrasonido endoscópico. Si es resecable: pancreatoduodenectomía (Whipple)."
+    },
+    {
+      "id": "gastro-c09",
+      "titulo": "Agruras y señales de alarma",
+      "caso": "Hombre de 58 años con pirosis de 2 años. En los últimos 3 meses tiene disfagia a sólidos, bajó 7 kg y tiene anemia ferropénica.",
+      "pregunta": "¿Cuál es la conducta?",
+      "opciones": [
+        "Prueba terapéutica con IBP 8 semanas",
+        "Endoscopia alta",
+        "pH-metría de 24 h",
+        "Manometría esofágica"
+      ],
+      "correcta": 1,
+      "pista": "Tiene datos de alarma.",
+      "explicacion": "ERGE típica sin alarma: IBP empírico 8 semanas. Con datos de alarma (disfagia, odinofagia, pérdida de peso, anemia, sangrado, vómito persistente, inicio después de los 60 años) → endoscopia. La pH-metría se usa si hay duda diagnóstica o antes de cirugía antirreflujo."
+    },
+    {
+      "id": "gastro-c10",
+      "titulo": "Esófago de Barrett",
+      "caso": "Hombre de 55 años, obeso, con ERGE de 15 años. La endoscopia muestra mucosa de color salmón 4 cm por encima de la unión gastroesofágica; la biopsia confirma metaplasia intestinal sin displasia.",
+      "pregunta": "¿Cuál es el riesgo principal y el seguimiento?",
+      "opciones": [
+        "Carcinoma epidermoide; ninguno",
+        "Adenocarcinoma de esófago; IBP y endoscopia de vigilancia periódica",
+        "Linfoma MALT; erradicar H. pylori",
+        "Acalasia; dilatación"
+      ],
+      "correcta": 1,
+      "pista": "Metaplasia intestinal.",
+      "explicacion": "Esófago de Barrett: metaplasia intestinal (epitelio columnar con células caliciformes) por reflujo crónico; es la lesión precursora del adenocarcinoma de esófago. Sin displasia: IBP y vigilancia endoscópica cada 3–5 años. Con displasia: tratamiento endoscópico (ablación por radiofrecuencia o resección)."
+    },
+    {
+      "id": "gastro-c11",
+      "titulo": "Le cuesta tragar todo",
+      "caso": "Mujer de 38 años con disfagia progresiva a sólidos Y líquidos desde el inicio, regurgitación de comida no digerida y pérdida de peso. El esofagograma muestra dilatación con imagen en \"pico de pájaro\".",
+      "pregunta": "¿Qué estudio confirma el diagnóstico?",
+      "opciones": [
+        "Endoscopia",
+        "Manometría esofágica de alta resolución",
+        "pH-metría",
+        "Serie esofagogastroduodenal solamente"
+      ],
+      "correcta": 1,
+      "pista": "Es un trastorno motor.",
+      "explicacion": "Acalasia: falla de relajación del esfínter esofágico inferior y aperistalsis. Disfagia a sólidos y líquidos desde el inicio. El esofagograma sugiere (\"pico de pájaro\"), la endoscopia descarta pseudoacalasia (cáncer) y la manometría de alta resolución CONFIRMA. Tratamiento: miotomía de Heller laparoscópica, POEM o dilatación neumática; toxina botulínica si no es candidato."
+    },
+    {
+      "id": "gastro-c12",
+      "titulo": "Úlcera que sangra",
+      "caso": "Hombre de 62 años con melena y hematemesis. Tras estabilizarlo, la endoscopia muestra una úlcera duodenal con un vaso visible no sangrante.",
+      "pregunta": "¿Qué clasificación de Forrest es y qué se hace?",
+      "opciones": [
+        "Forrest III; solo IBP oral",
+        "Forrest IIa; tratamiento endoscópico + IBP IV",
+        "Forrest Ib; cirugía de urgencia",
+        "Forrest IIc; alta"
+      ],
+      "correcta": 1,
+      "pista": "Vaso visible = alto riesgo de resangrado.",
+      "explicacion": "Forrest: Ia sangrado en chorro, Ib en capa, IIa vaso visible, IIb coágulo adherido, IIc hematina (mancha plana), III base limpia. Ia, Ib y IIa (y a veces IIb) → tratamiento endoscópico (doble terapia: adrenalina + térmico o clips) + IBP IV en dosis altas. IIc y III: bajo riesgo, IBP oral. Siempre buscar y erradicar H. pylori."
+    },
+    {
+      "id": "gastro-c13",
+      "titulo": "Erradicar H. pylori",
+      "caso": "Mujer de 45 años con úlcera duodenal y prueba de aliento positiva para H. pylori. Nunca ha recibido tratamiento de erradicación.",
+      "pregunta": "¿Cuál es el esquema de primera línea recomendado?",
+      "opciones": [
+        "IBP + claritromicina + amoxicilina 7 días",
+        "Cuádruple con bismuto: IBP + bismuto + tetraciclina + metronidazol por 14 días",
+        "Solo IBP 8 semanas",
+        "Levofloxacino + amoxicilina 5 días"
+      ],
+      "correcta": 1,
+      "pista": "Por la resistencia a claritromicina.",
+      "explicacion": "Por la alta resistencia a claritromicina (también en México), la primera línea es la terapia cuádruple con bismuto por 14 días (IBP + bismuto + tetraciclina + metronidazol). La triple con claritromicina solo si se confirma sensibilidad. Se confirma la erradicación ≥ 4 semanas después (prueba de aliento o antígeno en heces), con el IBP suspendido 2 semanas."
+    },
+    {
+      "id": "gastro-c14",
+      "titulo": "Várices que sangran",
+      "caso": "Hombre de 54 años con cirrosis alcohólica que llega con hematemesis abundante, PA 88/55 y FC 118.",
+      "pregunta": "Además de reanimación, ¿qué debes iniciar antes de la endoscopia?",
+      "opciones": [
+        "Omeprazol solo",
+        "Octreotida (o terlipresina) + antibiótico profiláctico (ceftriaxona)",
+        "Propranolol IV",
+        "Plasma fresco para INR normal"
+      ],
+      "correcta": 1,
+      "pista": "Vasoactivo y antibiótico.",
+      "explicacion": "Hemorragia variceal: vasoactivo (octreotida o terlipresina), ceftriaxona profiláctica (reduce infecciones y mortalidad) y transfusión restrictiva (Hb meta 7–8 g/dL; transfundir de más aumenta la presión portal). Endoscopia en las primeras 12 h con ligadura. Si falla: TIPS. Profilaxis secundaria: betabloqueador no selectivo (propranolol o carvedilol) + ligadura."
+    },
+    {
+      "id": "gastro-c15",
+      "titulo": "Diarrea del viajero",
+      "caso": "Estudiante de 22 años que regresó de un viaje y tiene 4 evacuaciones acuosas al día sin sangre, sin fiebre, con cólico leve. Tolera la vía oral.",
+      "pregunta": "¿Cuál es el manejo?",
+      "opciones": [
+        "Ciprofloxacino 7 días",
+        "Hidratación oral; loperamida si es necesario",
+        "Metronidazol",
+        "Coprocultivo y hospitalización"
+      ],
+      "correcta": 1,
+      "pista": "Leve y sin datos de invasión.",
+      "explicacion": "Diarrea aguda acuosa leve: hidratación oral (suero de rehidratación) y loperamida si no hay fiebre ni sangre. La causa más común de diarrea del viajero es E. coli enterotoxigénica. Antibiótico solo si es moderada-grave o disentérica: azitromicina es la opción preferida (por resistencia a quinolonas, sobre todo con Campylobacter)."
+    },
+    {
+      "id": "gastro-c16",
+      "titulo": "Diarrea con sangre después de pollo",
+      "caso": "Hombre de 30 años con fiebre, dolor abdominal y diarrea con sangre tras comer pollo mal cocido. Dos semanas después presenta debilidad ascendente en ambas piernas con arreflexia.",
+      "pregunta": "¿Qué bacteria se asocia a esta complicación?",
+      "opciones": [
+        "Salmonella typhi",
+        "Campylobacter jejuni",
+        "Shigella",
+        "Vibrio cholerae"
+      ],
+      "correcta": 1,
+      "pista": "Polirradiculoneuropatía después de una gastroenteritis.",
+      "explicacion": "Campylobacter jejuni: causa común de diarrea inflamatoria por pollo mal cocido; se asocia a síndrome de Guillain-Barré (mimetismo molecular) y a artritis reactiva. Si requiere tratamiento: azitromicina."
+    },
+    {
+      "id": "gastro-c17",
+      "titulo": "Diarrea con sangre en un niño",
+      "caso": "Niño de 4 años que hace 7 días tuvo diarrea con sangre tras comer hamburguesa. Ahora está pálido, con orina escasa, plaquetas de 45,000, esquistocitos en el frotis y creatinina elevada.",
+      "pregunta": "¿Cuál es el diagnóstico y qué NO se debe dar?",
+      "opciones": [
+        "Púrpura de Henoch-Schönlein; esteroides",
+        "Síndrome hemolítico urémico por E. coli O157:H7; antibióticos",
+        "Apendicitis; analgésicos",
+        "Leucemia; transfusión"
+      ],
+      "correcta": 1,
+      "pista": "Toxina Shiga.",
+      "explicacion": "Síndrome hemolítico urémico: anemia hemolítica microangiopática + trombocitopenia + lesión renal aguda, tras diarrea por E. coli productora de toxina Shiga (O157:H7, carne mal cocida). Los antibióticos y antidiarreicos aumentan la liberación de toxina y el riesgo de SHU. Manejo de soporte (líquidos, diálisis si es necesario)."
+    },
+    {
+      "id": "gastro-c18",
+      "titulo": "Diarrea, hierro bajo y ronchas",
+      "caso": "Mujer de 28 años con distensión, diarrea crónica, anemia ferropénica que no mejora con hierro oral y lesiones vesiculares pruriginosas en codos y rodillas.",
+      "pregunta": "¿Qué estudio inicial pides?",
+      "opciones": [
+        "Colonoscopia",
+        "Anticuerpos antitransglutaminasa tisular IgA + IgA total",
+        "Prueba de aliento con lactulosa",
+        "Calprotectina fecal"
+      ],
+      "correcta": 1,
+      "pista": "Dermatitis herpetiforme.",
+      "explicacion": "Enfermedad celiaca: intolerancia al gluten en personas con HLA-DQ2 o DQ8. Tamizaje: anti-transglutaminasa IgA (con IgA total, porque el déficit de IgA da falsos negativos), sin retirar el gluten. Confirmación: biopsia duodenal (atrofia de vellosidades, linfocitos intraepiteliales; Marsh). Tratamiento: dieta sin gluten de por vida."
+    },
+    {
+      "id": "gastro-c19",
+      "titulo": "Dolor que mejora al evacuar",
+      "caso": "Mujer de 29 años con dolor abdominal 2 días por semana desde hace 6 meses, que mejora con la evacuación, con evacuaciones más frecuentes y blandas. Sin sangrado, sin pérdida de peso, sin anemia ni síntomas nocturnos.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Enfermedad de Crohn",
+        "Síndrome de intestino irritable con predominio de diarrea",
+        "Cáncer de colon",
+        "Enfermedad celiaca segura"
+      ],
+      "correcta": 1,
+      "pista": "Criterios de Roma IV.",
+      "explicacion": "SII (Roma IV): dolor abdominal recurrente ≥ 1 día por semana en los últimos 3 meses (inicio ≥ 6 meses antes), con ≥ 2: relacionado con la defecación, cambio en la frecuencia o cambio en la forma de las heces. Sin datos de alarma. En SII-D se puede usar loperamida, rifaximina 550 mg cada 8 h por 14 días o antiespasmódicos; dieta baja en FODMAP."
+    },
+    {
+      "id": "gastro-c20",
+      "titulo": "Diarrea con sangre y moco",
+      "caso": "Hombre de 25 años con diarrea con sangre y moco, tenesmo y urgencia de 2 meses. La colonoscopia muestra inflamación continua desde el recto, con pérdida del patrón vascular y erosiones superficiales.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Enfermedad de Crohn",
+        "Colitis ulcerosa",
+        "Colitis isquémica",
+        "Síndrome de intestino irritable"
+      ],
+      "correcta": 1,
+      "pista": "Continua y empieza en el recto.",
+      "explicacion": "Colitis ulcerosa: afecta solo la mucosa, de forma continua desde el recto hacia proximal; sangrado y tenesmo; se asocia a colangitis esclerosante primaria y megacolon tóxico; protege el tabaco. Crohn: transmural, de la boca al ano, con lesiones salteadas, fístulas, estenosis y granulomas no caseificantes; afecta sobre todo el íleon terminal y lo empeora el tabaco."
+    },
+    {
+      "id": "gastro-c21",
+      "titulo": "Colitis ulcerosa leve",
+      "caso": "Mujer de 30 años con colitis ulcerosa extensa de actividad leve a moderada, con 4 evacuaciones al día con algo de sangre.",
+      "pregunta": "¿Cuál es el tratamiento de inducción de primera línea?",
+      "opciones": [
+        "Infliximab",
+        "Mesalazina (5-ASA) oral + rectal",
+        "Prednisona de por vida",
+        "Colectomía"
+      ],
+      "correcta": 1,
+      "pista": "Aminosalicilatos.",
+      "explicacion": "Colitis ulcerosa leve-moderada: mesalazina oral (dosis alta) y, si hay afección distal, también rectal (supositorio o enema). Si no responde: corticoides (budesonida MMX o prednisona) para inducir y no para mantener. Moderada-grave o corticodependiente: biológicos (anti-TNF, vedolizumab, ustekinumab) o inhibidores de JAK."
+    },
+    {
+      "id": "gastro-c22",
+      "titulo": "Dolor en fosa iliaca izquierda",
+      "caso": "Hombre de 67 años con dolor en fosa iliaca izquierda, fiebre de 38.4 °C y leucocitosis. La TAC muestra diverticulitis del sigmoides con un absceso pericólico de 5 cm.",
+      "pregunta": "¿Cuál es el manejo?",
+      "opciones": [
+        "Solo dieta líquida, sin antibiótico",
+        "Antibiótico IV + drenaje percutáneo guiado por imagen",
+        "Cirugía de Hartmann urgente",
+        "Colonoscopia inmediata"
+      ],
+      "correcta": 1,
+      "pista": "Hinchey I–II y absceso ≥ 3–4 cm.",
+      "explicacion": "Diverticulitis (Hinchey): I absceso pericólico, II absceso a distancia (pélvico), III peritonitis purulenta, IV peritonitis fecal. Abscesos ≥ 3–4 cm: antibiótico + drenaje percutáneo; < 3 cm: solo antibiótico. III–IV: cirugía. La diverticulitis no complicada en pacientes inmunocompetentes puede manejarse sin antibiótico. La colonoscopia se hace 6–8 semanas después, no en la fase aguda."
+    },
+    {
+      "id": "gastro-c23",
+      "titulo": "Tamizaje de cáncer de colon",
+      "caso": "Hombre de 46 años, sano, sin antecedentes familiares de cáncer, pregunta cuándo debe hacerse estudios para detectar cáncer de colon.",
+      "pregunta": "¿Cuándo se inicia el tamizaje en población de riesgo promedio?",
+      "opciones": [
+        "A los 60 años",
+        "A los 45 años",
+        "Solo si tiene síntomas",
+        "A los 30 años"
+      ],
+      "correcta": 1,
+      "pista": "La edad se bajó en 2018–2021.",
+      "explicacion": "Tamizaje de cáncer colorrectal en riesgo promedio: de los 45 a los 75 años (USPSTF 2021). Opciones: colonoscopia cada 10 años o prueba inmunoquímica fecal (FIT) anual, entre otras. Con un familiar de primer grado con cáncer antes de los 60: colonoscopia a los 40 años (o 10 años antes de la edad del diagnóstico del familiar) y cada 5 años."
+    },
+    {
+      "id": "gastro-c24",
+      "titulo": "Cientos de pólipos",
+      "caso": "Joven de 22 años cuyo padre murió de cáncer de colon a los 40. La colonoscopia muestra más de 100 pólipos adenomatosos.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
+      "opciones": [
+        "Síndrome de Lynch; colonoscopia anual",
+        "Poliposis adenomatosa familiar (gen APC); colectomía profiláctica",
+        "Síndrome de Peutz-Jeghers; observación",
+        "Pólipos hiperplásicos; nada"
+      ],
+      "correcta": 1,
+      "pista": "Más de 100 adenomas.",
+      "explicacion": "Poliposis adenomatosa familiar: mutación del gen APC (autosómica dominante); cientos a miles de adenomas y riesgo de cáncer cercano al 100 % → colectomía profiláctica. Síndrome de Lynch: pocos pólipos, cáncer de colon derecho y de endometrio por genes de reparación (MLH1, MSH2); criterios de Ámsterdam (3-2-1)."
+    },
+    {
+      "id": "gastro-c25",
+      "titulo": "Cólico después de comer grasa",
+      "caso": "Mujer de 42 años con obesidad que tiene dolor en hipocondrio derecho de 30 minutos a 2 horas después de comidas grasosas, que cede solo. Sin fiebre. El ultrasonido muestra litos vesiculares sin engrosamiento de la pared.",
+      "pregunta": "¿Cuál es el tratamiento definitivo?",
+      "opciones": [
+        "Ácido ursodesoxicólico",
+        "Colecistectomía laparoscópica electiva",
+        "CPRE",
+        "Antibiótico"
+      ],
+      "correcta": 1,
+      "pista": "Litiasis sintomática.",
+      "explicacion": "Cólico biliar: dolor que dura < 6 h y cede, sin fiebre ni leucocitosis. La colelitiasis sintomática se trata con colecistectomía laparoscópica electiva. La asintomática por lo general no se opera (excepciones: vesícula en porcelana, litos > 3 cm). El ursodiol solo sirve para litos pequeños de colesterol en no candidatos a cirugía."
+    },
+    {
+      "id": "gastro-c26",
+      "titulo": "Murphy positivo",
+      "caso": "Mujer de 50 años con dolor en hipocondrio derecho de 12 horas, fiebre de 38.5 °C, leucocitosis y signo de Murphy. El ultrasonido muestra litos, pared vesicular de 6 mm y líquido perivesicular.",
+      "pregunta": "¿Cuál es el manejo?",
+      "opciones": [
+        "Alta con analgésico",
+        "Antibiótico IV y colecistectomía laparoscópica temprana (en las primeras 72 h)",
+        "CPRE urgente",
+        "Colecistectomía en 6 semanas siempre"
+      ],
+      "correcta": 1,
+      "pista": "Colecistitis aguda.",
+      "explicacion": "Colecistitis aguda (Tokio): signo de Murphy, fiebre o leucocitosis y ultrasonido compatible (pared > 4 mm, líquido perivesicular, Murphy ecográfico). Tratamiento: ayuno, líquidos, antibiótico y colecistectomía laparoscópica temprana. En pacientes de muy alto riesgo quirúrgico: colecistostomía percutánea."
+    },
+    {
+      "id": "gastro-c27",
+      "titulo": "Pancreatitis: ¿cumple criterios?",
+      "caso": "Hombre de 45 años con dolor epigástrico intenso irradiado en cinturón y vómito tras una borrachera. Lipasa 4 veces el límite superior normal.",
+      "pregunta": "¿Necesitas TAC para el diagnóstico?",
+      "opciones": [
+        "Sí, siempre en las primeras 24 h",
+        "No: ya cumple 2 de 3 criterios (dolor típico + lipasa ≥ 3 veces)",
+        "Sí, porque la lipasa no sirve",
+        "No, pero necesita CPRE"
+      ],
+      "correcta": 1,
+      "pista": "Criterios de Atlanta.",
+      "explicacion": "Pancreatitis aguda (Atlanta, 2 de 3): dolor típico, lipasa o amilasa ≥ 3 veces el límite superior e imagen compatible. La TAC contrastada no se necesita para el diagnóstico si hay dos criterios; se pide si hay duda o después de 72 h si no mejora (para buscar necrosis). Causas más comunes: litos y alcohol; luego hipertrigliceridemia (> 1,000 mg/dL) y post-CPRE."
+    },
+    {
+      "id": "gastro-c28",
+      "titulo": "Líquidos en la pancreatitis",
+      "caso": "Mismo paciente con pancreatitis aguda, sin falla orgánica, PA normal.",
+      "pregunta": "¿Cómo deben ser la hidratación y la alimentación?",
+      "opciones": [
+        "Líquidos agresivos 20 mL/kg/h y ayuno 7 días",
+        "Hidratación moderada con Ringer lactato y dieta oral temprana cuando tolere (en 24–72 h)",
+        "Sin líquidos y nutrición parenteral",
+        "Antibiótico profiláctico"
+      ],
+      "correcta": 1,
+      "pista": "Estudio WATERFALL.",
+      "explicacion": "Pancreatitis: hidratación moderada con Ringer lactato (la agresiva aumenta la sobrecarga de volumen sin mejorar resultados, estudio WATERFALL 2022). Alimentación oral temprana en cuanto tolere; si no puede comer, enteral mejor que parenteral. No se dan antibióticos profilácticos; solo si hay necrosis infectada. En biliar: colecistectomía en el mismo internamiento."
+    },
+    {
+      "id": "gastro-c29",
+      "titulo": "Gas en la necrosis",
+      "caso": "Paciente con pancreatitis grave que a la tercera semana tiene fiebre y deterioro. La TAC muestra necrosis pancreática con burbujas de gas.",
+      "pregunta": "¿Cuál es el manejo?",
+      "opciones": [
+        "Necrosectomía abierta inmediata",
+        "Antibiótico (carbapenémico) y, si no mejora, drenaje con abordaje escalonado (step-up), idealmente después de 4 semanas",
+        "Solo observación",
+        "Esteroides"
+      ],
+      "correcta": 1,
+      "pista": "Necrosis infectada.",
+      "explicacion": "Gas en la necrosis = necrosis infectada. Antibiótico que penetre el páncreas (carbapenémico). Si no mejora: abordaje escalonado (drenaje percutáneo o endoscópico y, si hace falta, necrosectomía mínimamente invasiva), idealmente cuando la necrosis está encapsulada (> 4 semanas). La cirugía abierta temprana aumenta la mortalidad."
+    },
+    {
+      "id": "gastro-c30",
+      "titulo": "Vesícula palpable no dolorosa",
+      "caso": "Hombre de 68 años con ictericia progresiva sin dolor, prurito, coluria, acolia y pérdida de peso. Se palpa la vesícula, pero no duele.",
+      "pregunta": "¿Qué signo es y qué sugiere?",
+      "opciones": [
+        "Signo de Murphy; colecistitis",
+        "Signo de Courvoisier-Terrier; obstrucción maligna distal (cabeza de páncreas)",
+        "Signo de Cullen; pancreatitis hemorrágica",
+        "Signo de Grey Turner; ruptura de aorta"
+      ],
+      "correcta": 1,
+      "pista": "Vesícula grande sin dolor + ictericia.",
+      "explicacion": "Signo de Courvoisier-Terrier: vesícula palpable no dolorosa + ictericia → obstrucción distal maligna (cáncer de cabeza de páncreas, ampuloma, colangiocarcinoma distal). Estudio: TAC con protocolo de páncreas. Marcador: CA 19-9 (útil en seguimiento, no para tamizaje). Solo ~15–20 % son resecables (Whipple)."
     }
   ],
   "quiensoy": [
@@ -170,6 +500,54 @@
         "Pancreatitis",
         "Hepatitis viral"
       ]
+    },
+    {
+      "id": "gastro-q04",
+      "respuesta": "Acalasia",
+      "pistas": [
+        "Mi esfínter esofágico inferior no se relaja.",
+        "Te cuesta tragar sólidos y líquidos desde el inicio.",
+        "En el esofagograma parezco pico de pájaro.",
+        "Me confirma la manometría."
+      ],
+      "opciones": [
+        "ERGE",
+        "Acalasia",
+        "Cáncer de esófago",
+        "Espasmo esofágico difuso"
+      ]
+    },
+    {
+      "id": "gastro-q05",
+      "respuesta": "Enfermedad de Crohn",
+      "pistas": [
+        "Puedo aparecer desde la boca hasta el ano.",
+        "Soy transmural y salteada.",
+        "Hago fístulas y estenosis.",
+        "Mis granulomas no caseifican y el tabaco me empeora."
+      ],
+      "opciones": [
+        "Colitis ulcerosa",
+        "Enfermedad de Crohn",
+        "Tuberculosis intestinal",
+        "Enfermedad celiaca"
+      ]
+    },
+    {
+      "id": "gastro-q06",
+      "respuesta": "Enfermedad celiaca",
+      "pistas": [
+        "Me caen mal el trigo, la cebada y el centeno.",
+        "Me llevo bien con HLA-DQ2 y DQ8.",
+        "Te dejo anemia ferropénica que no responde.",
+        "Me buscan con antitransglutaminasa IgA."
+      ],
+      "opciones": [
+        "Intolerancia a la lactosa",
+        "Enfermedad celiaca",
+        "SIBO",
+        "Enfermedad de Whipple"
+      ]
     }
   ],
   "flashcards": [
@@ -208,6 +586,42 @@
       "tipo": "concepto",
       "frente": "Pancreatitis biliar: ¿CPRE urgente?",
       "reverso": "Solo si hay colangitis (o se considera ante obstrucción biliar persistente). Colecistectomía en el mismo internamiento si fue leve."
+    },
+    {
+      "id": "gastro-f07",
+      "tipo": "concepto",
+      "frente": "Clasificación de Forrest",
+      "reverso": "Ia chorro · Ib en capa · IIa vaso visible · IIb coágulo · IIc hematina · III base limpia\nTratamiento endoscópico: Ia, Ib, IIa (± IIb)."
+    },
+    {
+      "id": "gastro-f08",
+      "tipo": "concepto",
+      "frente": "H. pylori: primera línea",
+      "reverso": "Cuádruple con bismuto 14 días:\nIBP + bismuto + tetraciclina + metronidazol.\nConfirmar erradicación ≥ 4 semanas después (aliento o antígeno en heces)."
+    },
+    {
+      "id": "gastro-f09",
+      "tipo": "concepto",
+      "frente": "Colitis ulcerosa vs Crohn",
+      "reverso": "CU: mucosa, continua desde el recto, sangrado, CEP, el tabaco protege.\nCrohn: transmural, salteada, íleon terminal, fístulas, granulomas, el tabaco empeora."
+    },
+    {
+      "id": "gastro-f10",
+      "tipo": "concepto",
+      "frente": "Hinchey (diverticulitis)",
+      "reverso": "I: absceso pericólico\nII: absceso pélvico o a distancia\nIII: peritonitis purulenta\nIV: peritonitis fecal\nAbsceso ≥ 3–4 cm → drenaje percutáneo; III–IV → cirugía."
+    },
+    {
+      "id": "gastro-f11",
+      "tipo": "concepto",
+      "frente": "Pancreatitis: Atlanta (2 de 3)",
+      "reverso": "1. Dolor típico en cinturón\n2. Lipasa o amilasa ≥ 3 veces el límite\n3. Imagen compatible\nRinger lactato moderado + comer pronto + sin antibiótico profiláctico."
+    },
+    {
+      "id": "gastro-f12",
+      "tipo": "concepto",
+      "frente": "SII: Roma IV",
+      "reverso": "Dolor ≥ 1 día/semana en 3 meses + ≥ 2 de:\n· relación con la defecación\n· cambio de frecuencia\n· cambio de forma de las heces\nSin datos de alarma."
     }
   ]
 }

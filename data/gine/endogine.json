@@ -15,8 +15,298 @@
       "correcta": 1,
       "pista": "Si NO quisiera embarazo, serían anticonceptivos.",
       "explicacion": "SOP (criterios de Rotterdam: oligoanovulación + hiperandrogenismo + ovarios poliquísticos). Si desea embarazo, la primera línea es letrozol (guía internacional de SOP 2023); el clomifeno es alternativa y la metformina puede agregarse si hay resistencia a la insulina. Si no desea embarazo: anticonceptivos orales combinados."
+    },
+    {
+      "id": "gine-c02",
+      "titulo": "Criterios de Rotterdam",
+      "caso": "Mujer de 22 años con ciclos cada 50–70 días e hirsutismo (Ferriman-Gallwey 14). Testosterona total ligeramente elevada. Ultrasonido transvaginal con ovarios de volumen normal y 8 folículos cada uno. TSH y prolactina normales.",
+      "pregunta": "¿Cumple criterios de síndrome de ovario poliquístico?",
+      "opciones": [
+        "No, porque el ultrasonido es normal",
+        "Sí: oligoovulación + hiperandrogenismo (2 de 3)",
+        "Solo si tiene resistencia a la insulina",
+        "Solo si tiene obesidad"
+      ],
+      "correcta": 1,
+      "pista": "Se necesitan 2 de 3 criterios.",
+      "explicacion": "SOP (Rotterdam, 2 de 3): oligo/anovulación, hiperandrogenismo clínico o bioquímico y morfología ovárica poliquística (≥ 20 folículos por ovario o volumen ≥ 10 mL), excluyendo otras causas (hipotiroidismo, hiperprolactinemia, hiperplasia suprarrenal no clásica con 17-OH-progesterona, Cushing). En adolescentes no se usa el ultrasonido para el diagnóstico."
+    },
+    {
+      "id": "gine-c03",
+      "titulo": "SOP sin deseo de embarazo",
+      "caso": "Mujer de 24 años con SOP, ciclos irregulares, acné e hirsutismo. No desea embarazo por ahora.",
+      "pregunta": "¿Cuál es el tratamiento farmacológico de primera línea para regular ciclos e hiperandrogenismo?",
+      "opciones": [
+        "Letrozol",
+        "Anticonceptivos orales combinados",
+        "Clomifeno",
+        "Estrógenos solos"
+      ],
+      "correcta": 1,
+      "pista": "Regulan el ciclo y bajan los andrógenos.",
+      "explicacion": "En SOP sin deseo de embarazo los anticonceptivos orales combinados son la primera línea: regulan los ciclos, protegen el endometrio y bajan el hiperandrogenismo. Se puede agregar un antiandrógeno (espironolactona) para hirsutismo, siempre con anticoncepción. La metformina ayuda en lo metabólico. Para embarazo: letrozol."
+    },
+    {
+      "id": "gine-c04",
+      "titulo": "El endometrio sin oposición",
+      "caso": "Mujer de 34 años con SOP de muchos años sin tratamiento; menstrúa 3–4 veces al año. Tiene obesidad. Ahora presenta sangrado irregular abundante.",
+      "pregunta": "¿Qué riesgo a largo plazo aumenta la anovulación crónica?",
+      "opciones": [
+        "Cáncer de cérvix",
+        "Hiperplasia y cáncer de endometrio",
+        "Cáncer de mama masculino",
+        "Osteoporosis temprana"
+      ],
+      "correcta": 1,
+      "pista": "Estrógeno sin progesterona.",
+      "explicacion": "La anovulación crónica deja al endometrio expuesto a estrógenos sin oposición de progesterona → hiperplasia y cáncer de endometrio. Por eso se protege con anticonceptivos o progestágenos cíclicos. Además, el SOP aumenta el riesgo de DM2, dislipidemia, hígado graso y apnea del sueño."
+    },
+    {
+      "id": "gine-c05",
+      "titulo": "Nunca ha menstruado",
+      "caso": "Adolescente de 16 años que nunca ha menstruado. Tiene talla baja (1.42 m), cuello alado, tórax en escudo, implantación baja del cabello y desarrollo mamario ausente. FSH y LH muy elevadas.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Síndrome de Kallmann",
+        "Síndrome de Turner (45,X)",
+        "Insensibilidad a andrógenos",
+        "Síndrome de Rokitansky"
+      ],
+      "correcta": 1,
+      "pista": "Amenorrea primaria con gonadotropinas altas y talla baja.",
+      "explicacion": "Síndrome de Turner (45,X o mosaicos): disgenesia gonadal (ovarios en cintilla) → hipogonadismo hipergonadotrópico, amenorrea primaria y falta de desarrollo puberal. Talla baja, cuello alado, coartación aórtica, válvula aórtica bivalva y riñón en herradura. Tratamiento: hormona de crecimiento y estrógenos para inducir la pubertad."
+    },
+    {
+      "id": "gine-c06",
+      "titulo": "Mamas normales, sin vello",
+      "caso": "Paciente de 17 años con amenorrea primaria, desarrollo mamario normal, vello púbico y axilar escaso y vagina corta que termina en fondo ciego. No se observa útero en el ultrasonido. Testosterona en rango masculino. Cariotipo 46,XY.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Síndrome de Rokitansky (agenesia mülleriana)",
+        "Insensibilidad completa a andrógenos",
+        "Síndrome de Turner",
+        "Himen imperforado"
+      ],
+      "correcta": 1,
+      "pista": "Los receptores de andrógenos no funcionan.",
+      "explicacion": "Insensibilidad completa a andrógenos (46,XY): los testículos producen testosterona y hormona antimülleriana, pero el receptor no responde → fenotipo femenino, sin útero, con poco vello. En Rokitansky (46,XX) también falta el útero, pero el vello y la testosterona son normales. Los testículos se extirpan (habitualmente después de la pubertad) por riesgo de tumor."
+    },
+    {
+      "id": "gine-c07",
+      "titulo": "Corredora sin regla",
+      "caso": "Mujer de 20 años, corredora de fondo, con IMC 17.5 y amenorrea de 8 meses. Prueba de embarazo negativa. FSH, LH y estradiol bajos. TSH y prolactina normales.",
+      "pregunta": "¿Cuál es la causa de la amenorrea?",
+      "opciones": [
+        "Insuficiencia ovárica prematura",
+        "Amenorrea hipotalámica funcional",
+        "Síndrome de Asherman",
+        "SOP"
+      ],
+      "correcta": 1,
+      "pista": "Gonadotropinas bajas por déficit de energía.",
+      "explicacion": "Amenorrea hipotalámica funcional: el déficit energético (ejercicio intenso, bajo peso, estrés) frena la GnRH → FSH, LH y estrógenos bajos. Riesgo de pérdida ósea. Tratamiento: aumentar la ingesta calórica y bajar la carga de ejercicio; si persiste, estrógeno transdérmico con progestágeno."
+    },
+    {
+      "id": "gine-c08",
+      "titulo": "Sin regla tras un legrado",
+      "caso": "Mujer de 30 años con amenorrea secundaria desde que le hicieron un legrado por aborto con endometritis hace 6 meses. Prueba de embarazo negativa. FSH, prolactina y TSH normales. No sangra tras la prueba con estrógeno y progestágeno.",
+      "pregunta": "¿Cuál es el diagnóstico y cómo se confirma?",
+      "opciones": [
+        "Insuficiencia ovárica; FSH repetida",
+        "Síndrome de Asherman (sinequias); histeroscopia",
+        "Prolactinoma; RM",
+        "SOP; ultrasonido"
+      ],
+      "correcta": 1,
+      "pista": "El problema está en el útero.",
+      "explicacion": "Síndrome de Asherman: adherencias intrauterinas tras legrado o infección. Hormonas normales, pero el endometrio no responde (no sangra con estrógeno + progestágeno). La histeroscopia diagnostica y trata (lisis de adherencias)."
+    },
+    {
+      "id": "gine-c09",
+      "titulo": "Menopausia a los 36",
+      "caso": "Mujer de 36 años con 6 meses sin menstruar, bochornos y sequedad vaginal. Prueba de embarazo negativa. FSH de 58 mUI/mL en dos ocasiones con 4 semanas de diferencia.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
+      "opciones": [
+        "Menopausia normal; sin tratamiento",
+        "Insuficiencia ovárica prematura; terapia hormonal hasta la edad de la menopausia natural",
+        "Amenorrea hipotalámica; ganar peso",
+        "Hiperprolactinemia; cabergolina"
+      ],
+      "correcta": 1,
+      "pista": "Antes de los 40 años.",
+      "explicacion": "Insuficiencia ovárica prematura: falla ovárica antes de los 40 años, con FSH > 25 mUI/mL en dos tomas. Causas: idiopática, autoinmune, genética (Turner, premutación del X frágil), quimio o radioterapia. Se da terapia hormonal hasta los ~51 años para proteger hueso y corazón. Se pide cariotipo y FMR1."
+    },
+    {
+      "id": "gine-c10",
+      "titulo": "Bochornos que no la dejan dormir",
+      "caso": "Mujer de 52 años con 1 año sin menstruar, bochornos intensos que la despiertan y sequedad vaginal. Sana, sin antecedente de cáncer ni trombosis. Conserva el útero.",
+      "pregunta": "¿Cuál es el tratamiento más eficaz?",
+      "opciones": [
+        "Estrógeno solo",
+        "Estrógeno + progestágeno (terapia hormonal combinada)",
+        "Fitoestrógenos",
+        "Calcio y vitamina D"
+      ],
+      "correcta": 1,
+      "pista": "Si hay útero, hay que protegerlo.",
+      "explicacion": "La terapia hormonal es el tratamiento más eficaz para los síntomas vasomotores. Con útero: estrógeno + progestágeno (para evitar hiperplasia y cáncer de endometrio); sin útero: estrógeno solo. Es más favorable si se inicia antes de los 60 años o en los primeros 10 años tras la menopausia. Contraindicada con cáncer de mama, TVP/TEP, enfermedad hepática activa o sangrado no estudiado."
+    },
+    {
+      "id": "gine-c11",
+      "titulo": "No puede usar hormonas",
+      "caso": "Mujer de 55 años con antecedente de cáncer de mama receptor hormonal positivo, con bochornos intensos.",
+      "pregunta": "¿Cuál es una opción no hormonal para los síntomas vasomotores?",
+      "opciones": [
+        "Estrógeno transdérmico",
+        "ISRS/IRSN (paroxetina, venlafaxina) o fezolinetant",
+        "Tibolona",
+        "Testosterona"
+      ],
+      "correcta": 1,
+      "pista": "Las hormonas están contraindicadas.",
+      "explicacion": "Si la terapia hormonal está contraindicada: ISRS/IRSN a dosis bajas (paroxetina, venlafaxina, escitalopram), gabapentina o fezolinetant (antagonista del receptor NK3). Ojo: la paroxetina inhibe CYP2D6 y reduce el efecto del tamoxifeno; en ese caso se prefiere venlafaxina."
+    },
+    {
+      "id": "gine-c12",
+      "titulo": "Densitometría de -2.8",
+      "caso": "Mujer de 64 años, posmenopáusica, sin fracturas. Densitometría con T-score de -2.8 en columna lumbar.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento de primera línea?",
+      "opciones": [
+        "Osteopenia; solo calcio",
+        "Osteoporosis; bisfosfonato (alendronato) + calcio y vitamina D",
+        "Osteomalacia; vitamina D a dosis altas",
+        "Normal para la edad"
+      ],
+      "correcta": 1,
+      "pista": "T-score ≤ -2.5.",
+      "explicacion": "Densitometría (T-score): normal ≥ -1; osteopenia entre -1 y -2.5; osteoporosis ≤ -2.5 (o cualquier fractura por fragilidad de cadera o vértebra). Primera línea: bisfosfonatos (alendronato semanal, tomado en ayunas con agua y de pie 30 min), con calcio, vitamina D y ejercicio. Alternativas: denosumab; en riesgo muy alto, anabólicos (teriparatida, romosozumab)."
+    },
+    {
+      "id": "gine-c13",
+      "titulo": "Pierde peso y masa ósea",
+      "caso": "Mujer de 25 años, gimnasta, con amenorrea, fracturas por estrés y densidad mineral ósea baja para su edad.",
+      "pregunta": "¿Qué síndrome describe la combinación de baja disponibilidad energética, alteración menstrual y pérdida ósea?",
+      "opciones": [
+        "Síndrome de Sheehan",
+        "Tríada de la mujer deportista (RED-S)",
+        "Síndrome de Turner",
+        "Síndrome de Cushing"
+      ],
+      "correcta": 1,
+      "pista": "Tres componentes en deportistas.",
+      "explicacion": "Tríada de la mujer deportista (hoy incluida en RED-S, déficit energético relativo en el deporte): baja disponibilidad energética, disfunción menstrual y baja densidad ósea. El tratamiento es restaurar la energía disponible con apoyo nutricional; no basta con dar anticonceptivos."
+    },
+    {
+      "id": "gine-c14",
+      "titulo": "Genitales ambiguos y sal baja",
+      "caso": "Recién nacida con genitales ambiguos (clitoromegalia y fusión labioescrotal). A los 10 días presenta vómito, deshidratación, Na⁺ 126 y K⁺ 6.8.",
+      "pregunta": "¿Qué enzima es la deficiente con más frecuencia?",
+      "opciones": [
+        "11β-hidroxilasa",
+        "21-hidroxilasa",
+        "17α-hidroxilasa",
+        "Aromatasa"
+      ],
+      "correcta": 1,
+      "pista": "Se mide la 17-hidroxiprogesterona.",
+      "explicacion": "Hiperplasia suprarrenal congénita por déficit de 21-hidroxilasa (90–95 %): falta cortisol y aldosterona, y los precursores se desvían a andrógenos → virilización en niñas y crisis perdedora de sal (hiponatremia, hiperpotasemia). Diagnóstico: 17-OH-progesterona elevada (tamiz neonatal). Tratamiento: hidrocortisona + fludrocortisona."
+    },
+    {
+      "id": "gine-c15",
+      "titulo": "Bochornos a los 47",
+      "caso": "Mujer de 47 años con ciclos irregulares (cada 40–60 días) en el último año, bochornos ocasionales e insomnio.",
+      "pregunta": "¿Qué estudio necesitas para diagnosticar la perimenopausia?",
+      "opciones": [
+        "FSH obligatoria",
+        "Ninguno: el diagnóstico es clínico en mayores de 45 años",
+        "Estradiol diario",
+        "Ultrasonido de ovarios"
+      ],
+      "correcta": 1,
+      "pista": "En esta edad los niveles hormonales fluctúan mucho.",
+      "explicacion": "En mujeres > 45 años con síntomas típicos, la perimenopausia y la menopausia se diagnostican clínicamente; la FSH fluctúa y no es necesaria. Menopausia = 12 meses sin menstruación (edad promedio ~51 años). La FSH se reserva para menores de 45 o casos dudosos. Durante la perimenopausia aún puede embarazarse: necesita anticoncepción."
     }
   ],
-  "quiensoy": [],
-  "flashcards": []
+  "quiensoy": [
+    {
+      "id": "gine-q01",
+      "respuesta": "Síndrome de ovario poliquístico",
+      "pistas": [
+        "Soy la endocrinopatía más común en mujeres jóvenes.",
+        "Doy ciclos irregulares.",
+        "Traigo acné, hirsutismo y resistencia a la insulina.",
+        "Me diagnostican con los criterios de Rotterdam."
+      ],
+      "opciones": [
+        "Hiperplasia suprarrenal no clásica",
+        "Síndrome de ovario poliquístico",
+        "Hiperprolactinemia",
+        "Síndrome de Cushing"
+      ]
+    },
+    {
+      "id": "gine-q02",
+      "respuesta": "Síndrome de Turner",
+      "pistas": [
+        "Me falta un cromosoma X.",
+        "Mis ovarios son cintillas.",
+        "Doy talla baja y cuello alado.",
+        "Me acompañan la coartación aórtica y el riñón en herradura."
+      ],
+      "opciones": [
+        "Síndrome de Klinefelter",
+        "Síndrome de Turner",
+        "Síndrome de Noonan",
+        "Síndrome de Down"
+      ]
+    },
+    {
+      "id": "gine-q03",
+      "respuesta": "Síndrome de Asherman",
+      "pistas": [
+        "Llego después de un legrado.",
+        "Pego las paredes del útero.",
+        "Tus hormonas están normales, pero no menstrúas.",
+        "Me ven y me tratan con histeroscopia."
+      ],
+      "opciones": [
+        "Endometriosis",
+        "Síndrome de Asherman",
+        "Síndrome de Sheehan",
+        "Adenomiosis"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "gine-f01",
+      "tipo": "concepto",
+      "frente": "SOP: criterios de Rotterdam (2 de 3)",
+      "reverso": "1. Oligo/anovulación\n2. Hiperandrogenismo (clínico o bioquímico)\n3. Ovario poliquístico (≥ 20 folículos o ≥ 10 mL)\nDescartar: TSH, prolactina, 17-OH-progesterona."
+    },
+    {
+      "id": "gine-f02",
+      "tipo": "concepto",
+      "frente": "SOP: tratamiento según objetivo",
+      "reverso": "Regular ciclos / hirsutismo: anticonceptivo combinado (± espironolactona)\nEmbarazo: letrozol\nMetabólico: bajar de peso ± metformina"
+    },
+    {
+      "id": "gine-f03",
+      "tipo": "concepto",
+      "frente": "Amenorrea: ¿dónde está la falla?",
+      "reverso": "FSH/LH altas → ovario (Turner, insuficiencia ovárica)\nFSH/LH bajas → hipotálamo/hipófisis (ejercicio, Kallmann, Sheehan)\nHormonas normales + sin sangrado → útero (Asherman)"
+    },
+    {
+      "id": "gine-f04",
+      "tipo": "concepto",
+      "frente": "Densitometría (T-score)",
+      "reverso": "Normal: ≥ -1\nOsteopenia: -1 a -2.5\nOsteoporosis: ≤ -2.5 o fractura por fragilidad\n1.ª línea: bisfosfonato + calcio + vitamina D"
+    },
+    {
+      "id": "gine-f05",
+      "tipo": "mnemotecnia",
+      "frente": "Terapia hormonal en menopausia",
+      "reverso": "¿Tiene útero? → Estrógeno + Progestágeno\n¿Sin útero? → Estrógeno solo\nMejor antes de 60 años o < 10 años de menopausia.\nNo: cáncer de mama, TEP/TVP, hepatopatía, sangrado sin estudiar."
+    }
+  ]
 }

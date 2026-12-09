@@ -40,7 +40,7 @@ export function vistaJuegos() {
         <div class="lista">${m.sistemas.map((x) => `<button class="item" data-sis="${x.id}">
           <span class="ic" style="background:${x.color}22;color:${x.color}">${ico(x.icono)}</span>
           <span class="tx"><b>${esc(x.nombre)}</b></span>${ico('chev', { cls: 'chev' })}</button>`).join('')}</div>`).join('')}
-      <div class="sub" style="text-align:center;font-size:13px">Pronto: Dermatología, Ginecología, Traumatología…</div>`;
+      <div class="sub" style="text-align:center;font-size:13px">Pronto: Dermatología, Pediatría, Traumatología…</div>`;
     cont.querySelectorAll('[data-ir]').forEach((b) => b.addEventListener('click', () => irA(b.dataset.ir)));
     cont.querySelectorAll('[data-sis]').forEach((b) => b.addEventListener('click', () => nav.abrir(vistaSistema, b.dataset.sis)));
   }

@@ -1,4 +1,4 @@
-const VERSION = 'medapp-beta-3';
+const VERSION = 'medapp-beta-4';
 const ARCHIVOS = [
   './',
   'index.html',

@@ -90,6 +90,426 @@
       "correcta": 1,
       "pista": "Betalactámico + algo que cubra atípicos.",
       "explicacion": "En NAC hospitalizada sin riesgo de Pseudomonas/MRSA se usa betalactámico (ceftriaxona) + macrólido (azitromicina), o una fluoroquinolona respiratoria sola (levofloxacino/moxifloxacino). Ambas opciones son válidas en las guías ATS/IDSA."
+    },
+    {
+      "id": "neumo-c07",
+      "titulo": "Ronca y se duerme manejando",
+      "caso": "Hombre de 52 años con IMC 36 y cuello corto. Su esposa refiere ronquidos intensos y pausas respiratorias mientras duerme. Él tiene somnolencia diurna excesiva y cefalea matutina. Es hipertenso.",
+      "pregunta": "¿Cuál es el estudio de elección (estándar de oro) para confirmar el diagnóstico?",
+      "opciones": [
+        "Espirometría",
+        "Polisomnografía",
+        "Gasometría arterial",
+        "Radiografía de tórax"
+      ],
+      "correcta": 1,
+      "pista": "Se estudia durante el sueño.",
+      "explicacion": "Apnea obstructiva del sueño. El estándar de oro es la polisomnografía (registra sueño, flujo, esfuerzo y saturación); la poligrafía respiratoria domiciliaria es una alternativa más sencilla. Gravedad por índice apnea-hipopnea (IAH): leve 5–14, moderada 15–29, grave ≥ 30. Tratamiento: bajar de peso, evitar alcohol y sedantes, y CPAP en moderada-grave o sintomática."
+    },
+    {
+      "id": "neumo-c08",
+      "titulo": "Su IAH es de 34",
+      "caso": "Mismo paciente con apnea del sueño: la polisomnografía reporta un índice apnea-hipopnea de 34 eventos por hora con desaturaciones hasta 78 %.",
+      "pregunta": "¿Cuál es la gravedad y el tratamiento de elección?",
+      "opciones": [
+        "Leve; solo higiene del sueño",
+        "Grave; CPAP",
+        "Moderada; dispositivo de avance mandibular",
+        "Grave; oxígeno nocturno solo"
+      ],
+      "correcta": 1,
+      "pista": "IAH ≥ 30.",
+      "explicacion": "IAH ≥ 30 = AOS grave. El tratamiento de elección es la CPAP (presión positiva continua), junto con pérdida de peso. Los dispositivos de avance mandibular son opción en casos leves-moderados o si no tolera la CPAP. El oxígeno solo no corrige las apneas."
+    },
+    {
+      "id": "neumo-c09",
+      "titulo": "Neumonía en casa, sin comorbilidades",
+      "caso": "Hombre de 34 años, sano, con fiebre, tos productiva y consolidación en lóbulo inferior derecho. CURB-65 de 0. Se decide manejo ambulatorio.",
+      "pregunta": "¿Cuál es un tratamiento empírico de primera línea?",
+      "opciones": [
+        "Amoxicilina 1 g VO cada 8 h",
+        "Ceftriaxona IV + azitromicina IV",
+        "Vancomicina IV",
+        "Oseltamivir"
+      ],
+      "correcta": 0,
+      "pista": "Paciente sano, de manejo en casa.",
+      "explicacion": "NAC ambulatoria sin comorbilidades (ATS/IDSA): amoxicilina 1 g cada 8 h, o doxiciclina 100 mg cada 12 h; un macrólido solo si la resistencia local del neumococo a macrólidos es < 25 %. Con comorbilidades (DM, EPOC, cardiopatía, nefropatía): amoxicilina/clavulanato + macrólido o doxiciclina, o fluoroquinolona respiratoria sola."
+    },
+    {
+      "id": "neumo-c10",
+      "titulo": "Neumonía con diarrea y confusión",
+      "caso": "Hombre de 63 años, fumador, que regresó de un hotel con aire acondicionado. Presenta fiebre alta, tos, diarrea y confusión. Na⁺ 128 mEq/L. Radiografía con consolidación.",
+      "pregunta": "¿Qué estudio confirma rápido el agente más probable?",
+      "opciones": [
+        "Antígeno urinario de Legionella",
+        "Baciloscopia",
+        "Prueba rápida de influenza",
+        "Hemocultivo para Staphylococcus"
+      ],
+      "correcta": 0,
+      "pista": "Neumonía + diarrea + hiponatremia.",
+      "explicacion": "Legionella pneumophila: neumonía atípica grave con síntomas gastrointestinales (diarrea), confusión e hiponatremia; asociada a sistemas de agua y aire acondicionado. Se diagnostica con antígeno urinario. Tratamiento: macrólido (azitromicina) o fluoroquinolona (levofloxacino)."
+    },
+    {
+      "id": "neumo-c11",
+      "titulo": "Tos seca en un estudiante",
+      "caso": "Estudiante de 20 años con 10 días de malestar, cefalea, mialgias y tos seca persistente; ha ido empeorando poco a poco. Febrícula. La radiografía muestra infiltrado intersticial bilateral que \"se ve peor de lo que suena\".",
+      "pregunta": "¿Cuál es el agente más probable?",
+      "opciones": [
+        "Streptococcus pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Klebsiella pneumoniae",
+        "Pseudomonas aeruginosa"
+      ],
+      "correcta": 1,
+      "pista": "Neumonía atípica en adulto joven.",
+      "explicacion": "Mycoplasma pneumoniae: causa más común de neumonía atípica en jóvenes; inicio gradual, tos seca, síntomas extrapulmonares y disociación clínico-radiológica. No responde a betalactámicos (no tiene pared celular): se trata con macrólido (azitromicina) o doxiciclina."
+    },
+    {
+      "id": "neumo-c12",
+      "titulo": "Calcula el CURB-65",
+      "caso": "Mujer de 72 años con neumonía. Está orientada. FR 32 rpm, PA 100/58 mmHg, BUN 25 mg/dL.",
+      "pregunta": "¿Cuál es su puntaje CURB-65 y qué se recomienda?",
+      "opciones": [
+        "1; manejo ambulatorio",
+        "2; considerar hospitalización breve",
+        "4; hospitalizar y valorar UCI",
+        "5; alta con antibiótico oral"
+      ],
+      "correcta": 2,
+      "pista": "Cuenta: confusión, urea, FR, presión y edad.",
+      "explicacion": "CURB-65: Confusión, Urea (BUN > 19 mg/dL o urea > 7 mmol/L), FR ≥ 30, PAS < 90 o PAD ≤ 60, edad ≥ 65. Aquí: BUN + FR + PAD + edad = 4. Riesgo: 0–1 ambulatorio; 2 hospitalización; 3–5 grave, hospitalizar y valorar UCI."
+    },
+    {
+      "id": "neumo-c13",
+      "titulo": "Influenza en adulto mayor",
+      "caso": "Hombre de 70 años con diabetes. Hace 36 horas inició con fiebre súbita, mialgias, cefalea y tos seca. Prueba rápida de influenza A positiva.",
+      "pregunta": "¿Cuál es el tratamiento indicado?",
+      "opciones": [
+        "Amoxicilina",
+        "Oseltamivir 75 mg VO cada 12 h por 5 días",
+        "Dexametasona",
+        "Aciclovir"
+      ],
+      "correcta": 1,
+      "pista": "Antiviral, idealmente en las primeras 48 h.",
+      "explicacion": "Influenza en paciente de alto riesgo (≥ 65 años, diabetes): oseltamivir 75 mg cada 12 h por 5 días, idealmente en las primeras 48 h (en grupos de riesgo o graves se da aunque pasen más). Los corticoides no se recomiendan en influenza. La vacunación anual es la mejor prevención."
+    },
+    {
+      "id": "neumo-c14",
+      "titulo": "COVID con oxígeno",
+      "caso": "Hombre de 58 años con COVID-19 confirmado, 8 días de evolución, disnea y saturación de 89 % al aire ambiente. Se hospitaliza con oxígeno suplementario.",
+      "pregunta": "¿Qué fármaco ha demostrado reducir la mortalidad en su caso?",
+      "opciones": [
+        "Dexametasona 6 mg al día",
+        "Azitromicina",
+        "Ivermectina",
+        "Hidroxicloroquina"
+      ],
+      "correcta": 0,
+      "pista": "Funciona solo si el paciente necesita oxígeno.",
+      "explicacion": "En COVID-19 que requiere oxígeno, la dexametasona 6 mg al día (hasta 10 días) reduce la mortalidad (estudio RECOVERY). En pacientes SIN requerimiento de oxígeno no se recomienda. En ambulatorios de alto riesgo, en los primeros días, se puede usar nirmatrelvir/ritonavir. Ivermectina, hidroxicloroquina y azitromicina no tienen beneficio."
+    },
+    {
+      "id": "neumo-c15",
+      "titulo": "PPD positivo en enfermera",
+      "caso": "Enfermera de 29 años, asintomática, con PPD de 12 mm en su examen de ingreso. Radiografía de tórax normal.",
+      "pregunta": "¿Cuál es la conducta?",
+      "opciones": [
+        "Iniciar HRZE",
+        "Tratar tuberculosis latente (por ejemplo, isoniazida 6–9 meses o rifampicina 4 meses)",
+        "No hacer nada",
+        "Repetir el PPD en 1 año"
+      ],
+      "correcta": 1,
+      "pista": "Asintomática con radiografía normal.",
+      "explicacion": "Trabajador de salud: PPD ≥ 10 mm es positivo. Sin síntomas y con radiografía normal = TB latente: se trata para evitar la reactivación (isoniazida 6–9 meses, rifampicina 4 meses o isoniazida + rifapentina semanal 3 meses). Cortes del PPD: ≥ 5 mm (VIH, contactos, inmunosuprimidos), ≥ 10 mm (otros riesgos, personal de salud), ≥ 15 mm (sin riesgo)."
+    },
+    {
+      "id": "neumo-c16",
+      "titulo": "Prueba rápida para TB",
+      "caso": "Hombre de 41 años con tos de 6 semanas, fiebre vespertina, sudoración nocturna y pérdida de peso. Radiografía con cavitación apical.",
+      "pregunta": "¿Qué prueba molecular detecta en horas el bacilo y la resistencia a rifampicina?",
+      "opciones": [
+        "Prueba de tuberculina (PPD)",
+        "Xpert MTB/RIF (GeneXpert)",
+        "Cultivo en Löwenstein-Jensen",
+        "Tinción de Gram"
+      ],
+      "correcta": 1,
+      "pista": "Es una PCR.",
+      "explicacion": "Xpert MTB/RIF detecta Mycobacterium tuberculosis y la resistencia a rifampicina en unas 2 horas. La baciloscopia (Ziehl-Neelsen) es rápida pero menos sensible; el cultivo (Löwenstein-Jensen) es el estándar de oro y permite antibiograma, pero tarda semanas. El PPD solo indica infección, no enfermedad activa."
+    },
+    {
+      "id": "neumo-c17",
+      "titulo": "No responde al tratamiento",
+      "caso": "Paciente con tuberculosis pulmonar que no mejora con HRZE. El antibiograma muestra resistencia a isoniazida y rifampicina.",
+      "pregunta": "¿Cómo se clasifica?",
+      "opciones": [
+        "TB monorresistente",
+        "TB multirresistente (MDR-TB)",
+        "TB latente",
+        "TB extensamente resistente"
+      ],
+      "correcta": 1,
+      "pista": "Resistencia a los dos fármacos más importantes.",
+      "explicacion": "MDR-TB: resistencia al menos a isoniazida y rifampicina. Pre-XDR: MDR + resistencia a una fluoroquinolona. XDR (definición OMS 2021): MDR + fluoroquinolona + bedaquilina o linezolid. Requiere esquemas de segunda línea con especialista."
+    },
+    {
+      "id": "neumo-c18",
+      "titulo": "Fumador con disnea progresiva",
+      "caso": "Hombre de 64 años con índice tabáquico de 40 paquetes-año, tos productiva crónica y disnea progresiva. Espirometría posbroncodilatador: FEV₁/FVC 0.58, FEV₁ 55 % del predicho.",
+      "pregunta": "¿Cuál es el diagnóstico y el grado GOLD de obstrucción?",
+      "opciones": [
+        "Asma; obstrucción reversible",
+        "EPOC GOLD 2 (moderado)",
+        "EPOC GOLD 3 (grave)",
+        "Fibrosis pulmonar; patrón restrictivo"
+      ],
+      "correcta": 1,
+      "pista": "FEV₁ entre 50 y 79 %.",
+      "explicacion": "EPOC: FEV₁/FVC < 0.70 posbroncodilatador. Grado GOLD por FEV₁: 1 ≥ 80 %; 2 50–79 %; 3 30–49 %; 4 < 30 %. El grado mide la obstrucción; el tratamiento se guía por los grupos A, B y E (síntomas y exacerbaciones)."
+    },
+    {
+      "id": "neumo-c19",
+      "titulo": "Dos exacerbaciones al año",
+      "caso": "Paciente con EPOC GOLD 2, mMRC 2. En el último año tuvo 2 exacerbaciones moderadas tratadas con antibiótico y esteroide. Eosinófilos en sangre: 350 células/µL.",
+      "pregunta": "¿Cuál es su grupo GOLD y el tratamiento más adecuado?",
+      "opciones": [
+        "Grupo A; broncodilatador de rescate",
+        "Grupo B; LABA + LAMA",
+        "Grupo E; LABA + LAMA, considerando agregar corticoide inhalado (triple)",
+        "Grupo E; corticoide inhalado solo"
+      ],
+      "correcta": 2,
+      "pista": "≥ 2 exacerbaciones moderadas = grupo E.",
+      "explicacion": "GOLD: grupo A (pocos síntomas, sin exacerbaciones), B (más síntomas, mMRC ≥ 2 o CAT ≥ 10) y E (≥ 2 exacerbaciones moderadas o ≥ 1 hospitalización en el año). En E: LABA + LAMA; con eosinófilos ≥ 300 se considera triple terapia con ICS. El ICS nunca se usa solo en EPOC."
+    },
+    {
+      "id": "neumo-c20",
+      "titulo": "EPOC exacerbado y somnoliento",
+      "caso": "Paciente con EPOC en exacerbación grave, somnoliento pero despierta al llamado. Gasometría: pH 7.29, PaCO₂ 64 mmHg, PaO₂ 52 mmHg.",
+      "pregunta": "¿Qué soporte ventilatorio está indicado?",
+      "opciones": [
+        "Oxígeno al 100 % con mascarilla",
+        "Ventilación mecánica no invasiva (BiPAP)",
+        "Ninguno; solo broncodilatadores",
+        "Traqueostomía"
+      ],
+      "correcta": 1,
+      "pista": "Acidosis respiratoria hipercápnica.",
+      "explicacion": "En exacerbación de EPOC con acidosis respiratoria (pH ≤ 7.35 y PaCO₂ ≥ 45 mmHg) la ventilación no invasiva reduce la necesidad de intubación y la mortalidad. El oxígeno se titula para SatO₂ 88–92 % (dar de más empeora la hipercapnia). Si falla la VNI o hay deterioro neurológico grave: intubación."
+    },
+    {
+      "id": "neumo-c21",
+      "titulo": "Asma leve",
+      "caso": "Mujer de 23 años con asma: síntomas 2 veces al mes y sin despertares nocturnos. Usa salbutamol a demanda.",
+      "pregunta": "Según GINA (track 1, preferido), ¿cuál es el tratamiento recomendado?",
+      "opciones": [
+        "Salbutamol a demanda solo",
+        "Budesonida-formoterol a dosis baja a demanda",
+        "Montelukast diario",
+        "Prednisona oral"
+      ],
+      "correcta": 1,
+      "pista": "GINA ya no recomienda SABA solo.",
+      "explicacion": "GINA (track 1, preferido): en pasos 1–2, budesonida-formoterol (ICS-formoterol) a dosis baja a demanda; reduce exacerbaciones graves frente al SABA solo. Pasos 3–4: ICS-formoterol de mantenimiento y rescate (MART). Paso 5: referir y considerar LAMA o biológicos."
+    },
+    {
+      "id": "neumo-c22",
+      "titulo": "Tórax silencioso",
+      "caso": "Joven de 17 años con crisis asmática: no puede hablar, está somnoliento, SatO₂ 88 % y a la auscultación casi no se escucha entrada de aire.",
+      "pregunta": "¿Cómo se clasifica la crisis?",
+      "opciones": [
+        "Leve",
+        "Moderada",
+        "Grave",
+        "Con amenaza a la vida"
+      ],
+      "correcta": 3,
+      "pista": "Que ya no se escuchen sibilancias no es buena noticia.",
+      "explicacion": "Tórax silente, alteración del estado de conciencia, cianosis, esfuerzo respiratorio débil o PEF < 33 % indican crisis con amenaza vital. Manejo urgente: oxígeno, SABA + ipratropio nebulizados continuos, corticoide sistémico, sulfato de magnesio IV y valorar intubación."
+    },
+    {
+      "id": "neumo-c23",
+      "titulo": "Tráquea desviada",
+      "caso": "Joven de 22 años tras herida en tórax: disnea intensa, hipotensión 80/50, ingurgitación yugular, tráquea desviada a la izquierda y ausencia de murmullo vesicular en hemitórax derecho.",
+      "pregunta": "¿Cuál es la conducta inmediata?",
+      "opciones": [
+        "Radiografía de tórax urgente",
+        "Descompresión inmediata con aguja y después sonda pleural",
+        "Intubación y observar",
+        "Pericardiocentesis"
+      ],
+      "correcta": 1,
+      "pista": "El diagnóstico es clínico y no hay tiempo para imagen.",
+      "explicacion": "Neumotórax a tensión: diagnóstico CLÍNICO (desviación traqueal contralateral, hipotensión, ingurgitación yugular, sin ruidos respiratorios). Descompresión inmediata con aguja (2.º espacio intercostal línea medioclavicular o 4.º–5.º espacio en línea axilar anterior), seguida de sonda pleural. No se espera a la radiografía."
+    },
+    {
+      "id": "neumo-c24",
+      "titulo": "TEP con hipotensión",
+      "caso": "Mujer de 50 años, 10 días después de una cirugía de cadera, con disnea súbita, PA 78/50 mmHg pese a líquidos y FC 128. AngioTAC con trombo en arterias pulmonares principales. Sin contraindicaciones para sangrado.",
+      "pregunta": "¿Cuál es el tratamiento?",
+      "opciones": [
+        "Solo heparina de bajo peso molecular",
+        "Trombólisis sistémica (alteplasa) + anticoagulación",
+        "Aspirina",
+        "Filtro de vena cava de inmediato"
+      ],
+      "correcta": 1,
+      "pista": "TEP de alto riesgo (inestable).",
+      "explicacion": "TEP de alto riesgo (choque o hipotensión persistente): trombólisis sistémica (alteplasa) junto con heparina no fraccionada. Si está contraindicada: embolectomía quirúrgica o dirigida por catéter. TEP estable: anticoagulación (HBPM o anticoagulantes orales directos como apixabán o rivaroxabán)."
+    },
+    {
+      "id": "neumo-c25",
+      "titulo": "¿Dímero o angioTAC?",
+      "caso": "Hombre de 45 años con pierna izquierda edematosa y dolorosa, FC 110, disnea súbita, sin otro diagnóstico más probable que TEP.",
+      "pregunta": "Con la escala de Wells, ¿cuál es el siguiente paso?",
+      "opciones": [
+        "Dímero D primero",
+        "AngioTAC pulmonar directa",
+        "Alta con analgésico",
+        "Gammagrama V/Q solo si hay embarazo"
+      ],
+      "correcta": 1,
+      "pista": "Suma: signos de TVP (3) + TEP más probable (3) + FC > 100 (1.5).",
+      "explicacion": "Wells = 7.5 → TEP probable (> 4): angioTAC directa. Si fuera ≤ 4 (improbable) se pide primero el dímero D: si es negativo (con el corte ajustado por edad en > 50 años) se descarta; si es positivo, angioTAC."
+    },
+    {
+      "id": "neumo-c26",
+      "titulo": "Fumador con sodio bajo",
+      "caso": "Hombre de 66 años, fumador de 50 paquetes-año, con tos, pérdida de peso y una masa hiliar central. Na⁺ 122 mEq/L con osmolaridad urinaria alta y euvolemia.",
+      "pregunta": "¿Cuál es el tipo histológico más probable?",
+      "opciones": [
+        "Adenocarcinoma",
+        "Carcinoma de células pequeñas",
+        "Mesotelioma",
+        "Hamartoma"
+      ],
+      "correcta": 1,
+      "pista": "Central + síndrome paraneoplásico por ADH.",
+      "explicacion": "Carcinoma de células pequeñas (microcítico): central, muy ligado al tabaco, de crecimiento rápido; se asocia a SIADH (hiponatremia), Cushing ectópico (ACTH) y Lambert-Eaton. Suele diagnosticarse ya diseminado y se trata con quimioterapia (± radioterapia). El epidermoide también es central y se asocia a hipercalcemia (PTHrP)."
+    },
+    {
+      "id": "neumo-c27",
+      "titulo": "Nódulo en una no fumadora",
+      "caso": "Mujer de 52 años que nunca ha fumado, con un nódulo periférico de 2.5 cm en el lóbulo superior derecho, encontrado de forma incidental.",
+      "pregunta": "¿Cuál es el tipo de cáncer pulmonar más frecuente en no fumadores?",
+      "opciones": [
+        "Carcinoma epidermoide",
+        "Adenocarcinoma",
+        "Carcinoma de células pequeñas",
+        "Carcinoide"
+      ],
+      "correcta": 1,
+      "pista": "Suele ser periférico.",
+      "explicacion": "El adenocarcinoma es el cáncer pulmonar más frecuente en general, en mujeres y en no fumadores; suele ser periférico. Tiene mutaciones tratables (EGFR, ALK), por lo que se hace estudio molecular. En etapas I–II el tratamiento es quirúrgico. El diagnóstico se confirma con biopsia."
+    },
+    {
+      "id": "neumo-c28",
+      "titulo": "Picapedrero con nódulos",
+      "caso": "Hombre de 55 años que trabajó 25 años cortando piedra y en minas. Disnea progresiva. Radiografía: múltiples nódulos en lóbulos superiores y calcificación en \"cáscara de huevo\" de ganglios hiliares.",
+      "pregunta": "¿Cuál es el diagnóstico y qué infección tiene más riesgo de desarrollar?",
+      "opciones": [
+        "Asbestosis; aspergilosis",
+        "Silicosis; tuberculosis",
+        "Sarcoidosis; neumocistosis",
+        "Antracosis; histoplasmosis"
+      ],
+      "correcta": 1,
+      "pista": "Exposición a sílice.",
+      "explicacion": "Silicosis (sílice: canteras, minas, chorro de arena): nódulos en lóbulos superiores y ganglios hiliares con calcificación en cáscara de huevo. Aumenta el riesgo de tuberculosis y de cáncer pulmonar. La asbestosis afecta lóbulos inferiores, da placas pleurales y aumenta el riesgo de mesotelioma."
+    },
+    {
+      "id": "neumo-c29",
+      "titulo": "Crepitantes como velcro",
+      "caso": "Hombre de 68 años, exfumador, con disnea progresiva y tos seca de 1 año. Acropaquia y crepitantes \"en velcro\" en ambas bases. Espirometría con patrón restrictivo y DLCO baja. TACAR con panal de abejas basal y subpleural.",
+      "pregunta": "¿Qué tratamiento enlentece la progresión?",
+      "opciones": [
+        "Prednisona a dosis altas",
+        "Antifibróticos: pirfenidona o nintedanib",
+        "Broncodilatadores",
+        "Antibióticos"
+      ],
+      "correcta": 1,
+      "pista": "Patrón de neumonía intersticial usual.",
+      "explicacion": "Fibrosis pulmonar idiopática (patrón NIU en TACAR: panal de abejas basal y subpleural, bronquiectasias por tracción). Los antifibróticos (pirfenidona o nintedanib) enlentecen la caída de la FVC. Los esteroides no sirven y pueden dañar. Se refiere a trasplante pulmonar."
+    },
+    {
+      "id": "neumo-c30",
+      "titulo": "Cría palomas",
+      "caso": "Hombre de 47 años que cría palomas desde hace 10 años. Tiene episodios de tos, disnea y fiebre unas horas después de limpiar los palomares, que mejoran cuando se aleja. TACAR con micronódulos centrolobulillares y vidrio deslustrado.",
+      "pregunta": "¿Cuál es el diagnóstico y la medida más importante?",
+      "opciones": [
+        "Asma ocupacional; salbutamol",
+        "Neumonitis por hipersensibilidad; evitar el antígeno (± corticoide)",
+        "Histoplasmosis; anfotericina",
+        "Tuberculosis; HRZE"
+      ],
+      "correcta": 1,
+      "pista": "Polvo orgánico de aves.",
+      "explicacion": "Neumonitis por hipersensibilidad (pulmón del criador de aves): reacción inmunológica a polvos orgánicos (aves, heno húmedo en granjeros, hongos). La medida clave es evitar la exposición; en casos importantes se agregan corticoides. Imagen típica: micronódulos centrolobulillares, vidrio deslustrado y atrapamiento aéreo."
+    },
+    {
+      "id": "neumo-c31",
+      "titulo": "Corazón del otro lado",
+      "caso": "Hombre de 25 años con bronquiectasias, sinusitis crónica e infertilidad. La radiografía muestra el corazón del lado derecho (dextrocardia).",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Fibrosis quística",
+        "Síndrome de Kartagener (discinesia ciliar primaria)",
+        "Déficit de alfa-1 antitripsina",
+        "Aspergilosis broncopulmonar alérgica"
+      ],
+      "correcta": 1,
+      "pista": "Situs inversus + bronquiectasias + sinusitis.",
+      "explicacion": "Síndrome de Kartagener: discinesia ciliar primaria con la tríada situs inversus, sinusitis crónica y bronquiectasias; también infertilidad por espermatozoides inmóviles. La fibrosis quística es la causa genética más común de bronquiectasias (se diagnostica con cloro en sudor)."
+    },
+    {
+      "id": "neumo-c32",
+      "titulo": "Bola en una caverna vieja",
+      "caso": "Hombre de 50 años con antecedente de tuberculosis tratada hace años. Presenta hemoptisis leve. La TAC muestra una masa redondeada dentro de una cavidad antigua, rodeada de un halo de aire en forma de media luna que cambia de posición al girar al paciente.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Absceso pulmonar",
+        "Aspergiloma",
+        "Cáncer pulmonar cavitado",
+        "Reactivación de tuberculosis"
+      ],
+      "correcta": 1,
+      "pista": "Signo de la media luna.",
+      "explicacion": "Aspergiloma: bola de hongos (Aspergillus) que coloniza una cavidad preexistente, típicamente por TB antigua; da el signo de la media luna. Puede ser asintomático o causar hemoptisis. Si es asintomático se observa; si hay hemoptisis importante: cirugía o embolización. La aspergilosis invasiva (inmunosuprimidos) se trata con voriconazol."
+    },
+    {
+      "id": "neumo-c33",
+      "titulo": "Fue a una cueva",
+      "caso": "Joven de 26 años que hace 2 semanas exploró una cueva con murciélagos. Presenta fiebre, tos seca y malestar. La radiografía muestra infiltrados nodulares con adenopatías hiliares.",
+      "pregunta": "¿Cuál es el agente más probable?",
+      "opciones": [
+        "Coccidioides immitis",
+        "Histoplasma capsulatum",
+        "Cryptococcus neoformans",
+        "Mycoplasma pneumoniae"
+      ],
+      "correcta": 1,
+      "pista": "Excremento de murciélagos y aves.",
+      "explicacion": "Histoplasmosis: hongo dimórfico del guano de murciélagos y aves (cuevas, gallineros). En inmunocompetentes suele ser autolimitada; si es moderada o prolongada se da itraconazol, y anfotericina B en casos graves o diseminados (VIH). La coccidioidomicosis es de zonas desérticas (norte de México); el criptococo, de excremento de paloma, da meningitis en VIH."
+    },
+    {
+      "id": "neumo-c34",
+      "titulo": "CO₂ atrapado",
+      "caso": "Paciente con EPOC grave. Gasometría al aire ambiente: PaO₂ 55 mmHg, PaCO₂ 58 mmHg, pH 7.33.",
+      "pregunta": "¿Qué tipo de insuficiencia respiratoria presenta?",
+      "opciones": [
+        "Tipo I (hipoxémica) solamente",
+        "Tipo II (hipercápnica)",
+        "No hay insuficiencia respiratoria",
+        "Por cortocircuito puro"
+      ],
+      "correcta": 1,
+      "pista": "Mira la PaCO₂.",
+      "explicacion": "Insuficiencia respiratoria: PaO₂ < 60 mmHg. Tipo I (hipoxémica): PaCO₂ normal o baja (neumonía, edema, TEP, fibrosis). Tipo II (hipercápnica): PaCO₂ > 45 mmHg por falla de la ventilación (EPOC, obesidad-hipoventilación, enfermedades neuromusculares, sedantes). En la tipo II se usa oxígeno controlado y, si hay acidosis, VNI (BiPAP)."
     }
   ],
   "quiensoy": [
@@ -140,6 +560,54 @@
         "Asma",
         "Fibrosis pulmonar"
       ]
+    },
+    {
+      "id": "neumo-q04",
+      "respuesta": "EPOC",
+      "pistas": [
+        "Casi siempre llego después de muchos años de fumar.",
+        "Mi obstrucción no es reversible.",
+        "En la espirometría el FEV₁/FVC queda por debajo de 0.70.",
+        "Me clasifican en grupos A, B y E."
+      ],
+      "opciones": [
+        "Asma",
+        "EPOC",
+        "Fibrosis pulmonar",
+        "Bronquiectasias"
+      ]
+    },
+    {
+      "id": "neumo-q05",
+      "respuesta": "Apnea obstructiva del sueño",
+      "pistas": [
+        "Me encantan el cuello corto y la obesidad.",
+        "Tu pareja se da cuenta antes que tú.",
+        "Te dejo somnoliento todo el día.",
+        "Me diagnostican con polisomnografía y me tratan con CPAP."
+      ],
+      "opciones": [
+        "Narcolepsia",
+        "Apnea obstructiva del sueño",
+        "Insomnio",
+        "Hipotiroidismo"
+      ]
+    },
+    {
+      "id": "neumo-q06",
+      "respuesta": "Neumotórax a tensión",
+      "pistas": [
+        "Soy aire donde no debo estar.",
+        "Empujo la tráquea hacia el otro lado.",
+        "Bajo la presión e ingurgito las yugulares.",
+        "No esperes la radiografía: me tratan con una aguja."
+      ],
+      "opciones": [
+        "Derrame pleural masivo",
+        "Neumotórax a tensión",
+        "Taponamiento cardiaco",
+        "Atelectasia"
+      ]
     }
   ],
   "flashcards": [
@@ -178,6 +646,42 @@
       "tipo": "concepto",
       "frente": "Estudio de elección en bronquiectasias",
       "reverso": "TACAR: bronquio más ancho que su arteria (anillo de sello), sin afilamiento distal."
+    },
+    {
+      "id": "neumo-f07",
+      "tipo": "mnemotecnia",
+      "frente": "CURB-65",
+      "reverso": "C: Confusión\nU: Urea (BUN > 19 mg/dL)\nR: Respiración ≥ 30\nB: Blood pressure (PAS < 90 o PAD ≤ 60)\n65: edad ≥ 65\n0–1 casa · 2 hospital · 3–5 grave"
+    },
+    {
+      "id": "neumo-f08",
+      "tipo": "concepto",
+      "frente": "Grados GOLD por FEV₁ (con FEV₁/FVC < 0.70)",
+      "reverso": "GOLD 1: ≥ 80 %\nGOLD 2: 50–79 %\nGOLD 3: 30–49 %\nGOLD 4: < 30 %\nGrupos: A, B (síntomas) y E (exacerbaciones)."
+    },
+    {
+      "id": "neumo-f09",
+      "tipo": "concepto",
+      "frente": "Cortes del PPD",
+      "reverso": "≥ 5 mm: VIH, contactos recientes, inmunosuprimidos\n≥ 10 mm: otros factores de riesgo, personal de salud\n≥ 15 mm: personas sin factores de riesgo"
+    },
+    {
+      "id": "neumo-f10",
+      "tipo": "concepto",
+      "frente": "Escala de Wells para TEP",
+      "reverso": "Signos de TVP 3 · TEP más probable 3 · FC > 100: 1.5 · Inmovilización/cirugía 1.5 · TVP/TEP previa 1.5 · Hemoptisis 1 · Cáncer 1\n> 4: angioTAC · ≤ 4: dímero D primero"
+    },
+    {
+      "id": "neumo-f11",
+      "tipo": "concepto",
+      "frente": "Cáncer pulmonar: tipos clave",
+      "reverso": "Adenocarcinoma: periférico, el más común, no fumadores.\nEpidermoide: central, fumadores, hipercalcemia (PTHrP).\nCélulas pequeñas: central, SIADH, Cushing ectópico, Lambert-Eaton."
+    },
+    {
+      "id": "neumo-f12",
+      "tipo": "mnemotecnia",
+      "frente": "Neumoconiosis: arriba o abajo",
+      "reverso": "Arriba (lóbulos superiores): Sílice y Carbón (\"SC\" = Sube al Cielo).\nAbajo: Asbesto → placas pleurales y mesotelioma.\nSilicosis → más riesgo de TB."
     }
   ]
 }

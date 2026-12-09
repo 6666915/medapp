@@ -15,15 +15,334 @@
       "correcta": 1,
       "pista": "La IgM indica infección reciente.",
       "explicacion": "HBsAg positivo + IgM anti-HBc positivo = hepatitis B aguda. Si el HBsAg persiste más de 6 meses se considera crónica. Anti-HBs aislado positivo = vacunado; anti-HBs + anti-HBc IgG = infección pasada resuelta. Si evoluciona a crónica, el tratamiento actual es tenofovir o entecavir."
+    },
+    {
+      "id": "hepato-c02",
+      "titulo": "Ictericia tras unos mariscos",
+      "caso": "Joven de 20 años con fiebre, náusea, malestar y luego ictericia, 4 semanas después de comer mariscos crudos en la playa. ALT 1,800 U/L.",
+      "pregunta": "¿Qué marcador confirma la infección aguda?",
+      "opciones": [
+        "IgG anti-VHA",
+        "IgM anti-VHA",
+        "HBsAg",
+        "Anti-VHC"
+      ],
+      "correcta": 1,
+      "pista": "La IgM indica infección reciente.",
+      "explicacion": "Hepatitis A: transmisión fecal-oral, autolimitada, NO se cronifica. Diagnóstico de infección aguda: IgM anti-VHA (la IgG indica infección pasada o vacunación). Tratamiento de soporte. Prevención: vacuna e higiene. Rara vez causa falla hepática aguda (más riesgo en mayores o con hepatopatía previa)."
+    },
+    {
+      "id": "hepato-c03",
+      "titulo": "Hepatitis B crónica",
+      "caso": "Hombre de 40 años con HBsAg positivo desde hace más de 6 meses, HBeAg positivo, ADN-VHB de 2 × 10⁶ UI/mL y ALT 2 veces el límite superior.",
+      "pregunta": "¿Cuál es el tratamiento de primera línea?",
+      "opciones": [
+        "Interferón alfa",
+        "Tenofovir o entecavir",
+        "Lamivudina",
+        "Adefovir"
+      ],
+      "correcta": 1,
+      "pista": "Antivirales con alta barrera a la resistencia.",
+      "explicacion": "Hepatitis B crónica (HBsAg > 6 meses) con replicación activa y ALT elevada o fibrosis: tenofovir (TDF o TAF) o entecavir, por su alta potencia y alta barrera a la resistencia. Lamivudina y adefovir ya no se recomiendan como primera línea; el interferón casi no se usa. Vigilar hepatocarcinoma con ultrasonido ± AFP cada 6 meses en los grupos de riesgo."
+    },
+    {
+      "id": "hepato-c04",
+      "titulo": "Hepatitis C",
+      "caso": "Mujer de 50 años con antecedente de transfusión en 1988. Anti-VHC positivo y ARN-VHC detectable. Sin cirrosis.",
+      "pregunta": "¿Cuál es el tratamiento actual?",
+      "opciones": [
+        "Interferón pegilado + ribavirina",
+        "Antivirales de acción directa pangenotípicos (sofosbuvir/velpatasvir 12 semanas)",
+        "Telaprevir + ribavirina",
+        "No tratar si no tiene cirrosis"
+      ],
+      "correcta": 1,
+      "pista": "Curación > 95 %.",
+      "explicacion": "Hepatitis C: el anti-VHC indica exposición; el ARN-VHC confirma infección activa. Se trata a casi todos con antivirales de acción directa pangenotípicos (sofosbuvir/velpatasvir 12 semanas o glecaprevir/pibrentasvir 8 semanas), con curación (respuesta viral sostenida) > 95 %. Interferón, ribavirina y telaprevir son esquemas obsoletos."
+    },
+    {
+      "id": "hepato-c05",
+      "titulo": "Embarazada con hepatitis grave",
+      "caso": "Mujer de 25 años en el tercer trimestre de embarazo, que vive en una zona con agua contaminada, presenta hepatitis aguda grave con encefalopatía.",
+      "pregunta": "¿Qué virus es más probable?",
+      "opciones": [
+        "Hepatitis A",
+        "Hepatitis E",
+        "Hepatitis C",
+        "Hepatitis D"
+      ],
+      "correcta": 1,
+      "pista": "Fecal-oral, con alta mortalidad en embarazadas.",
+      "explicacion": "Hepatitis E: transmisión fecal-oral (agua contaminada); habitualmente autolimitada, pero en embarazadas (sobre todo en el tercer trimestre) puede causar falla hepática fulminante con alta mortalidad. Puede cronificarse en inmunosuprimidos (trasplantados)."
+    },
+    {
+      "id": "hepato-c06",
+      "titulo": "Coinfección con delta",
+      "caso": "Hombre de 35 años con hepatitis B crónica que presenta un empeoramiento súbito de su hepatitis.",
+      "pregunta": "¿Qué virus solo puede infectar si ya existe hepatitis B?",
+      "opciones": [
+        "Hepatitis A",
+        "Hepatitis D (delta)",
+        "Hepatitis E",
+        "Hepatitis G"
+      ],
+      "correcta": 1,
+      "pista": "Virus defectuoso que usa el HBsAg.",
+      "explicacion": "El virus de la hepatitis D es defectuoso: necesita el HBsAg del VHB para formar su envoltura. Puede adquirirse junto con el VHB (coinfección) o sobre un VHB crónico (sobreinfección, más grave y con progresión más rápida a cirrosis). La vacuna contra hepatitis B también previene la D. Diagnóstico: anti-VHD y ARN-VHD."
+    },
+    {
+      "id": "hepato-c07",
+      "titulo": "Hígado graso",
+      "caso": "Hombre de 52 años con obesidad, DM2 y transaminasas ligeramente elevadas. Ultrasonido con esteatosis. Consume alcohol de forma mínima. FIB-4 de 2.1.",
+      "pregunta": "¿Cuál es el siguiente paso?",
+      "opciones": [
+        "Biopsia hepática a todos",
+        "Elastografía (FibroScan) para estimar la fibrosis",
+        "Nada, el hígado graso es benigno",
+        "Iniciar interferón"
+      ],
+      "correcta": 1,
+      "pista": "FIB-4 en zona indeterminada (1.3–2.67).",
+      "explicacion": "MASLD (antes NAFLD): esteatosis + al menos un factor cardiometabólico. Estratificación: FIB-4 < 1.3 bajo riesgo; 1.3–2.67 indeterminado → elastografía; > 2.67 alto riesgo → hepatología. Tratamiento: perder 7–10 % del peso, ejercicio, control de DM y lípidos; en MASH con fibrosis se usan resmetirom o semaglutida."
+    },
+    {
+      "id": "hepato-c08",
+      "titulo": "Paracentesis en el cirrótico",
+      "caso": "Hombre de 58 años con cirrosis y ascitis. Paracentesis: albúmina sérica 3.0 g/dL, albúmina en líquido 1.0 g/dL, proteínas totales 1.2 g/dL, 120 PMN/mm³.",
+      "pregunta": "¿Qué indica el GASA?",
+      "opciones": [
+        "GASA < 1.1: carcinomatosis",
+        "GASA ≥ 1.1: hipertensión portal",
+        "Peritonitis bacteriana espontánea",
+        "Ascitis pancreática"
+      ],
+      "correcta": 1,
+      "pista": "Albúmina sérica menos albúmina del líquido.",
+      "explicacion": "GASA = albúmina sérica − albúmina en ascitis = 2.0. GASA ≥ 1.1 g/dL → hipertensión portal (cirrosis, IC, Budd-Chiari); < 1.1 → otras causas (carcinomatosis, tuberculosis, pancreatitis, síndrome nefrótico). PMN < 250: no hay PBE. Tratamiento de la ascitis: restricción de sodio (2 g/día) + espironolactona ± furosemida (relación 100:40)."
+    },
+    {
+      "id": "hepato-c09",
+      "titulo": "Cirrótico con fiebre y ascitis",
+      "caso": "Hombre de 60 años con cirrosis y ascitis que presenta fiebre, dolor abdominal leve y confusión. Paracentesis con 480 PMN/mm³ y cultivo pendiente.",
+      "pregunta": "¿Cuál es el tratamiento?",
+      "opciones": [
+        "Esperar al cultivo",
+        "Cefotaxima o ceftriaxona IV + albúmina IV (días 1 y 3)",
+        "Paracentesis evacuadora sola",
+        "Cirugía urgente"
+      ],
+      "correcta": 1,
+      "pista": "PMN ≥ 250 = PBE.",
+      "explicacion": "Peritonitis bacteriana espontánea: PMN ≥ 250/mm³ en ascitis (no se espera al cultivo). Causa más común: E. coli. Tratamiento: cefalosporina de 3.ª generación + albúmina IV (1.5 g/kg el día 1 y 1 g/kg el día 3) para prevenir el síndrome hepatorrenal. Profilaxis secundaria: norfloxacino, ciprofloxacino o TMP-SMX."
+    },
+    {
+      "id": "hepato-c10",
+      "titulo": "Confuso y con asterixis",
+      "caso": "Mujer de 62 años con cirrosis, confusión, somnolencia y asterixis tras un episodio de estreñimiento.",
+      "pregunta": "¿Cuál es el tratamiento de primera línea?",
+      "opciones": [
+        "Lactulosa (2–3 evacuaciones blandas al día)",
+        "Restricción total de proteínas",
+        "Benzodiacepinas",
+        "Neomicina de por vida"
+      ],
+      "correcta": 0,
+      "pista": "Atrapa amonio en el colon.",
+      "explicacion": "Encefalopatía hepática: buscar y corregir el desencadenante (infección, sangrado, estreñimiento, hipopotasemia, sedantes, deshidratación). Primera línea: lactulosa; se agrega rifaximina para prevenir recurrencias. NO se restringen las proteínas (empeora la desnutrición). Escala de West-Haven (grados I–IV)."
+    },
+    {
+      "id": "hepato-c11",
+      "titulo": "Riñón que falla en el cirrótico",
+      "caso": "Hombre de 55 años con cirrosis y ascitis. La creatinina subió de 1.0 a 2.4 mg/dL en 48 h. Sodio urinario < 10 mEq/L, sin proteinuria, ultrasonido renal normal y sin mejora tras suspender diuréticos y dar albúmina 2 días.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
+      "opciones": [
+        "Necrosis tubular aguda; diálisis",
+        "Síndrome hepatorrenal (LRA-SHR); terlipresina + albúmina",
+        "Glomerulonefritis; esteroides",
+        "Uropatía obstructiva; sonda"
+      ],
+      "correcta": 1,
+      "pista": "Riñón estructuralmente sano que no responde a volumen.",
+      "explicacion": "Síndrome hepatorrenal: lesión renal funcional por vasoconstricción renal en cirrosis avanzada; sodio urinario bajo, sin proteinuria ni daño estructural, sin respuesta a la expansión con albúmina. Tratamiento: terlipresina (o noradrenalina) + albúmina. El tratamiento definitivo es el trasplante hepático."
+    },
+    {
+      "id": "hepato-c12",
+      "titulo": "¿Qué tan grave es su cirrosis?",
+      "caso": "Cirrótico con bilirrubina 2.5 mg/dL, albúmina 2.9 g/dL, INR 1.9, ascitis moderada y encefalopatía grado I–II.",
+      "pregunta": "¿Qué clase de Child-Pugh tiene?",
+      "opciones": [
+        "A (5–6 puntos)",
+        "B (7–9 puntos)",
+        "C (10–15 puntos)",
+        "No se puede calcular sin el MELD"
+      ],
+      "correcta": 2,
+      "pista": "Suma 1–3 puntos por cada parámetro.",
+      "explicacion": "Child-Pugh (bilirrubina, albúmina, INR, ascitis, encefalopatía): aquí 2 + 2 + 2 + 3 (ascitis moderada) + 2 = 11 → clase C (mal pronóstico). A 5–6, B 7–9, C 10–15. El MELD (bilirrubina, INR, creatinina, sodio) estima mortalidad a 3 meses y prioriza el trasplante."
+    },
+    {
+      "id": "hepato-c13",
+      "titulo": "Mujer joven con anticuerpos",
+      "caso": "Mujer de 30 años con fatiga, ictericia, ALT 900 U/L, IgG elevada y anticuerpos antinucleares y anti-músculo liso positivos. Virus negativos, sin alcohol ni fármacos hepatotóxicos.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
+      "opciones": [
+        "Colangitis biliar primaria; ácido ursodesoxicólico",
+        "Hepatitis autoinmune; prednisona ± azatioprina (o budesonida)",
+        "Wilson; penicilamina",
+        "Hepatitis viral; antivirales"
+      ],
+      "correcta": 1,
+      "pista": "Anti-músculo liso + IgG alta.",
+      "explicacion": "Hepatitis autoinmune: más común en mujeres; hipergammaglobulinemia IgG, ANA y anti-músculo liso (tipo 1) o anti-LKM1 (tipo 2, niños). La biopsia muestra hepatitis de interfase con células plasmáticas. Tratamiento: corticoide (prednisona, o budesonida si no hay cirrosis) + azatioprina."
+    },
+    {
+      "id": "hepato-c14",
+      "titulo": "Comezón y fosfatasa alta",
+      "caso": "Mujer de 52 años con prurito y fatiga. Fosfatasa alcalina 3 veces el límite superior, bilirrubina normal y anticuerpos antimitocondriales positivos.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento de primera línea?",
+      "opciones": [
+        "Colangitis esclerosante primaria; colectomía",
+        "Colangitis biliar primaria; ácido ursodesoxicólico",
+        "Coledocolitiasis; CPRE",
+        "Hepatitis autoinmune; prednisona"
+      ],
+      "correcta": 1,
+      "pista": "Anticuerpos antimitocondriales.",
+      "explicacion": "Colangitis biliar primaria: mujeres de mediana edad, destrucción autoinmune de conductos biliares pequeños; fosfatasa alcalina alta y anticuerpos antimitocondriales (AMA). Tratamiento: ácido ursodesoxicólico; si no responde, ácido obeticólico o fibratos (elafibranor, seladelpar). La colangitis esclerosante primaria es de hombres con colitis ulcerosa (colangiografía \"en cuentas de rosario\", p-ANCA)."
+    },
+    {
+      "id": "hepato-c15",
+      "titulo": "Sobredosis de paracetamol",
+      "caso": "Joven de 19 años que hace 6 horas ingirió 20 tabletas de paracetamol de 500 mg. Asintomática. Nivel sérico por encima de la línea de tratamiento del nomograma de Rumack-Matthew.",
+      "pregunta": "¿Cuál es el antídoto?",
+      "opciones": [
+        "Flumazenil",
+        "N-acetilcisteína",
+        "Naloxona",
+        "Fomepizol"
+      ],
+      "correcta": 1,
+      "pista": "Repone glutatión.",
+      "explicacion": "Intoxicación por paracetamol: el metabolito NAPQI agota el glutatión y causa necrosis centrolobulillar. Al inicio puede no haber síntomas. Se usa el nomograma de Rumack-Matthew con el nivel a partir de las 4 h. Antídoto: N-acetilcisteína (más eficaz en las primeras 8–10 h, pero se da aunque haya pasado más tiempo). Causa común de falla hepática aguda."
+    },
+    {
+      "id": "hepato-c16",
+      "titulo": "Realce y lavado",
+      "caso": "Hombre de 63 años con cirrosis por hepatitis C. En su ultrasonido de vigilancia aparece un nódulo de 3 cm. La TAC trifásica muestra hiperrealce en fase arterial y lavado en fase venosa portal.",
+      "pregunta": "¿Se necesita biopsia para diagnosticar hepatocarcinoma?",
+      "opciones": [
+        "Sí, siempre",
+        "No: en un cirrótico, la imagen típica (LI-RADS 5) es diagnóstica",
+        "No, basta la AFP",
+        "Sí, y además PET"
+      ],
+      "correcta": 1,
+      "pista": "Patrón de realce típico.",
+      "explicacion": "Hepatocarcinoma: en cirrosis, un nódulo ≥ 1 cm con hiperrealce arterial y lavado en fase portal o tardía (LI-RADS 5) es diagnóstico sin biopsia. Vigilancia en cirróticos: ultrasonido ± AFP cada 6 meses. Tratamiento según BCLC: resección, ablación o trasplante (criterios de Milán) en etapas tempranas; quimioembolización en intermedias; inmunoterapia (atezolizumab + bevacizumab) en avanzadas."
+    },
+    {
+      "id": "hepato-c17",
+      "titulo": "Alcohol y AST alta",
+      "caso": "Hombre de 45 años con consumo intenso de alcohol durante años. Ictericia de 3 semanas, fiebre baja, hepatomegalia dolorosa. AST 240, ALT 95, bilirrubina 9 mg/dL. Función discriminante de Maddrey de 48.",
+      "pregunta": "¿Cuál es el tratamiento además de suspender el alcohol?",
+      "opciones": [
+        "Ninguno",
+        "Prednisolona 40 mg al día por 28 días (si no hay infección ni sangrado activo)",
+        "Interferón",
+        "Colecistectomía"
+      ],
+      "correcta": 1,
+      "pista": "Maddrey ≥ 32 = grave.",
+      "explicacion": "Hepatitis alcohólica: AST/ALT > 2 con AST < 400, ictericia y fiebre. Si es grave (Maddrey ≥ 32 o MELD > 20): prednisolona 40 mg/día por 28 días, tras descartar infección y sangrado; se evalúa la respuesta con el score de Lille al día 7. Lo fundamental es la abstinencia y la nutrición."
     }
   ],
-  "quiensoy": [],
+  "quiensoy": [
+    {
+      "id": "hepato-q01",
+      "respuesta": "Hepatitis C",
+      "pistas": [
+        "Me contagio por sangre: transfusiones antiguas, drogas inyectadas.",
+        "Casi nunca doy síntomas al principio.",
+        "Me cronifico con mucha frecuencia y llevo a cirrosis.",
+        "Hoy me curan con antivirales de acción directa."
+      ],
+      "opciones": [
+        "Hepatitis A",
+        "Hepatitis B",
+        "Hepatitis C",
+        "Hepatitis E"
+      ]
+    },
+    {
+      "id": "hepato-q02",
+      "respuesta": "Encefalopatía hepática",
+      "pistas": [
+        "Me desencadenan el estreñimiento, las infecciones y el sangrado.",
+        "Hago que el amonio llegue al cerebro.",
+        "Te hago temblar las manos en aleteo.",
+        "Me tratan con lactulosa y rifaximina."
+      ],
+      "opciones": [
+        "Síndrome hepatorrenal",
+        "Encefalopatía hepática",
+        "Delirium tremens",
+        "Encefalopatía de Wernicke"
+      ]
+    },
+    {
+      "id": "hepato-q03",
+      "respuesta": "Colangitis biliar primaria",
+      "pistas": [
+        "Prefiero a mujeres de mediana edad.",
+        "Te doy mucha comezón.",
+        "Mis anticuerpos son antimitocondriales.",
+        "Me tratan con ácido ursodesoxicólico."
+      ],
+      "opciones": [
+        "Colangitis esclerosante primaria",
+        "Colangitis biliar primaria",
+        "Hepatitis autoinmune",
+        "Coledocolitiasis"
+      ]
+    }
+  ],
   "flashcards": [
     {
       "id": "hepato-f01",
       "tipo": "concepto",
       "frente": "Hepatitis B: ¿qué significa cada marcador?",
       "reverso": "HBsAg: infección actual.\nIgM anti-HBc: infección aguda.\nHBeAg: replicación e infectividad.\nAnti-HBs: inmunidad (vacuna o recuperación).\nHBV-DNA: carga viral."
+    },
+    {
+      "id": "hepato-f02",
+      "tipo": "concepto",
+      "frente": "Hepatitis virales: ¿cuál se cronifica?",
+      "reverso": "A y E: fecal-oral, no crónicas (E sí en inmunosuprimidos; grave en embarazadas).\nB: sangre/sexual/vertical, crónica sobre todo si se adquiere al nacer.\nC: sangre, crónica frecuente.\nD: solo con B."
+    },
+    {
+      "id": "hepato-f03",
+      "tipo": "concepto",
+      "frente": "Child-Pugh",
+      "reverso": "Bilirrubina · Albúmina · INR · Ascitis · Encefalopatía\nA: 5–6 · B: 7–9 · C: 10–15"
+    },
+    {
+      "id": "hepato-f04",
+      "tipo": "concepto",
+      "frente": "Ascitis: GASA",
+      "reverso": "Albúmina sérica − albúmina en ascitis\n≥ 1.1 → hipertensión portal\n< 1.1 → carcinomatosis, TB, pancreatitis, nefrótico\nPMN ≥ 250 → PBE"
+    },
+    {
+      "id": "hepato-f05",
+      "tipo": "concepto",
+      "frente": "FIB-4 en hígado graso (MASLD)",
+      "reverso": "< 1.3: bajo riesgo de fibrosis\n1.3–2.67: elastografía\n> 2.67: alto riesgo → hepatología"
+    },
+    {
+      "id": "hepato-f06",
+      "tipo": "mnemotecnia",
+      "frente": "Hepatocarcinoma: vigilancia",
+      "reverso": "Cirrosis (o VHB de alto riesgo) → ultrasonido ± AFP cada 6 meses.\nTAC/RM: realce arterial + lavado = diagnóstico sin biopsia."
     }
   ]
 }

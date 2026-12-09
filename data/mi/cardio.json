@@ -120,6 +120,366 @@
       "correcta": 1,
       "pista": "Chasquido de apertura + retumbo diastólico = ritmo de Duroziez.",
       "explicacion": "Estenosis mitral reumática (la causa más frecuente). Se considera severa con área ≤ 1.5 cm² (guías ACC/AHA 2020). Se ausculta mejor en decúbito lateral izquierdo (maniobra de Pachón) con la campana. Tratamiento de elección si la anatomía lo permite: valvuloplastia mitral percutánea con balón."
+    },
+    {
+      "id": "cardio-c09",
+      "titulo": "Hipertenso con potasio bajo",
+      "caso": "Mujer de 44 años con hipertensión que no se controla con tres fármacos a dosis plenas (incluido un diurético). Refiere calambres y debilidad. K⁺ 2.9 mEq/L sin uso de diuréticos de asa. Aldosterona plasmática elevada con renina suprimida.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Hipertensión esencial resistente",
+        "Hiperaldosteronismo primario",
+        "Estenosis de arteria renal",
+        "Feocromocitoma"
+      ],
+      "correcta": 1,
+      "pista": "Aldosterona alta con renina baja.",
+      "explicacion": "Hiperaldosteronismo primario: HTA (a menudo resistente) + hipokalemia + aldosterona elevada con renina suprimida (cociente aldosterona/renina alto). Causas: adenoma productor de aldosterona o hiperplasia suprarrenal bilateral. Tratamiento: adrenalectomía si es adenoma unilateral; espironolactona o eplerenona si es bilateral. En la estenosis de arteria renal la renina está ALTA."
+    },
+    {
+      "id": "cardio-c10",
+      "titulo": "Crisis de cefalea y sudor",
+      "caso": "Hombre de 38 años con episodios de cefalea intensa, sudoración profusa y palpitaciones, durante los cuales su presión llega a 220/120 mmHg. Entre crisis la presión es normal.",
+      "pregunta": "¿Cuál es el estudio bioquímico inicial?",
+      "opciones": [
+        "Cortisol libre en orina",
+        "Metanefrinas libres en plasma o metanefrinas fraccionadas en orina de 24 h",
+        "Cociente aldosterona/renina",
+        "TSH y T4 libre"
+      ],
+      "correcta": 1,
+      "pista": "Tríada clásica de un tumor de la médula suprarrenal.",
+      "explicacion": "Feocromocitoma: tríada de cefalea, diaforesis y palpitaciones con HTA paroxística. El tamizaje son metanefrinas libres plasmáticas o fraccionadas en orina de 24 h; si salen positivas se localiza con TAC o RM. Antes de operar se da bloqueo alfa (fenoxibenzamina o doxazosina) y DESPUÉS beta: un betabloqueador solo puede desencadenar una crisis hipertensiva."
+    },
+    {
+      "id": "cardio-c11",
+      "titulo": "Presión alta solo arriba",
+      "caso": "Hombre de 19 años con presión de 160/95 mmHg en ambos brazos. Los pulsos femorales están disminuidos y retrasados respecto al radial. La radiografía muestra muescas en el borde inferior de las costillas.",
+      "pregunta": "¿Cuál es la causa de su hipertensión?",
+      "opciones": [
+        "Hiperaldosteronismo primario",
+        "Coartación de aorta",
+        "Enfermedad renal crónica",
+        "Hipertensión esencial"
+      ],
+      "correcta": 1,
+      "pista": "Compara brazos contra piernas.",
+      "explicacion": "Coartación de aorta: HTA en brazos con presión menor y pulsos femorales débiles y retrasados en piernas. En la radiografía: muescas costales (signo de Roesler) por circulación colateral intercostal y \"signo del 3\". Es causa de HTA secundaria en jóvenes; se trata con angioplastia con stent o cirugía."
+    },
+    {
+      "id": "cardio-c12",
+      "titulo": "Diabético con albuminuria",
+      "caso": "Hombre de 56 años con diabetes tipo 2. Presión de 148/92 mmHg en varias tomas. Cociente albúmina/creatinina urinaria de 210 mg/g y TFG de 72 mL/min.",
+      "pregunta": "¿Cuál es el antihipertensivo de elección?",
+      "opciones": [
+        "Amlodipino",
+        "IECA o ARA-II",
+        "Hidroclorotiazida",
+        "Metoprolol"
+      ],
+      "correcta": 1,
+      "pista": "Busca el fármaco que además protege el riñón.",
+      "explicacion": "En HTA con diabetes y albuminuria se prefiere un IECA (enalapril, lisinopril) o un ARA-II (losartán), por su efecto nefroprotector: disminuyen la presión intraglomerular y la albuminuria. Nunca se combinan IECA + ARA-II (más hiperkalemia y lesión renal sin beneficio). Se vigila potasio y creatinina."
+    },
+    {
+      "id": "cardio-c13",
+      "titulo": "Hipertensa y embarazada",
+      "caso": "Mujer de 30 años con 14 semanas de embarazo e hipertensión crónica. Toma enalapril desde hace 2 años.",
+      "pregunta": "¿Qué haces con su tratamiento?",
+      "opciones": [
+        "Continuar enalapril",
+        "Suspender enalapril y cambiar a labetalol o nifedipino",
+        "Cambiar a losartán",
+        "Suspender todo y vigilar"
+      ],
+      "correcta": 1,
+      "pista": "Los fármacos del sistema renina-angiotensina son teratogénicos.",
+      "explicacion": "IECA y ARA-II están contraindicados en el embarazo (malformaciones renales fetales, oligohidramnios). Los de elección son labetalol y nifedipino de acción prolongada; la metildopa es alternativa. Las guías también recomiendan aspirina a dosis baja (81 mg) para reducir el riesgo de preeclampsia."
+    },
+    {
+      "id": "cardio-c14",
+      "titulo": "La tos que no se quita",
+      "caso": "Mujer de 61 años que inició enalapril hace 3 semanas para su hipertensión. Desde entonces tiene tos seca persistente. La exploración pulmonar y la radiografía son normales.",
+      "pregunta": "¿Cuál es la mejor conducta?",
+      "opciones": [
+        "Agregar un antitusivo",
+        "Cambiar a un ARA-II como losartán",
+        "Agregar losartán al enalapril",
+        "Solicitar TAC de tórax"
+      ],
+      "correcta": 1,
+      "pista": "Es un efecto adverso por acumulación de bradicinina.",
+      "explicacion": "La tos seca es el efecto adverso más común de los IECA (por bradicinina). Se cambia a un ARA-II (losartán, valsartán), que no la producen. Nunca se combinan IECA + ARA-II. Un efecto raro pero grave de los IECA es el angioedema."
+    },
+    {
+      "id": "cardio-c15",
+      "titulo": "¿Urgencia o emergencia?",
+      "caso": "Hombre de 64 años llega con disnea súbita, estertores bilaterales y presión de 220/130 mmHg. Radiografía con edema pulmonar.",
+      "pregunta": "¿Cómo se clasifica y cómo se trata?",
+      "opciones": [
+        "Urgencia hipertensiva; antihipertensivo oral y alta",
+        "Emergencia hipertensiva; antihipertensivo intravenoso en hospital",
+        "HTA grado 2; iniciar tiazida",
+        "Crisis de ansiedad; benzodiacepina"
+      ],
+      "correcta": 1,
+      "pista": "La diferencia está en si hay daño a órgano blanco.",
+      "explicacion": "Crisis hipertensiva con daño agudo a órgano blanco (edema pulmonar) = emergencia hipertensiva: se trata en hospital con antihipertensivos IV (en edema pulmonar, nitroglicerina o nitroprusiato + diurético de asa), sin bajar la presión de golpe. Si no hubiera daño a órgano sería urgencia hipertensiva: tratamiento oral y reducción gradual."
+    },
+    {
+      "id": "cardio-c16",
+      "titulo": "Clasifica la presión",
+      "caso": "Hombre de 50 años con promedio de presión en consultorio de 150/112 mmHg confirmado en varias visitas.",
+      "pregunta": "Según la ESH 2023, ¿en qué grado se clasifica?",
+      "opciones": [
+        "HTA grado 1",
+        "HTA grado 2",
+        "HTA grado 3",
+        "Normal alta"
+      ],
+      "correcta": 2,
+      "pista": "Si sistólica y diastólica caen en grados distintos, se toma el más alto.",
+      "explicacion": "ESH 2023: grado 1 = 140–159 y/o 90–99; grado 2 = 160–179 y/o 100–109; grado 3 = ≥ 180 y/o ≥ 110. La sistólica (150) sería grado 1 pero la diastólica (112) es grado 3; se clasifica con el valor más alto: grado 3."
+    },
+    {
+      "id": "cardio-c17",
+      "titulo": "Le duele el dedo gordo",
+      "caso": "Hombre de 58 años, hipertenso, que hace 2 meses inició hidroclorotiazida. Presenta dolor intenso, rubor y aumento de volumen en la primera articulación metatarsofalángica del pie derecho.",
+      "pregunta": "¿Qué efecto adverso de su antihipertensivo explica el cuadro?",
+      "opciones": [
+        "Hipokalemia",
+        "Hiperuricemia",
+        "Hiponatremia",
+        "Hiperglucemia"
+      ],
+      "correcta": 1,
+      "pista": "Podagra.",
+      "explicacion": "Las tiazidas disminuyen la excreción de ácido úrico y pueden precipitar gota (podagra). Sus otros efectos adversos: hipokalemia, hiponatremia, hiperglucemia e hipercalcemia. En un paciente con gota conviene cambiar de antihipertensivo; el losartán incluso tiene un leve efecto uricosúrico."
+    },
+    {
+      "id": "cardio-c18",
+      "titulo": "Corazón dilatado",
+      "caso": "Hombre de 62 años con infarto previo. Disnea de medianos esfuerzos, ortopnea y edema. Se ausculta un tercer ruido. Ecocardiograma: FEVI 30 % con ventrículo izquierdo dilatado. NT-proBNP muy elevado.",
+      "pregunta": "¿Qué esquema reduce la mortalidad en su caso?",
+      "opciones": [
+        "Furosemida sola",
+        "ARNI (o IECA/ARA-II) + betabloqueador + antagonista mineralocorticoide + iSGLT2",
+        "Digoxina + nitratos",
+        "Calcioantagonista no dihidropiridínico"
+      ],
+      "correcta": 1,
+      "pista": "Son los \"cuatro pilares\".",
+      "explicacion": "IC con FE reducida (≤ 40 %). Los cuatro pilares que reducen mortalidad: ARNI (sacubitril/valsartán; o IECA/ARA-II), betabloqueador (bisoprolol, carvedilol, metoprolol succinato), antagonista mineralocorticoide (espironolactona) e iSGLT2 (dapagliflozina, empagliflozina). Los diuréticos de asa alivian la congestión pero no reducen mortalidad. Verapamilo y diltiazem están contraindicados en FE reducida."
+    },
+    {
+      "id": "cardio-c19",
+      "titulo": "Se cansa con poco",
+      "caso": "Mujer de 70 años con insuficiencia cardiaca. Está cómoda en reposo, pero se fatiga y le falta el aire al caminar dentro de su casa o vestirse.",
+      "pregunta": "¿Qué clase funcional NYHA tiene?",
+      "opciones": [
+        "NYHA I",
+        "NYHA II",
+        "NYHA III",
+        "NYHA IV"
+      ],
+      "correcta": 2,
+      "pista": "Actividades MENORES a las habituales le dan síntomas.",
+      "explicacion": "NYHA: I sin limitación; II síntomas con actividad física habitual; III síntomas con actividades menores a las habituales (limitación marcada), cómodo en reposo; IV síntomas en reposo. No confundir con los estadios ACC/AHA (A, B, C, D), que describen la progresión de la enfermedad."
+    },
+    {
+      "id": "cardio-c20",
+      "titulo": "Cambio a sacubitril/valsartán",
+      "caso": "Paciente con IC con FE reducida que toma enalapril. Se decide cambiarlo a sacubitril/valsartán.",
+      "pregunta": "¿Qué precaución es obligatoria?",
+      "opciones": [
+        "Darlos juntos la primera semana",
+        "Suspender el enalapril al menos 36 horas antes de iniciar sacubitril/valsartán",
+        "Suspender el betabloqueador",
+        "Iniciar a dosis máxima"
+      ],
+      "correcta": 1,
+      "pista": "Ambos aumentan la bradicinina.",
+      "explicacion": "IECA + inhibidor de neprilisina (sacubitril) aumentan mucho la bradicinina y el riesgo de angioedema: se deja un intervalo de al menos 36 horas sin IECA antes de iniciar el ARNI. Con ARA-II no se necesita ese intervalo."
+    },
+    {
+      "id": "cardio-c21",
+      "titulo": "Pulso saltón",
+      "caso": "Hombre de 45 años con síndrome de Marfan. Disnea de esfuerzo. Presión 150/45 mmHg. Pulso amplio que sube y cae rápido; la cabeza se mueve con cada latido. Soplo diastólico decreciente después del S2 en foco aórtico, mejor sentado e inclinado hacia adelante.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Estenosis aórtica",
+        "Insuficiencia aórtica",
+        "Estenosis mitral",
+        "Insuficiencia mitral"
+      ],
+      "correcta": 1,
+      "pista": "Presión diferencial muy amplia.",
+      "explicacion": "Insuficiencia aórtica: soplo protodiastólico decreciente (foco aórtico, maniobra de Harvey), presión diferencial amplia y signos periféricos: pulso de Corrigan (saltón), signo de Musset (cabeza), Quincke (pulso capilar en uñas), Müller (úvula). Austin Flint: soplo mesodiastólico en ápex. Causas: dilatación de raíz aórtica (Marfan), fiebre reumática, endocarditis. Si es aguda con dolor intenso, sospechar disección aórtica."
+    },
+    {
+      "id": "cardio-c22",
+      "titulo": "Clic a la mitad",
+      "caso": "Mujer de 24 años, delgada, con palpitaciones ocasionales y dolor torácico atípico. A la auscultación: clic mesosistólico seguido de un soplo telesistólico en ápex que aparece antes al ponerse de pie o con Valsalva.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Estenosis aórtica",
+        "Prolapso de válvula mitral",
+        "Comunicación interventricular",
+        "Miocardiopatía hipertrófica"
+      ],
+      "correcta": 1,
+      "pista": "Clic mesosistólico.",
+      "explicacion": "Prolapso de válvula mitral por degeneración mixomatosa: clic mesosistólico ± soplo telesistólico. Al disminuir el volumen del ventrículo (de pie, Valsalva) el clic se adelanta y el soplo se alarga. Asociado a Marfan y Ehlers-Danlos. Se confirma con ecocardiograma; tratamiento: vigilancia y betabloqueador si hay palpitaciones."
+    },
+    {
+      "id": "cardio-c23",
+      "titulo": "¿Qué arteria se tapó?",
+      "caso": "Hombre de 60 años con dolor opresivo de 1 hora. ECG con elevación del ST en DII, DIII y aVF, con descenso recíproco en DI y aVL.",
+      "pregunta": "¿Qué arteria es la responsable más probable?",
+      "opciones": [
+        "Descendente anterior",
+        "Coronaria derecha",
+        "Tronco de la coronaria izquierda",
+        "Primera diagonal"
+      ],
+      "correcta": 1,
+      "pista": "DII, DIII y aVF = cara inferior.",
+      "explicacion": "IAMCEST inferior (DII, DIII, aVF): suele ser la coronaria derecha (a veces la circunfleja). Si se asocia a hipotensión, hay que buscar infarto del ventrículo derecho con derivaciones derechas (V4R) y evitar nitratos. V1–V4 = anteroseptal (descendente anterior); DI, aVL, V5–V6 = lateral (circunfleja)."
+    },
+    {
+      "id": "cardio-c24",
+      "titulo": "Dolor en reposo, sin elevación",
+      "caso": "Mujer de 67 años con dolor opresivo en reposo de 40 minutos. ECG con descenso del ST en V4–V6, sin elevación. Troponina de alta sensibilidad elevada que aumenta en la segunda medición.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Angina estable",
+        "Angina inestable",
+        "IAM sin elevación del ST (IAMSEST)",
+        "IAM con elevación del ST (IAMCEST)"
+      ],
+      "correcta": 2,
+      "pista": "Sin elevación del ST, pero con troponina positiva.",
+      "explicacion": "Síndromes coronarios agudos: angina inestable = isquemia sin troponina elevada; IAMSEST = troponina elevada sin elevación persistente del ST (puede haber descenso del ST o inversión de T); IAMCEST = elevación del ST persistente en 2 o más derivaciones contiguas. El IAMSEST se maneja con estrategia invasiva según el riesgo, no con fibrinólisis."
+    },
+    {
+      "id": "cardio-c25",
+      "titulo": "¿Le pongo oxígeno?",
+      "caso": "Hombre de 55 años con IAMCEST anterior en urgencias. Está consciente, sin disnea, con saturación de 97 % al aire ambiente.",
+      "pregunta": "¿Cuál de estas medidas NO está indicada de rutina?",
+      "opciones": [
+        "Aspirina",
+        "Oxígeno suplementario",
+        "Inhibidor P2Y12",
+        "Reperfusión urgente"
+      ],
+      "correcta": 1,
+      "pista": "Revisa la saturación.",
+      "explicacion": "Las guías ESC 2023 indican oxígeno solo si la saturación es menor de 90 %; darlo de rutina con saturación normal no aporta beneficio. Sí van: aspirina, inhibidor P2Y12 (ticagrelor, prasugrel o clopidogrel), anticoagulación, analgesia y reperfusión urgente (angioplastia primaria o fibrinólisis dentro de las primeras 12 horas)."
+    },
+    {
+      "id": "cardio-c26",
+      "titulo": "Infarto con estertores",
+      "caso": "Hombre de 70 años con IAMCEST anterior de 3 horas. Presenta disnea, estertores en ambos campos pulmonares hasta los vértices y la radiografía muestra edema agudo pulmonar. Presión 110/70 mmHg.",
+      "pregunta": "¿Qué clase Killip-Kimball tiene?",
+      "opciones": [
+        "Killip I",
+        "Killip II",
+        "Killip III",
+        "Killip IV"
+      ],
+      "correcta": 2,
+      "pista": "Edema agudo pulmonar, sin choque.",
+      "explicacion": "Killip-Kimball (pronóstico de IC en el infarto): I sin IC; II estertores basales o S3; III edema agudo pulmonar; IV choque cardiogénico. A mayor clase, mayor mortalidad hospitalaria."
+    },
+    {
+      "id": "cardio-c27",
+      "titulo": "Frío y húmedo",
+      "caso": "Hombre de 66 años con IAMCEST extenso. Presión 80/50 mmHg pese a líquidos, piel fría y sudorosa, oliguria y confusión. Índice cardiaco 1.8 L/min/m² y presión capilar pulmonar de 24 mmHg.",
+      "pregunta": "¿Cuál es el diagnóstico y la conducta clave?",
+      "opciones": [
+        "Choque hipovolémico; más líquidos",
+        "Choque cardiogénico; vasopresor/inotrópico y revascularización urgente",
+        "Choque séptico; antibiótico",
+        "Síncope vasovagal; posición de Trendelenburg"
+      ],
+      "correcta": 1,
+      "pista": "Gasto bajo con congestión.",
+      "explicacion": "Choque cardiogénico (\"frío y húmedo\"): PAS < 90 mmHg, índice cardiaco < 2.2 y presión capilar pulmonar > 15 mmHg, con hipoperfusión. Causa más común: IAM extenso. Manejo: revascularización urgente de la arteria culpable, norepinefrina como vasopresor, dobutamina como inotrópico y, si no responde, soporte mecánico."
+    },
+    {
+      "id": "cardio-c28",
+      "titulo": "Se desplomó en la calle",
+      "caso": "Hombre de 58 años se desploma. No responde ni respira normalmente y no tiene pulso. Ya se iniciaron compresiones. El monitor del desfibrilador muestra fibrilación ventricular.",
+      "pregunta": "¿Qué sigue?",
+      "opciones": [
+        "Cardioversión sincronizada",
+        "Descarga no sincronizada (desfibrilación) y continuar RCP de inmediato",
+        "Atropina IV",
+        "Esperar a tener acceso IV"
+      ],
+      "correcta": 1,
+      "pista": "Ritmo desfibrilable sin pulso.",
+      "explicacion": "FV y TV sin pulso son ritmos desfibrilables: descarga NO sincronizada lo antes posible y reanudar compresiones de inmediato por 2 minutos. RCP de calidad: 100–120 compresiones por minuto, 5–6 cm de profundidad, 30:2 sin vía aérea avanzada. La cardioversión sincronizada se usa en taquiarritmias CON pulso."
+    },
+    {
+      "id": "cardio-c29",
+      "titulo": "Línea plana",
+      "caso": "Durante una reanimación, el monitor muestra asistolia confirmada en dos derivaciones.",
+      "pregunta": "¿Cuál es la conducta correcta?",
+      "opciones": [
+        "Desfibrilar a máxima energía",
+        "Continuar RCP de alta calidad y dar epinefrina 1 mg IV cada 3–5 min",
+        "Cardioversión sincronizada",
+        "Suspender la reanimación de inmediato"
+      ],
+      "correcta": 1,
+      "pista": "La asistolia no es un ritmo desfibrilable.",
+      "explicacion": "Asistolia y actividad eléctrica sin pulso NO se desfibrilan: RCP continua + epinefrina 1 mg IV/IO cada 3–5 minutos lo antes posible, y buscar causas reversibles (5H y 5T: hipovolemia, hipoxia, hidrogeniones, hipo/hiperkalemia, hipotermia; neumotórax a tensión, taponamiento, tóxicos, trombosis coronaria y pulmonar)."
+    },
+    {
+      "id": "cardio-c30",
+      "titulo": "Se desmayó en misa",
+      "caso": "Mujer de 19 años que, tras estar de pie mucho tiempo en un lugar caluroso, sintió calor, náusea y visión borrosa y se desmayó unos segundos. Se recuperó por completo y rápido. ECG y exploración normales.",
+      "pregunta": "¿Cuál es el tipo de síncope más probable?",
+      "opciones": [
+        "Síncope cardiogénico por arritmia",
+        "Síncope vasovagal (reflejo)",
+        "Crisis convulsiva",
+        "Hipoglucemia"
+      ],
+      "correcta": 1,
+      "pista": "Tuvo pródromos y un desencadenante claro.",
+      "explicacion": "Síncope vasovagal: el más frecuente, con desencadenante (bipedestación prolongada, calor, dolor, emoción) y pródromos (calor, náusea, palidez, sudor), por bradicardia y vasodilatación refleja. Recuperación rápida y completa. Tratamiento: educación, hidratación, sal y maniobras de contrapresión. El cardiogénico (por arritmia o estructural) es el más peligroso: suele ser sin pródromos o con el esfuerzo."
+    },
+    {
+      "id": "cardio-c31",
+      "titulo": "Galope antes del S1",
+      "caso": "Hombre de 66 años con hipertensión de larga evolución e hipertrofia ventricular izquierda. FEVI 60 %. Se ausculta un ruido de baja frecuencia justo antes del S1 en el ápex con la campana.",
+      "pregunta": "¿Qué ruido es y qué indica?",
+      "opciones": [
+        "S3: ventrículo dilatado con sobrecarga de volumen",
+        "S4: ventrículo rígido que recibe la contracción auricular",
+        "Chasquido de apertura mitral",
+        "Desdoblamiento del S2"
+      ],
+      "correcta": 1,
+      "pista": "Es presistólico (telediastólico).",
+      "explicacion": "S4 (galope auricular): al final de la diástole, cuando la aurícula empuja sangre a un ventrículo rígido (HTA, hipertrofia, IC con FE preservada). No existe en fibrilación auricular. El S3 es protodiastólico, por llenado rápido de un ventrículo dilatado (IC con FE reducida); puede ser normal en jóvenes y embarazadas."
+    },
+    {
+      "id": "cardio-c32",
+      "titulo": "Se separa al respirar",
+      "caso": "Estudiante sano de 20 años. En el foco pulmonar, el segundo ruido se escucha separado en dos componentes durante la inspiración y como uno solo en la espiración.",
+      "pregunta": "¿Cómo se interpreta?",
+      "opciones": [
+        "Desdoblamiento fijo por comunicación interauricular",
+        "Desdoblamiento fisiológico del S2",
+        "Desdoblamiento paradójico por bloqueo de rama izquierda",
+        "Chasquido de apertura"
+      ],
+      "correcta": 1,
+      "pista": "Cambia con la respiración y la persona está sana.",
+      "explicacion": "Desdoblamiento fisiológico: en la inspiración aumenta el retorno venoso al corazón derecho y la válvula pulmonar cierra después (A2 antes que P2). El fijo (no cambia con la respiración) sugiere comunicación interauricular; el paradójico (se separa en espiración) sugiere bloqueo de rama izquierda o estenosis aórtica grave."
     }
   ],
   "quiensoy": [
@@ -170,6 +530,54 @@
         "Disección aórtica",
         "TEP"
       ]
+    },
+    {
+      "id": "cardio-q04",
+      "respuesta": "Feocromocitoma",
+      "pistas": [
+        "Vivo en la médula suprarrenal.",
+        "Libero catecolaminas a chorros.",
+        "Doy cefalea, sudoración y palpitaciones con la presión por las nubes.",
+        "Me encuentras con metanefrinas y antes de operarme te piden bloqueo alfa."
+      ],
+      "opciones": [
+        "Hiperaldosteronismo primario",
+        "Feocromocitoma",
+        "Síndrome de Cushing",
+        "Hipertiroidismo"
+      ]
+    },
+    {
+      "id": "cardio-q05",
+      "respuesta": "Insuficiencia aórtica",
+      "pistas": [
+        "Me gusta el síndrome de Marfan.",
+        "Mi soplo es diastólico y decreciente.",
+        "Hago que la cabeza se mueva con cada latido.",
+        "Mi pulso es saltón: me dicen Corrigan."
+      ],
+      "opciones": [
+        "Estenosis aórtica",
+        "Insuficiencia aórtica",
+        "Insuficiencia mitral",
+        "Coartación de aorta"
+      ]
+    },
+    {
+      "id": "cardio-q06",
+      "respuesta": "Choque cardiogénico",
+      "pistas": [
+        "Casi siempre llego después de un infarto extenso.",
+        "El corazón no logra bombear lo suficiente.",
+        "El paciente está frío y húmedo.",
+        "PAS < 90, índice cardiaco < 2.2 y capilar pulmonar > 15."
+      ],
+      "opciones": [
+        "Choque séptico",
+        "Choque hipovolémico",
+        "Choque cardiogénico",
+        "Taponamiento cardiaco"
+      ]
     }
   ],
   "flashcards": [
@@ -208,6 +616,54 @@
       "tipo": "concepto",
       "frente": "Estadios de insuficiencia cardiaca (ACC/AHA)",
       "reverso": "A: en riesgo (sin daño estructural ni síntomas).\nB: pre-IC (daño estructural, sin síntomas).\nC: IC sintomática.\nD: IC avanzada."
+    },
+    {
+      "id": "cardio-f07",
+      "tipo": "concepto",
+      "frente": "Clasificación ESH 2023 de la presión arterial",
+      "reverso": "Óptima < 120/80 · Normal 120–129/80–84 · Normal alta 130–139/85–89\nGrado 1: 140–159 y/o 90–99\nGrado 2: 160–179 y/o 100–109\nGrado 3: ≥ 180 y/o ≥ 110\nSi caen en grados distintos, gana el más alto."
+    },
+    {
+      "id": "cardio-f08",
+      "tipo": "concepto",
+      "frente": "Clasificación AHA/ACC 2025 (igual que 2017)",
+      "reverso": "Normal < 120/80\nElevada 120–129 y < 80\nEstadio 1: 130–139 o 80–89\nEstadio 2: ≥ 140 o ≥ 90\nMeta general: < 130/80."
+    },
+    {
+      "id": "cardio-f09",
+      "tipo": "mnemotecnia",
+      "frente": "Bata blanca vs enmascarada",
+      "reverso": "Bata blanca: se \"asusta\" con el doctor → alta en consultorio, normal en casa.\nEnmascarada: se \"esconde\" del doctor → normal en consultorio, alta en casa.\nAMPA normal < 135/85."
+    },
+    {
+      "id": "cardio-f10",
+      "tipo": "mnemotecnia",
+      "frente": "Los 4 pilares de la IC con FE reducida",
+      "reverso": "\"ABMS\":\nA: ARNI (o IECA/ARA-II)\nB: Betabloqueador\nM: antagonista Mineralocorticoide\nS: iSGLT2 (gliflozinas)\nTodos reducen mortalidad."
+    },
+    {
+      "id": "cardio-f11",
+      "tipo": "concepto",
+      "frente": "Signos periféricos de insuficiencia aórtica",
+      "reverso": "Corrigan: pulso saltón\nMusset: la cabeza se mueve con el latido\nQuincke: pulso capilar en uñas\nMüller: pulsa la úvula\nAustin Flint: soplo mesodiastólico en ápex"
+    },
+    {
+      "id": "cardio-f12",
+      "tipo": "concepto",
+      "frente": "Derivaciones del ECG y arteria del infarto",
+      "reverso": "V1–V4: anteroseptal → descendente anterior\nDI, aVL, V5–V6: lateral → circunfleja\nDII, DIII, aVF: inferior → coronaria derecha (o circunfleja)\nInferior + hipotensión: buscar VD (V4R), evitar nitratos."
+    },
+    {
+      "id": "cardio-f13",
+      "tipo": "concepto",
+      "frente": "Killip-Kimball",
+      "reverso": "I: sin IC\nII: estertores basales o S3\nIII: edema agudo pulmonar\nIV: choque cardiogénico"
+    },
+    {
+      "id": "cardio-f14",
+      "tipo": "mnemotecnia",
+      "frente": "Causas reversibles del paro: 5H y 5T",
+      "reverso": "H: Hipovolemia, Hipoxia, Hidrogeniones (acidosis), Hipo/hiperkalemia, Hipotermia\nT: Tensión (neumotórax), Taponamiento, Tóxicos, Trombosis pulmonar, Trombosis coronaria"
     }
   ]
 }

@@ -150,6 +150,396 @@
       "correcta": 1,
       "pista": "TSH alta + T4 libre baja.",
       "explicacion": "Hipotiroidismo primario por tiroiditis de Hashimoto (anti-TPO positivos): TSH alta con T4 libre baja. Cursa con aumento de peso, frío, estreñimiento y piel seca. Tratamiento: levotiroxina, ajustando la dosis según la TSH."
+    },
+    {
+      "id": "endo-c11",
+      "titulo": "Glucosas en ayunas",
+      "caso": "Hombre de 48 años, asintomático, con obesidad. Glucosa plasmática en ayuno de 132 mg/dL y, una semana después, de 129 mg/dL.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Glucosa alterada en ayuno (prediabetes)",
+        "Diabetes mellitus",
+        "Intolerancia a la glucosa",
+        "Normal; repetir en un año"
+      ],
+      "correcta": 1,
+      "pista": "Dos tomas ≥ 126 mg/dL.",
+      "explicacion": "Criterios de diabetes (ADA): glucosa en ayuno ≥ 126 mg/dL, glucosa a las 2 h de la carga de 75 g ≥ 200, HbA1c ≥ 6.5 % (cualquiera de los anteriores confirmado en 2 ocasiones), o glucosa al azar ≥ 200 con síntomas clásicos. Prediabetes: ayuno 100–125, a las 2 h 140–199, HbA1c 5.7–6.4 %."
+    },
+    {
+      "id": "endo-c12",
+      "titulo": "Embarazada en la semana 26",
+      "caso": "Mujer de 31 años con 26 semanas de embarazo. Curva de tolerancia con 75 g: ayuno 95 mg/dL, 1 h 170 mg/dL, 2 h 140 mg/dL.",
+      "pregunta": "¿Cómo se interpreta?",
+      "opciones": [
+        "Normal, porque solo un valor está alterado",
+        "Diabetes gestacional",
+        "Diabetes tipo 2 previa",
+        "Repetir la curva en 4 semanas"
+      ],
+      "correcta": 1,
+      "pista": "En la curva de un paso basta con un valor.",
+      "explicacion": "Diabetes gestacional con la curva de 75 g (un paso, entre las semanas 24–28): ayuno ≥ 92, 1 h ≥ 180, 2 h ≥ 153 mg/dL; basta UN valor alterado. Tratamiento: dieta y ejercicio; si no se alcanzan las metas, insulina. Se repite la curva 4–12 semanas después del parto por el riesgo de DM2."
+    },
+    {
+      "id": "endo-c13",
+      "titulo": "Cetoacidosis con potasio bajo",
+      "caso": "Joven de 19 años con DM1, vómito, dolor abdominal y respiración profunda. Glucosa 480 mg/dL, pH 7.12, HCO₃⁻ 9 mmol/L, β-hidroxibutirato 5.8 mmol/L, K⁺ 3.1 mEq/L.",
+      "pregunta": "Después de iniciar solución salina 0.9 %, ¿qué sigue?",
+      "opciones": [
+        "Iniciar insulina IV de inmediato",
+        "Reponer potasio y no iniciar insulina hasta que K⁺ ≥ 3.5",
+        "Bicarbonato IV",
+        "Insulina subcutánea y alta"
+      ],
+      "correcta": 1,
+      "pista": "La insulina mete el potasio a la célula.",
+      "explicacion": "CAD (consenso 2024): glucosa ≥ 200 o diabetes conocida + β-hidroxibutirato ≥ 3 mmol/L (o cetonuria ≥ 2+) + pH < 7.3 y/o HCO₃⁻ < 18. Tratamiento: líquidos (salina 0.9 % o Ringer lactato), potasio e insulina IV. Si K⁺ < 3.5, primero se repone potasio, porque la insulina lo baja aún más y puede provocar arritmias. El bicarbonato solo se considera con pH < 7.0."
+    },
+    {
+      "id": "endo-c14",
+      "titulo": "Abuelito deshidratado",
+      "caso": "Hombre de 78 años con DM2, confuso y muy deshidratado tras una semana con infección urinaria. Glucosa 920 mg/dL, osmolaridad efectiva 348 mOsm/kg, pH 7.36, HCO₃⁻ 22, cetonas negativas.",
+      "pregunta": "¿Cuál es el diagnóstico y la base del tratamiento?",
+      "opciones": [
+        "Cetoacidosis diabética; bicarbonato",
+        "Estado hiperglucémico hiperosmolar; líquidos IV abundantes",
+        "Hipoglucemia; glucosa IV",
+        "Acidosis láctica; suspender metformina"
+      ],
+      "correcta": 1,
+      "pista": "Glucosa altísima, sin acidosis ni cetosis.",
+      "explicacion": "Estado hiperglucémico hiperosmolar: glucosa ≥ 600, osmolaridad efectiva > 300 (o total > 320), sin cetoacidosis (pH ≥ 7.3). Típico de adultos mayores con DM2 y un desencadenante (infección). Lo más importante es la reposición de líquidos; la insulina se agrega después y a dosis más bajas. Tiene más mortalidad que la CAD."
+    },
+    {
+      "id": "endo-c15",
+      "titulo": "Sudoroso y tembloroso",
+      "caso": "Hombre de 70 años con DM2 en glibenclamida. Lo encuentran sudoroso, tembloroso y ansioso, pero consciente y capaz de tragar. Glucosa capilar 48 mg/dL.",
+      "pregunta": "¿Cuál es el manejo inicial?",
+      "opciones": [
+        "Glucagón 1 mg IM",
+        "15 g de carbohidratos de absorción rápida y revalorar en 15 min",
+        "Dextrosa al 50 % IV de inmediato",
+        "Suspender la glibenclamida y observar"
+      ],
+      "correcta": 1,
+      "pista": "Regla del 15.",
+      "explicacion": "Hipoglucemia (< 70 mg/dL; nivel 2 si < 54). Si está consciente: regla 15-15 (15 g de carbohidratos rápidos y revalorar a los 15 min). Si está inconsciente o no puede tragar: glucagón 1 mg IM/SC o dextrosa al 50 % IV. La glibenclamida (sulfonilurea) puede causar hipoglucemias prolongadas, sobre todo en adultos mayores o con enfermedad renal: conviene vigilarlo varias horas."
+    },
+    {
+      "id": "endo-c16",
+      "titulo": "Diabético con riñón dañado",
+      "caso": "Mujer de 66 años con DM2, HbA1c 8.1 %, en metformina. Su TFG bajó a 25 mL/min/1.73 m².",
+      "pregunta": "¿Qué haces con la metformina?",
+      "opciones": [
+        "Subirla a 2,550 mg/día",
+        "Suspenderla (contraindicada con TFG < 30)",
+        "Mantener la misma dosis",
+        "Cambiarla por clorpropamida"
+      ],
+      "correcta": 1,
+      "pista": "Riesgo de acidosis láctica.",
+      "explicacion": "Metformina: no se inicia con TFG 30–45, se reduce la dosis en ese rango y se suspende con TFG < 30 por riesgo de acidosis láctica. Otros efectos adversos: diarrea, sabor metálico y déficit de vitamina B12. La clorpropamida prácticamente ya no se usa por hipoglucemias prolongadas."
+    },
+    {
+      "id": "endo-c17",
+      "titulo": "Diabético con insuficiencia cardiaca",
+      "caso": "Hombre de 63 años con DM2 en metformina, HbA1c 7.8 %, insuficiencia cardiaca con FEVI 35 % y TFG de 55 mL/min.",
+      "pregunta": "¿Qué grupo de fármaco conviene agregar por beneficio cardiorrenal?",
+      "opciones": [
+        "Sulfonilurea",
+        "Inhibidor de SGLT2 (dapagliflozina o empagliflozina)",
+        "Pioglitazona",
+        "Insulina NPH"
+      ],
+      "correcta": 1,
+      "pista": "Ayuda al corazón y al riñón, no solo a la glucosa.",
+      "explicacion": "En DM2 con insuficiencia cardiaca o enfermedad renal crónica se recomienda un iSGLT2 independientemente de la HbA1c (reduce hospitalización por IC y progresión renal). Los agonistas GLP-1 son de elección si predomina la enfermedad cardiovascular aterosclerótica o la obesidad. La pioglitazona está contraindicada en IC porque retiene líquidos. Efectos adversos de iSGLT2: infecciones genitales y cetoacidosis euglucémica."
+    },
+    {
+      "id": "endo-c18",
+      "titulo": "Vasos nuevos en la retina",
+      "caso": "Mujer de 45 años con DM1 de 25 años de evolución. El fondo de ojo muestra neovascularización en el disco óptico y una pequeña hemorragia vítrea.",
+      "pregunta": "¿Qué etapa es y cuál es el tratamiento?",
+      "opciones": [
+        "No proliferativa leve; control glucémico",
+        "Retinopatía proliferativa; panfotocoagulación láser y/o anti-VEGF",
+        "Retinopatía hipertensiva; antihipertensivos",
+        "Catarata; cirugía"
+      ],
+      "correcta": 1,
+      "pista": "La neovascularización marca la etapa.",
+      "explicacion": "Retinopatía diabética: no proliferativa (microaneurismas, hemorragias, exudados duros, venas en rosario) y proliferativa (neovascularización, con riesgo de hemorragia vítrea y desprendimiento de retina). La proliferativa se trata con panfotocoagulación láser y/o anti-VEGF intravítreo. El edema macular también se trata con anti-VEGF. Tamizaje: DM2 al diagnóstico; DM1 a los 5 años del diagnóstico."
+    },
+    {
+      "id": "endo-c19",
+      "titulo": "Revisión de pies",
+      "caso": "Hombre de 58 años con DM2 de 10 años. Acude a su revisión anual de pies. Niega síntomas.",
+      "pregunta": "¿Cuál es la prueba de tamizaje recomendada para neuropatía periférica que pone en riesgo el pie?",
+      "opciones": [
+        "Electromiografía",
+        "Monofilamento de 10 g (más diapasón de 128 Hz)",
+        "Biopsia de nervio",
+        "Resonancia de columna lumbar"
+      ],
+      "correcta": 1,
+      "pista": "Es una prueba sencilla en el consultorio.",
+      "explicacion": "La polineuropatía simétrica distal es la complicación crónica más frecuente (\"en guante y calcetín\"). Se tamiza al menos cada año con el monofilamento de 10 g más otra prueba (diapasón de 128 Hz, reflejo aquíleo o temperatura). La pérdida de sensibilidad al monofilamento indica riesgo de úlcera. El dolor neuropático se trata con pregabalina, duloxetina o amitriptilina."
+    },
+    {
+      "id": "endo-c20",
+      "titulo": "Quiere la pastilla para bajar de peso",
+      "caso": "Mujer de 42 años con IMC 34, DM2 e hipertensión. Siguió dieta y ejercicio 6 meses con poca pérdida de peso. Pide \"la pastilla de lorcaserina que le dieron a su tía\".",
+      "pregunta": "¿Cuál es la mejor opción farmacológica?",
+      "opciones": [
+        "Lorcaserina",
+        "Agonista GLP-1 como semaglutida (o tirzepatida)",
+        "Hormona tiroidea",
+        "Diurético"
+      ],
+      "correcta": 1,
+      "pista": "Uno de estos fármacos fue retirado del mercado.",
+      "explicacion": "Fármacos contra la obesidad si IMC ≥ 30, o ≥ 27 con comorbilidad, junto con cambios de estilo de vida. Los más eficaces son los agonistas GLP-1 (semaglutida) y la tirzepatida (GIP/GLP-1), con beneficio extra en DM2. Otras opciones: orlistat, fentermina/topiramato, naltrexona/bupropión. La lorcaserina se retiró en 2020 por aumento de cáncer. IMC ≥ 40, o ≥ 35 con comorbilidad: valorar cirugía bariátrica."
+    },
+    {
+      "id": "endo-c21",
+      "titulo": "Cintura grande",
+      "caso": "Hombre de 50 años: cintura 106 cm, triglicéridos 190 mg/dL, HDL 36 mg/dL, presión 128/82 mmHg, glucosa en ayuno 94 mg/dL.",
+      "pregunta": "¿Cumple criterios de síndrome metabólico (ATP III)?",
+      "opciones": [
+        "No, le faltan criterios",
+        "Sí, cumple 3 de 5 criterios",
+        "Solo si tiene diabetes",
+        "Solo si fuma"
+      ],
+      "correcta": 1,
+      "pista": "Se necesitan 3 de 5.",
+      "explicacion": "Síndrome metabólico (ATP III, 3 de 5): cintura > 102 cm en hombres o > 88 en mujeres; triglicéridos ≥ 150; HDL < 40 en hombres o < 50 en mujeres; presión ≥ 130/85; glucosa en ayuno ≥ 100. Aquí cumple cintura, triglicéridos y HDL. Aumenta el riesgo de DM2 y enfermedad cardiovascular."
+    },
+    {
+      "id": "endo-c22",
+      "titulo": "Suero lechoso",
+      "caso": "Hombre de 44 años con obesidad y alcoholismo. Triglicéridos de 1,350 mg/dL en ayuno. LDL no medible por la hipertrigliceridemia. Sin dolor abdominal.",
+      "pregunta": "¿Cuál es la prioridad terapéutica?",
+      "opciones": [
+        "Solo estatina",
+        "Bajar los triglicéridos para prevenir pancreatitis: dieta muy baja en grasa, suspender alcohol y fibrato",
+        "Ezetimiba",
+        "Ninguna, es asintomático"
+      ],
+      "correcta": 1,
+      "pista": "Con TG > 1,000 el riesgo principal es abdominal.",
+      "explicacion": "Con triglicéridos ≥ 500 (y sobre todo > 1,000 mg/dL) el objetivo inmediato es prevenir la pancreatitis: dieta muy baja en grasa, cero alcohol, control de la glucosa y fibrato (fenofibrato) ± omega-3. Ya controlados los TG, se maneja el riesgo cardiovascular con estatina según el LDL."
+    },
+    {
+      "id": "endo-c23",
+      "titulo": "Le duelen los músculos",
+      "caso": "Mujer de 62 años que inició atorvastatina 80 mg hace 2 meses. Presenta dolor y debilidad muscular generalizados y orina oscura.",
+      "pregunta": "¿Qué estudio pides primero?",
+      "opciones": [
+        "TSH",
+        "CPK (creatina-fosfocinasa) y función renal",
+        "Perfil lipídico",
+        "Densitometría"
+      ],
+      "correcta": 1,
+      "pista": "Sospecha de daño muscular.",
+      "explicacion": "Las estatinas pueden causar mialgias, miopatía y, rara vez, rabdomiólisis (CPK muy elevada, orina oscura por mioglobina y lesión renal). Se suspende la estatina y se mide CPK y creatinina. El riesgo aumenta con dosis altas, hipotiroidismo, enfermedad renal y fármacos como fibratos (sobre todo gemfibrozil) o macrólidos."
+    },
+    {
+      "id": "endo-c24",
+      "titulo": "Ojos saltones",
+      "caso": "Mujer de 32 años con pérdida de peso, palpitaciones, intolerancia al calor, temblor fino, bocio difuso no doloroso y exoftalmos. TSH suprimida, T4 libre elevada.",
+      "pregunta": "¿Cuál es el diagnóstico y qué anticuerpo lo confirma?",
+      "opciones": [
+        "Tiroiditis de Hashimoto; anti-TPO",
+        "Enfermedad de Graves; anticuerpos contra el receptor de TSH (TRAb)",
+        "Bocio multinodular tóxico; ninguno",
+        "Tiroiditis subaguda; VSG"
+      ],
+      "correcta": 1,
+      "pista": "La oftalmopatía es exclusiva de una causa.",
+      "explicacion": "Enfermedad de Graves: causa más común de hipertiroidismo; autoinmune (TRAb estimulantes); bocio difuso, oftalmopatía y dermopatía pretibial. Tratamiento: betabloqueador para síntomas + metimazol; opciones definitivas: yodo radiactivo o tiroidectomía. En el primer trimestre del embarazo se prefiere propiltiouracilo y después metimazol; el yodo radiactivo está contraindicado."
+    },
+    {
+      "id": "endo-c25",
+      "titulo": "Cuello doloroso tras una gripa",
+      "caso": "Mujer de 38 años que hace 3 semanas tuvo una infección respiratoria. Ahora tiene dolor intenso en el cuello que se irradia a los oídos, fiebre y palpitaciones. Tiroides muy dolorosa a la palpación. TSH baja, T4 libre alta, VSG 85 mm/h y captación de yodo muy baja.",
+      "pregunta": "¿Cuál es el tratamiento?",
+      "opciones": [
+        "Metimazol",
+        "AINE o aspirina + betabloqueador (prednisona si es grave)",
+        "Yodo radiactivo",
+        "Tiroidectomía"
+      ],
+      "correcta": 1,
+      "pista": "La tiroides está inflamada, no hiperfuncionante.",
+      "explicacion": "Tiroiditis subaguda granulomatosa (de Quervain): posviral, dolorosa, VSG alta y captación baja (se libera hormona ya formada). Pasa por tirotoxicosis → hipotiroidismo transitorio → eutiroidismo en la mayoría. Tratamiento: AINE o aspirina, betabloqueador para síntomas y prednisona si el dolor es intenso. Los antitiroideos no sirven porque no hay síntesis aumentada."
+    },
+    {
+      "id": "endo-c26",
+      "titulo": "Tamiz neonatal alterado",
+      "caso": "Recién nacido de 7 días con tamiz metabólico con TSH elevada. La prueba confirmatoria muestra TSH 85 mUI/L y T4 libre baja. Por ahora no tiene síntomas.",
+      "pregunta": "¿Cuál es la conducta?",
+      "opciones": [
+        "Repetir en 3 meses",
+        "Iniciar levotiroxina de inmediato",
+        "Esperar a que tenga síntomas",
+        "Dar yodo oral"
+      ],
+      "correcta": 1,
+      "pista": "Cada día cuenta para el cerebro.",
+      "explicacion": "Hipotiroidismo congénito (causa más común: disgenesia tiroidea). Al nacer casi siempre es asintomático (luego: ictericia prolongada, hernia umbilical, llanto ronco, macroglosia, estreñimiento). Se inicia levotiroxina lo antes posible (idealmente en las primeras 2 semanas de vida) para evitar el daño neurológico y el retraso del desarrollo."
+    },
+    {
+      "id": "endo-c27",
+      "titulo": "El cáncer de tiroides más común",
+      "caso": "Mujer de 35 años con nódulo tiroideo de 2 cm. La BAAF reporta núcleos claros \"en vidrio esmerilado\" (ojos de la huérfana Annie), pseudoinclusiones y cuerpos de psamoma.",
+      "pregunta": "¿Qué tipo de cáncer es?",
+      "opciones": [
+        "Folicular",
+        "Papilar",
+        "Medular",
+        "Anaplásico"
+      ],
+      "correcta": 1,
+      "pista": "Cuerpos de psamoma.",
+      "explicacion": "Carcinoma papilar: el más frecuente (85–90 %), de buen pronóstico, con diseminación linfática; asociado a radiación en la infancia. Histología: núcleos en vidrio esmerilado, pseudoinclusiones y cuerpos de psamoma. Tratamiento: tiroidectomía (lobectomía en tumores pequeños de bajo riesgo) ± yodo radiactivo y supresión de TSH; seguimiento con tiroglobulina. El folicular disemina por vía hematógena; el anaplásico es el de peor pronóstico."
+    },
+    {
+      "id": "endo-c28",
+      "titulo": "El más común de Cushing",
+      "caso": "Mujer de 55 años con artritis reumatoide que toma prednisona 20 mg diarios desde hace 1 año. Presenta cara de luna llena, giba, estrías violáceas, hipertensión e hiperglucemia.",
+      "pregunta": "¿Cuál es la causa más frecuente del síndrome de Cushing?",
+      "opciones": [
+        "Adenoma hipofisario productor de ACTH",
+        "Uso de glucocorticoides exógenos",
+        "Adenoma suprarrenal",
+        "Producción ectópica de ACTH"
+      ],
+      "correcta": 1,
+      "pista": "Revisa sus medicamentos.",
+      "explicacion": "La causa más frecuente de Cushing es iatrogénica (glucocorticoides exógenos); en ese caso la ACTH está suprimida. De las causas endógenas, la más común es la enfermedad de Cushing (adenoma hipofisario productor de ACTH). Los esteroides no se suspenden de golpe por el riesgo de insuficiencia suprarrenal: se reducen de forma gradual."
+    },
+    {
+      "id": "endo-c29",
+      "titulo": "¿De dónde viene el cortisol?",
+      "caso": "Mujer de 34 años con síndrome de Cushing confirmado (cortisol libre urinario elevado en 2 muestras). La ACTH plasmática está elevada y el cortisol se suprime más del 50 % con 8 mg de dexametasona.",
+      "pregunta": "¿Dónde está la lesión y qué estudio sigue?",
+      "opciones": [
+        "Suprarrenal; TAC de abdomen",
+        "Hipófisis (enfermedad de Cushing); RM de hipófisis",
+        "Tumor ectópico pulmonar; TAC de tórax",
+        "Ovario; ultrasonido pélvico"
+      ],
+      "correcta": 1,
+      "pista": "ACTH alta que sí responde a la dexametasona.",
+      "explicacion": "ACTH baja → origen suprarrenal (TAC de suprarrenales). ACTH alta → hipófisis o ectópica: el adenoma hipofisario suele suprimirse con dosis altas de dexametasona y la ACTH ectópica (por ejemplo, carcinoma pulmonar de células pequeñas) no. Si la RM no es concluyente: cateterismo de senos petrosos. Tratamiento de la enfermedad de Cushing: cirugía transesfenoidal."
+    },
+    {
+      "id": "endo-c30",
+      "titulo": "Addison con infección",
+      "caso": "Mujer de 40 años con enfermedad de Addison que suspendió su hidrocortisona hace 3 días por vómito y gastroenteritis. Llega confundida, con PA 70/40, dolor abdominal, Na⁺ 124 y K⁺ 6.0.",
+      "pregunta": "¿Cuál es el manejo inmediato?",
+      "opciones": [
+        "Esperar los resultados del cortisol",
+        "Hidrocortisona 100 mg IV en bolo + solución salina 0.9 % (con glucosa)",
+        "Fludrocortisona oral sola",
+        "Furosemida IV"
+      ],
+      "correcta": 1,
+      "pista": "No se espera a confirmar.",
+      "explicacion": "Crisis suprarrenal: emergencia. Hidrocortisona 100 mg IV en bolo (después 50 mg cada 6 h o infusión) + reposición agresiva de volumen con salina 0.9 % y glucosa; tratar el desencadenante. A dosis altas, la hidrocortisona también tiene efecto mineralocorticoide. Educar al paciente para duplicar o triplicar su dosis cuando esté enfermo."
+    },
+    {
+      "id": "endo-c31",
+      "titulo": "Sale leche sin estar embarazada",
+      "caso": "Mujer de 27 años con amenorrea de 6 meses y galactorrea. Prueba de embarazo negativa, TSH normal, no toma medicamentos. Prolactina 180 ng/mL. La RM muestra un microadenoma hipofisario de 7 mm.",
+      "pregunta": "¿Cuál es el tratamiento de elección?",
+      "opciones": [
+        "Cirugía transesfenoidal",
+        "Cabergolina",
+        "Radioterapia",
+        "Levotiroxina"
+      ],
+      "correcta": 1,
+      "pista": "El tumor responde a un agonista de dopamina.",
+      "explicacion": "Prolactinoma: el adenoma hipofisario funcionante más frecuente. La dopamina inhibe la prolactina, por eso el tratamiento de elección son los agonistas dopaminérgicos: cabergolina (mejor tolerada) o bromocriptina. Antes se descartan otras causas de hiperprolactinemia: embarazo, hipotiroidismo primario, fármacos (antipsicóticos, metoclopramida) y enfermedad renal o hepática."
+    },
+    {
+      "id": "endo-c32",
+      "titulo": "No le bajó la leche",
+      "caso": "Mujer de 29 años que tuvo una hemorragia posparto masiva con choque. Semanas después no pudo amamantar, tiene fatiga, frío y amenorrea.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Síndrome de Asherman",
+        "Síndrome de Sheehan",
+        "Prolactinoma",
+        "Hipotiroidismo de Hashimoto"
+      ],
+      "correcta": 1,
+      "pista": "La hipófisis crece en el embarazo y es sensible a la hipotensión.",
+      "explicacion": "Síndrome de Sheehan: necrosis isquémica de la hipófisis tras hemorragia posparto con hipotensión. El primer dato suele ser la falta de lactancia (prolactina baja), después amenorrea, hipotiroidismo e insuficiencia suprarrenal secundarios. Tratamiento: reemplazo hormonal, empezando por glucocorticoide antes que levotiroxina (para no precipitar una crisis suprarrenal)."
+    },
+    {
+      "id": "endo-c33",
+      "titulo": "Cefalea en trueno",
+      "caso": "Hombre de 52 años con macroadenoma hipofisario conocido. Presenta cefalea súbita e intensísima, visión doble por oftalmoplejía, disminución de la agudeza visual e hipotensión.",
+      "pregunta": "¿Cuál es el diagnóstico y la medida inmediata?",
+      "opciones": [
+        "Migraña; triptán",
+        "Apoplejía hipofisaria; hidrocortisona IV a dosis de estrés y valorar descompresión quirúrgica",
+        "Hemorragia subaracnoidea; nimodipino solo",
+        "Sinusitis; antibiótico"
+      ],
+      "correcta": 1,
+      "pista": "Hemorragia o infarto dentro de un tumor hipofisario.",
+      "explicacion": "Apoplejía hipofisaria: urgencia endocrinológica por hemorragia o infarto de un adenoma. Cefalea súbita, alteraciones visuales, oftalmoplejía y, con frecuencia, insuficiencia suprarrenal aguda (hipotensión). Manejo: hidrocortisona IV a dosis de estrés de inmediato y cirugía transesfenoidal si hay deterioro visual o neurológico."
+    },
+    {
+      "id": "endo-c34",
+      "titulo": "El más chaparrito del salón",
+      "caso": "Niño de 13 años, sano, que siempre ha sido el más bajo de su grupo pero crece a una velocidad normal. Aún no inicia la pubertad. Su papá \"dio el estirón\" tarde. Edad ósea de 11 años.",
+      "pregunta": "¿Cuál es el diagnóstico más probable?",
+      "opciones": [
+        "Déficit de hormona de crecimiento",
+        "Retraso constitucional del crecimiento y la pubertad",
+        "Talla baja familiar",
+        "Hipotiroidismo"
+      ],
+      "correcta": 1,
+      "pista": "Edad ósea retrasada con velocidad normal.",
+      "explicacion": "Retraso constitucional del crecimiento: variante normal; velocidad de crecimiento normal, pubertad tardía, edad ósea retrasada y antecedente familiar; alcanza una talla final normal. En la talla baja familiar la edad ósea coincide con la cronológica y los padres son bajos. Una velocidad de crecimiento baja sí obliga a buscar causas (déficit de GH, hipotiroidismo)."
+    },
+    {
+      "id": "endo-c35",
+      "titulo": "Alto, con testículos pequeños",
+      "caso": "Hombre de 24 años, alto, con brazos largos, ginecomastia, testículos pequeños y firmes, poco vello y estudio de infertilidad con azoospermia. FSH y LH elevadas, testosterona baja.",
+      "pregunta": "¿Cuál es el cariotipo más probable?",
+      "opciones": [
+        "45,X",
+        "47,XXY",
+        "46,XY normal",
+        "47,XYY"
+      ],
+      "correcta": 1,
+      "pista": "Hipogonadismo primario (hipergonadotrópico).",
+      "explicacion": "Síndrome de Klinefelter (47,XXY): causa genética más común de hipogonadismo primario; talla alta, hábito eunucoide, testículos pequeños y firmes, ginecomastia, azoospermia; FSH y LH altas con testosterona baja. Tratamiento: reemplazo de testosterona (no restaura la fertilidad; a veces se recuperan espermatozoides por microdisección testicular)."
+    },
+    {
+      "id": "endo-c36",
+      "titulo": "No huele nada",
+      "caso": "Joven de 17 años sin desarrollo puberal, testículos pequeños y sin sentido del olfato. FSH, LH y testosterona bajas. RM de hipófisis normal.",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "Síndrome de Klinefelter",
+        "Síndrome de Kallmann",
+        "Prolactinoma",
+        "Retraso constitucional"
+      ],
+      "correcta": 1,
+      "pista": "Hipogonadismo hipogonadotrópico + anosmia.",
+      "explicacion": "Síndrome de Kallmann: déficit congénito de GnRH por falla en la migración de las neuronas de GnRH junto con las olfatorias → hipogonadismo hipogonadotrópico (FSH/LH bajas) + anosmia o hiposmia. Tratamiento: testosterona para virilizar; para fertilidad, gonadotropinas (hCG ± FSH) o GnRH pulsátil."
     }
   ],
   "quiensoy": [
@@ -200,6 +590,54 @@
         "Acromegalia",
         "Prolactinoma"
       ]
+    },
+    {
+      "id": "endo-q04",
+      "respuesta": "Cetoacidosis diabética",
+      "pistas": [
+        "Me ves más en la diabetes tipo 1.",
+        "Doy dolor abdominal, vómito y respiración de Kussmaul.",
+        "Tu aliento huele a fruta.",
+        "Glucosa ≥ 200, pH < 7.3 y β-hidroxibutirato ≥ 3."
+      ],
+      "opciones": [
+        "Estado hiperosmolar",
+        "Cetoacidosis diabética",
+        "Acidosis láctica",
+        "Hipoglucemia"
+      ]
+    },
+    {
+      "id": "endo-q05",
+      "respuesta": "Enfermedad de Graves",
+      "pistas": [
+        "Soy autoinmune y más común en mujeres.",
+        "Mis anticuerpos estimulan el receptor de TSH.",
+        "Te hago bajar de peso y sudar.",
+        "Te dejo los ojos saltones."
+      ],
+      "opciones": [
+        "Tiroiditis de Hashimoto",
+        "Enfermedad de Graves",
+        "Bocio multinodular tóxico",
+        "Tiroiditis de De Quervain"
+      ]
+    },
+    {
+      "id": "endo-q06",
+      "respuesta": "Prolactinoma",
+      "pistas": [
+        "Soy el tumor hipofisario funcionante más común.",
+        "Te quito la regla y la libido.",
+        "Hago que salga leche sin embarazo.",
+        "Me encoge la cabergolina."
+      ],
+      "opciones": [
+        "Craneofaringioma",
+        "Prolactinoma",
+        "Acromegalia",
+        "Síndrome de Sheehan"
+      ]
     }
   ],
   "flashcards": [
@@ -244,6 +682,48 @@
       "tipo": "concepto",
       "frente": "Hipo vs hipertiroidismo: el peso",
       "reverso": "Hipotiroidismo: ↑ peso, frío, estreñimiento, bradicardia.\nHipertiroidismo: ↓ peso, calor, diarrea, taquicardia."
+    },
+    {
+      "id": "endo-f08",
+      "tipo": "concepto",
+      "frente": "Criterios de diabetes (ADA)",
+      "reverso": "Ayuno ≥ 126 · CTOG 2 h ≥ 200 · HbA1c ≥ 6.5 % · Al azar ≥ 200 con síntomas\nPrediabetes: ayuno 100–125 · 2 h 140–199 · HbA1c 5.7–6.4 %"
+    },
+    {
+      "id": "endo-f09",
+      "tipo": "concepto",
+      "frente": "Diabetes gestacional: curva de 75 g (24–28 sem)",
+      "reverso": "Ayuno ≥ 92 · 1 h ≥ 180 · 2 h ≥ 153 mg/dL\nBasta un solo valor alterado."
+    },
+    {
+      "id": "endo-f10",
+      "tipo": "mnemotecnia",
+      "frente": "CAD: criterios D-K-A (consenso 2024)",
+      "reverso": "D: Diabetes o glucosa ≥ 200\nK: Ketonas (β-OH-butirato ≥ 3 o cetonuria ≥ 2+)\nA: Acidosis (pH < 7.3 y/o HCO₃⁻ < 18)\nOjo: si K⁺ < 3.5, primero potasio y luego insulina."
+    },
+    {
+      "id": "endo-f11",
+      "tipo": "mnemotecnia",
+      "frente": "Hipoglucemia: regla del 15",
+      "reverso": "15 g de carbohidratos rápidos → revisar en 15 min → repetir si sigue < 70.\nInconsciente: glucagón 1 mg IM o dextrosa 50 % IV."
+    },
+    {
+      "id": "endo-f12",
+      "tipo": "concepto",
+      "frente": "Síndrome metabólico (ATP III): 3 de 5",
+      "reverso": "Cintura > 102 H / > 88 M\nTG ≥ 150\nHDL < 40 H / < 50 M\nPA ≥ 130/85\nGlucosa en ayuno ≥ 100"
+    },
+    {
+      "id": "endo-f13",
+      "tipo": "concepto",
+      "frente": "Cushing: ¿dónde está el problema?",
+      "reverso": "ACTH baja → suprarrenal (TAC)\nACTH alta + suprime con 8 mg de dexa → hipófisis (RM)\nACTH alta + NO suprime → ectópica (pulmón)"
+    },
+    {
+      "id": "endo-f14",
+      "tipo": "mnemotecnia",
+      "frente": "Klinefelter vs Kallmann",
+      "reverso": "KlinefelTER: TEstículo falla → FSH/LH ALTAS (primario), 47,XXY, alto.\nKallMANN: falla de \"arriba\" → FSH/LH BAJAS + anosmia (no huele)."
     }
   ]
 }
