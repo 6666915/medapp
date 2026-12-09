@@ -304,13 +304,29 @@ h1, h2, h3, p { margin: 0; }
 .llama { transform-origin: 50% 90%; }
 
 @media (orientation: landscape) {
-  #app { max-width: 760px; }
-  .contenido { padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); }
-  .navbar { padding-left: max(8px, env(safe-area-inset-left)); padding-right: max(8px, env(safe-area-inset-right)); }
-  .raiz .contenido { padding-top: calc(10px + var(--sat)); }
+  :root { --tab-h: calc(76px + var(--sab)); --lado: max(28px, env(safe-area-inset-left), calc((100% - 940px) / 2)); }
+  #app { max-width: none; }
+  .contenido { padding-left: var(--lado); padding-right: var(--lado); }
+  .navbar { padding-left: max(12px, env(safe-area-inset-left), calc((100% - 980px) / 2)); padding-right: max(12px, env(safe-area-inset-right), calc((100% - 980px) / 2)); }
+  .raiz .contenido { padding-top: calc(16px + var(--sat)); }
   .grid2 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .tile { min-height: 100px; }
   .flash-escena { height: 260px; }
+  .elige { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stats3, .logros { max-width: 100%; }
+  .logros { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #tabbar {
+    left: 0; right: 0; margin: 0 auto; width: max-content; height: auto;
+    bottom: max(10px, calc(var(--sab) - 6px));
+    padding: 5px; gap: 4px; align-items: center;
+    border-radius: 999px; border: 1px solid rgba(255, 255, 255, .1);
+    background: rgba(23, 28, 36, .72);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .06);
+  }
+  #tabbar.oculta { transform: translateY(160%); }
+  .tab { flex-direction: row; gap: 8px; min-width: 0; min-height: 46px; padding: 0 20px; border-radius: 999px; font-size: 15px; }
+  .tab.on { background: rgba(45, 212, 191, .14); }
+  .hoja { max-width: 560px; border-radius: 28px 28px 0 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
