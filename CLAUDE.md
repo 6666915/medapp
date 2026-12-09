@@ -16,3 +16,8 @@ PWA de estudio para medicina (estudiantes del ICB). HTML + CSS + JS puro con mó
 - Contenido médico: verificar contra guías actuales antes de agregarlo; corregir errores de los apuntes.
 - Al publicar, subir `VERSION` en `sw.js` y agregar archivos nuevos a su lista.
 - Probar con Playwright en viewport de iPhone antes de subir.
+
+## Versiones
+- Ahora: **beta** (la prueban médicos). `js/config.js` → `BETA = true` muestra "Versión beta · de prueba" y el código de cada pregunta en su explicación.
+- Siguiente (corregida tras las pruebas): **v1**. Al lanzarla poner `BETA = false` (quita los códigos) y subir `VERSION` en `sw.js`.
+- Después: **v2** con Supabase (cuentas, progreso entre aparatos, liga del salón, duelos, panel de admin).

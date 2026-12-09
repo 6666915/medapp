@@ -3,6 +3,7 @@ import * as nav from '../nav.js';
 import { h, esc, texto, ico, barraNav, xpPop, vibrar, confeti } from '../ui.js';
 import { todo, sistema, sistemas, barajar } from '../content.js';
 import { procesarEventos } from './comun.js';
+import { BETA } from '../config.js';
 
 export function vistaFlash({ sistema: sistemaId = null, filtro = 'todas' } = {}) {
   const el = h(`<div class="vista">${barraNav(filtro === 'mnemotecnia' ? 'Mnemotecnias' : 'Flashcards')}<div class="contenido"></div></div>`);
@@ -46,6 +47,7 @@ export function vistaFlash({ sistema: sistemaId = null, filtro = 'todas' } = {})
           <div class="flash-cara reverso">
             <div class="mini" style="color:#5EEAD4">${esc(f.frente)}</div>
             <div class="cuerpo">${texto(f.reverso)}</div>
+            ${BETA ? `<div class="codigo" style="margin-top:auto">${esc(f.id)}</div>` : ''}
           </div>
         </div>
       </div>
@@ -107,5 +109,5 @@ export function vistaFlash({ sistema: sistemaId = null, filtro = 'todas' } = {})
   }
 
   cargar();
-  return { el };
+  return { el, juego: true };
 }

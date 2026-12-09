@@ -16,6 +16,7 @@ function crearPantalla(vista, args, esRaiz) {
   const r = vista(...args);
   el.appendChild(r.el || r);
   el._vista = r;
+  if (!esRaiz && !r.juego) el.classList.add('con-tabs');
   if (!esRaiz) {
     const back = el.querySelector('[data-back]');
     if (back) back.addEventListener('click', () => atras());
@@ -25,6 +26,11 @@ function crearPantalla(vista, args, esRaiz) {
 
 function mostrar(el) {
   el.classList.add('activa');
+}
+
+function ajustarTabs() {
+  const top = pila[pila.length - 1];
+  tabbar().classList.toggle('oculta', !!top?._vista?.juego);
 }
 
 export function refrescar() {
@@ -48,7 +54,7 @@ export function cambiarTab(nombre, forzar) {
       const n = pila.length - 1;
       pila.splice(1).forEach((p) => p.remove());
       pila[0].classList.remove('atras');
-      tabbar().classList.remove('oculta');
+      ajustarTabs();
       if (HIST) {
         saltarAnim = true;
         history.go(-n);
@@ -72,6 +78,7 @@ export function cambiarTab(nombre, forzar) {
   pila.push(el);
   mostrar(el);
   tabbar().hidden = false;
+  ajustarTabs();
   tabbar().querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === nombre));
 }
 
@@ -82,7 +89,7 @@ export function abrir(vista, ...args) {
   stackEl().appendChild(el);
   pila.push(el);
   if (HIST) history.pushState({ n: pila.length }, '');
-  tabbar().classList.add('oculta');
+  ajustarTabs();
   ocupado = true;
   el.classList.add('entrando');
   requestAnimationFrame(() => {
@@ -121,7 +128,7 @@ function pop() {
     }, DUR);
   }
   prev?._vista?.onShow?.();
-  if (pila.length === 1) tabbar().classList.remove('oculta');
+  ajustarTabs();
 }
 
 export function reemplazar(vista, ...args) {
@@ -131,6 +138,7 @@ export function reemplazar(vista, ...args) {
   pila.push(el);
   el.classList.add('activa', 'sin-anim');
   top?.remove();
+  ajustarTabs();
 }
 
 export function profundidad() { return pila.length; }

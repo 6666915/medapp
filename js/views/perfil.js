@@ -2,6 +2,7 @@ import * as store from '../store.js';
 import { h, esc, ico, hoja, toast } from '../ui.js';
 import { mascota, MASCOTAS } from '../mascota.js';
 import { miMascota } from './comun.js';
+import { BETA, VERSION } from '../config.js';
 import { instrucciones } from './inicio.js';
 
 export function vistaPerfil() {
@@ -40,7 +41,7 @@ export function vistaPerfil() {
         <button class="item" data-a="mascota"><span class="ic" style="background:#2DD4BF22;color:#2DD4BF">${ico('persona')}</span><span class="tx"><b>Cambiar compañero</b><small>${esc(m.nombre)}</small></span>${ico('chev', { cls: 'chev' })}</button>
         <button class="item" data-a="nombre"><span class="ic" style="background:#60A5FA22;color:#60A5FA">✏️</span><span class="tx"><b>Cambiar nombre</b><small>${esc(s.perfil?.nombre || 'Sin nombre')}</small></span>${ico('chev', { cls: 'chev' })}</button>
         <button class="item" data-a="instalar"><span class="ic" style="background:#A78BFA22;color:#A78BFA">📲</span><span class="tx"><b>Instalar en el celular</b><small>Pantalla completa y sin internet</small></span>${ico('chev', { cls: 'chev' })}</button>
-        <button class="item" data-a="acerca"><span class="ic" style="background:#FDE04722;color:#FDE047">ℹ️</span><span class="tx"><b>Acerca de MedApp</b><small>Versión 1.0</small></span>${ico('chev', { cls: 'chev' })}</button>
+        <button class="item" data-a="acerca"><span class="ic" style="background:#FDE04722;color:#FDE047">ℹ️</span><span class="tx"><b>Acerca de MedApp</b><small>${VERSION}</small></span>${ico('chev', { cls: 'chev' })}</button>
         <button class="item" data-a="reset"><span class="ic" style="background:#FB718522;color:#FB7185">${ico('repaso')}</span><span class="tx"><b style="color:#FB7185">Reiniciar progreso</b><small>Borra XP, racha y logros de este celular</small></span></button>
       </div>`;
     cont.querySelectorAll('[data-a]').forEach((b) => b.addEventListener('click', () => accion(b.dataset.a)));
@@ -71,7 +72,7 @@ export function vistaPerfil() {
     if (a === 'acerca') {
       const sh = hoja(`<h2>MedApp</h2><div class="exp">App de estudio para medicina: casos clínicos, juegos, flashcards y mnemotecnias.<br><br>
         El contenido está revisado con guías actuales (BTS, KDIGO, ESC, ACC/AHA, IDSA, entre otras), pero es material de estudio: no sustituye tus clases, guías oficiales ni el criterio médico.<br><br>
-        Tu progreso se guarda solo en este celular.</div><button class="btn" data-x>Cerrar</button>`);
+        Tu progreso se guarda solo en este celular.${BETA ? '<br><br><b style="color:#FDE047">Versión beta:</b> la app está en pruebas y puede tener errores. Si encuentras uno, avísale a quien te compartió la app con el código que aparece en la explicación (por ejemplo <span class="codigo">cardio-c03</span>).' : ''}</div><button class="btn" data-x>Cerrar</button>`);
       sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
     }
     if (a === 'reset') {

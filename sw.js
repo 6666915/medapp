@@ -1,10 +1,11 @@
-const VERSION = 'medapp-v1.0.8';
+const VERSION = 'medapp-beta-1';
 const ARCHIVOS = [
   './',
   'index.html',
   'manifest.webmanifest',
   'css/app.css',
   'js/app.js',
+  'js/config.js',
   'js/store.js',
   'js/nav.js',
   'js/ui.js',

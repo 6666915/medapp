@@ -9,13 +9,8 @@ import { vistaPerfil } from './views/perfil.js';
 
 installDefs();
 
-const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-
 function ajustarAlto() {
-  const app = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  const vertical = window.matchMedia('(orientation: portrait)').matches;
-  const alto = IOS && app && vertical ? Math.max(window.innerHeight, screen.height) : window.innerHeight;
-  document.documentElement.style.setProperty('--app-h', alto + 'px');
+  document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px');
 }
 function reajustar() {
   ajustarAlto();

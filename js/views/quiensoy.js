@@ -3,6 +3,7 @@ import * as nav from '../nav.js';
 import { h, esc, ico, barraNav, confeti, xpPop, vibrar } from '../ui.js';
 import { todo, sistema, barajar } from '../content.js';
 import { miMascota, procesarEventos } from './comun.js';
+import { BETA } from '../config.js';
 
 export function vistaQuienSoy(sistemaId) {
   const el = h(`<div class="vista">${barraNav('¿Quién soy?', '<div class="pill" style="color:#FDE047;min-height:34px;font-size:15px" data-pts>0 pts</div>')}<div class="contenido"></div></div>`);
@@ -82,6 +83,7 @@ export function vistaQuienSoy(sistemaId) {
     const q = lista[i];
     const caja = h(`<div class="card" style="display:flex;flex-direction:column;gap:12px;animation:rise .35s;border:2px solid ${ok ? '#166534' : '#7F1D1D'}">
       <div style="font-size:20px;font-weight:900;color:${ok ? '#4ADE80' : '#FB7185'}">${ok ? `¡Era ${esc(q.respuesta)}! +${pts} pts` : `Era: ${esc(q.respuesta)}`}</div>
+      ${BETA ? `<div class="codigo">${esc(q.id)}</div>` : ''}
       <button class="btn">${i + 1 < lista.length ? 'Siguiente' : 'Ver resultado'}</button></div>`);
     cont.appendChild(caja);
     caja.scrollIntoView({ behavior: 'smooth', block: 'end' });
@@ -114,5 +116,5 @@ export function vistaQuienSoy(sistemaId) {
   }
 
   cargar();
-  return { el };
+  return { el, juego: true };
 }

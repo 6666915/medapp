@@ -3,6 +3,7 @@ import * as nav from '../nav.js';
 import { h, esc, texto, ico, barraNav, hoja, confeti, xpPop, vibrar, mmss, toast } from '../ui.js';
 import { barajar, todosLosCasos, buscarPregunta, sistemas } from '../content.js';
 import { miMascota, procesarEventos, LETRAS } from './comun.js';
+import { BETA } from '../config.js';
 
 const MODOS = {
   practica: { vidas: false, comodines: false, xp: 10 },
@@ -129,6 +130,7 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
       ${ok ? '' : `<div style="font-weight:800;font-size:15px">Respuesta correcta: <span style="color:#4ADE80">${esc(q.opciones[q.correcta])}</span></div>`}
       <div class="exp">${texto(q.explicacion)}</div>
       ${ganado ? `<div class="fila" style="font-weight:900;color:#FDE047">+${ganado} XP${combo >= 3 ? ' · ⚡ bonus de combo' : ''}</div>` : ''}
+      ${BETA ? `<div class="codigo">${esc(q.id)}</div>` : ''}
       <button class="btn ${ok ? '' : 'rojo'}" data-sig>${sinVidas ? 'Ver opciones' : i + 1 < lista.length ? 'Continuar' : 'Ver resultado'}</button>`, { cerrable: false });
     sheet.classList.add(ok ? 'bien' : 'malo');
     sheet.querySelector('[data-sig]').addEventListener('click', () => {
@@ -245,6 +247,7 @@ export function vistaQuiz({ titulo, preguntas, modo = 'practica' }) {
 
   return {
     el,
+    juego: true,
     onShow() {
       pintarVidas();
       if (enPausa && store.estado().vidas > 0) reanudar();
