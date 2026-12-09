@@ -90,6 +90,36 @@
       "correcta": 1,
       "pista": "No es un infarto: el ST está elevado en casi todas las derivaciones.",
       "explicacion": "Pericarditis aguda: dolor pleurítico que mejora al inclinarse, frote pericárdico, ST elevado difuso y PR descendido. Primera línea: AINE o aspirina + colchicina (reduce recurrencias). La fibrinólisis está contraindicada."
+    },
+    {
+      "id": "cardio-c07",
+      "titulo": "Solo sube en el consultorio",
+      "caso": "Hombre de 52 años sin antecedentes. En tres consultas su presión es de 150/95 mmHg. Con automedición en casa (AMPA) durante una semana, el promedio es 128/78 mmHg.",
+      "pregunta": "¿Qué forma de hipertensión presenta?",
+      "opciones": [
+        "Hipertensión sostenida",
+        "Hipertensión de bata blanca",
+        "Hipertensión enmascarada",
+        "Hipertensión diastólica aislada"
+      ],
+      "correcta": 1,
+      "pista": "Compara el consultorio contra la casa.",
+      "explicacion": "Bata blanca: elevada en consultorio pero normal fuera (AMPA < 135/85). La enmascarada es al revés: normal en consultorio y elevada fuera. Se confirma con AMPA o MAPA antes de iniciar tratamiento."
+    },
+    {
+      "id": "cardio-c08",
+      "titulo": "Retumbo en el ápex",
+      "caso": "Mujer de 34 años con antecedente de fiebre reumática en la infancia. Presenta disnea de esfuerzo, ortopnea y palpitaciones. A la auscultación: primer ruido brillante, chasquido de apertura después del S2 y retumbo diastólico en foco mitral con la campana. Ecocardiograma: área valvular mitral de 1.2 cm².",
+      "pregunta": "¿Cuál es el diagnóstico y su gravedad?",
+      "opciones": [
+        "Insuficiencia mitral moderada",
+        "Estenosis mitral severa",
+        "Estenosis aórtica severa",
+        "Prolapso de válvula mitral"
+      ],
+      "correcta": 1,
+      "pista": "Chasquido de apertura + retumbo diastólico = ritmo de Duroziez.",
+      "explicacion": "Estenosis mitral reumática (la causa más frecuente). Se considera severa con área ≤ 1.5 cm² (guías ACC/AHA 2020). Se ausculta mejor en decúbito lateral izquierdo (maniobra de Pachón) con la campana. Tratamiento de elección si la anatomía lo permite: valvuloplastia mitral percutánea con balón."
     }
   ],
   "quiensoy": [

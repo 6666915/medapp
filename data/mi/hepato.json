@@ -1,0 +1,29 @@
+{
+  "id": "hepato",
+  "casos": [
+    {
+      "id": "hepato-c01",
+      "titulo": "Marcadores de hepatitis B",
+      "caso": "Hombre de 27 años con malestar, náusea, ictericia y coluria de 10 días. ALT 1,450 U/L. Serología: HBsAg positivo, IgM anti-HBc positivo, anti-HBs negativo.",
+      "pregunta": "¿Cuál es la interpretación?",
+      "opciones": [
+        "Hepatitis B crónica",
+        "Hepatitis B aguda",
+        "Vacunado contra hepatitis B",
+        "Infección pasada resuelta"
+      ],
+      "correcta": 1,
+      "pista": "La IgM indica infección reciente.",
+      "explicacion": "HBsAg positivo + IgM anti-HBc positivo = hepatitis B aguda. Si el HBsAg persiste más de 6 meses se considera crónica. Anti-HBs aislado positivo = vacunado; anti-HBs + anti-HBc IgG = infección pasada resuelta. Si evoluciona a crónica, el tratamiento actual es tenofovir o entecavir."
+    }
+  ],
+  "quiensoy": [],
+  "flashcards": [
+    {
+      "id": "hepato-f01",
+      "tipo": "concepto",
+      "frente": "Hepatitis B: ¿qué significa cada marcador?",
+      "reverso": "HBsAg: infección actual.\nIgM anti-HBc: infección aguda.\nHBeAg: replicación e infectividad.\nAnti-HBs: inmunidad (vacuna o recuperación).\nHBV-DNA: carga viral."
+    }
+  ]
+}

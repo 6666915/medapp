@@ -105,6 +105,21 @@
       "correcta": 0,
       "pista": "Revisa los triglicéridos.",
       "explicacion": "Después de litiasis y alcohol, la hipertrigliceridemia es de las causas más comunes de pancreatitis. El riesgo aumenta con TG > 500 mg/dL y sobre todo con TG > 1,000 mg/dL."
+    },
+    {
+      "id": "gastro-c08",
+      "titulo": "Ictericia sin dolor",
+      "caso": "Hombre de 68 años, fumador, con diabetes de inicio reciente. Presenta ictericia progresiva indolora, coluria, acolia y pérdida de peso. A la exploración se palpa la vesícula distendida y no dolorosa. La TAC muestra una masa en la cabeza del páncreas.",
+      "pregunta": "¿Qué marcador tumoral se asocia a este tumor?",
+      "opciones": [
+        "Alfafetoproteína",
+        "CA 19-9",
+        "Antígeno carcinoembrionario",
+        "CA-125"
+      ],
+      "correcta": 1,
+      "pista": "La alfafetoproteína es del hígado.",
+      "explicacion": "Adenocarcinoma ductal de la cabeza del páncreas: ictericia indolora con vesícula palpable (signo de Courvoisier-Terrier). El marcador es el CA 19-9, útil para pronóstico y seguimiento (no para tamizaje). Se diagnostica con TAC contrastada y biopsia por ultrasonido endoscópico. Si es resecable: pancreatoduodenectomía (Whipple)."
     }
   ],
   "quiensoy": [

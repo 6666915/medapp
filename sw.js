@@ -27,6 +27,8 @@ const ARCHIVOS = [
   'data/mi/nefro.json',
   'data/mi/gastro.json',
   'data/mi/endo.json',
+  'data/mi/hepato.json',
+  'data/gine/endogine.json',
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/apple-touch-icon.png'

@@ -1,0 +1,22 @@
+{
+  "id": "endogine",
+  "casos": [
+    {
+      "id": "gine-c01",
+      "titulo": "Quiere embarazarse",
+      "caso": "Mujer de 26 años con ciclos de 45 a 60 días, acné e hirsutismo. IMC 31. El ultrasonido muestra más de 20 folículos por ovario. Lleva un año intentando embarazarse sin lograrlo.",
+      "pregunta": "Además de cambios en el estilo de vida, ¿cuál es el tratamiento de primera línea para inducir la ovulación?",
+      "opciones": [
+        "Anticonceptivos orales combinados",
+        "Letrozol",
+        "Espironolactona",
+        "Medroxiprogesterona"
+      ],
+      "correcta": 1,
+      "pista": "Si NO quisiera embarazo, serían anticonceptivos.",
+      "explicacion": "SOP (criterios de Rotterdam: oligoanovulación + hiperandrogenismo + ovarios poliquísticos). Si desea embarazo, la primera línea es letrozol (guía internacional de SOP 2023); el clomifeno es alternativa y la metformina puede agregarse si hay resistencia a la insulina. Si no desea embarazo: anticonceptivos orales combinados."
+    }
+  ],
+  "quiensoy": [],
+  "flashcards": []
+}
