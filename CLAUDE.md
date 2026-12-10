@@ -21,6 +21,7 @@ PWA de estudio para medicina (estudiantes del ICB). HTML + CSS + JS puro con mó
 - Probar con Playwright en viewport de iPhone antes de subir.
 
 ## Versiones
-- Ahora: **beta** (la prueban médicos). `js/config.js` → `BETA = true` muestra "Versión beta · de prueba" y el código de cada pregunta en su explicación.
-- Siguiente (corregida tras las pruebas): **v1**. Al lanzarla poner `BETA = false` (quita los códigos) y subir `VERSION` en `sw.js`.
-- Después: **v2** con Supabase (cuentas, progreso entre aparatos, liga del salón, duelos, panel de admin).
+- Beta (probada por médicos) → terminada.
+- Ahora: **v1** (publicada 10 dic 2026). `js/config.js` → `BETA = false` (sin códigos de pregunta ni etiqueta beta). Para volver a mostrar códigos en pruebas, poner `BETA = true`.
+- Siguiente: **v2** con Supabase (cuentas, progreso entre aparatos, liga del salón, duelos, ranking del reto, notificaciones push, panel de admin).
+- Pendiente para el fin de semana: nuevas materias (Pediatría, Gineco-obstetricia, Cirugía/Trauma, Infectología, Farmacología).
