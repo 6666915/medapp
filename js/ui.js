@@ -50,7 +50,7 @@ export function ico(nombre, { size = 24, fill = false, sw = 2.2, cls = '' } = {}
 
 export function barraNav(titulo = '', derecha = '') {
   return `<header class="navbar">
-    <button class="nav-back" data-back aria-label="Regresar">${ico('atras', { size: 26, sw: 2.6 })}<span>Atrás</span></button>
+    <button class="nav-back" data-back aria-label="Regresar">${ico('atras', { size: 24, sw: 2.6 })}</button>
     <div class="nav-title">${esc(titulo)}</div>
     <div class="nav-der">${derecha}</div>
   </header>`;
