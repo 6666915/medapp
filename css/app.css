@@ -382,7 +382,7 @@ html.ipad { --sat: max(env(safe-area-inset-top, 0px), 34px); }
 .etapas i.si { background: #22C55E; }
 .etapas i.no { background: #F43F5E; }
 .etapas i.ya { background: #2DD4BF; }
-.ecg { width: 100%; max-width: 640px; max-height: 44vh; height: auto; display: block; margin: 0 auto; border-radius: 14px; background: #FFF5F5; }
+.ecg { width: 100%; max-width: 640px; max-height: 44vh; height: auto; display: block; margin: 0 auto; border-radius: 14px; }
 .labs { width: 100%; border-collapse: collapse; font-size: 15px; font-weight: 700; }
 .labs td { padding: 8px 10px; border-bottom: 1px solid #222A35; }
 .labs td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
