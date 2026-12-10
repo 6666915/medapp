@@ -1,4 +1,4 @@
-const VERSION = 'medapp-beta-6';
+const VERSION = 'medapp-v1-rc1';
 const ARCHIVOS = [
   './',
   'index.html',
@@ -21,6 +21,10 @@ const ARCHIVOS = [
   'js/views/flash.js',
   'js/views/racha.js',
   'js/views/perfil.js',
+  'js/views/nuevos.js',
+  'js/sonido.js',
+  'js/compartir.js',
+  'js/ecg.js',
   'data/materias.json',
   'data/mi/neumo.json',
   'data/mi/cardio.json',
@@ -28,6 +32,11 @@ const ARCHIVOS = [
   'data/mi/gastro.json',
   'data/mi/endo.json',
   'data/mi/hepato.json',
+  'data/juegos/rapidas.json',
+  'data/juegos/scores.json',
+  'data/juegos/ordenar.json',
+  'data/juegos/pacientes.json',
+  'data/juegos/estudios.json',
   'data/gine/endogine.json',
   'icons/icon-192.png',
   'icons/icon-512.png',

@@ -1,0 +1,914 @@
+{
+ "rapidas": [
+  {
+   "id": "neumo-v01",
+   "sistema": "neumo",
+   "texto": "En la EPOC, el diagnóstico requiere FEV₁/FVC < 0.70 posbroncodilatador.",
+   "v": true,
+   "exp": "Es el criterio espirométrico de obstrucción persistente."
+  },
+  {
+   "id": "neumo-v02",
+   "sistema": "neumo",
+   "texto": "En la EPOC, el corticoide inhalado se puede usar solo, sin broncodilatador.",
+   "v": false,
+   "exp": "Nunca solo: siempre con LABA (± LAMA)."
+  },
+  {
+   "id": "neumo-v03",
+   "sistema": "neumo",
+   "texto": "Un CURB-65 de 0–1 permite manejo ambulatorio de la neumonía.",
+   "v": true,
+   "exp": "0–1 casa; 2 hospital; 3–5 grave."
+  },
+  {
+   "id": "neumo-v04",
+   "sistema": "neumo",
+   "texto": "Mycoplasma pneumoniae responde bien a la amoxicilina.",
+   "v": false,
+   "exp": "No tiene pared: macrólido o doxiciclina."
+  },
+  {
+   "id": "neumo-v05",
+   "sistema": "neumo",
+   "texto": "La neumonía por Legionella se asocia a diarrea e hiponatremia.",
+   "v": true,
+   "exp": "Y se diagnostica con antígeno urinario."
+  },
+  {
+   "id": "neumo-v06",
+   "sistema": "neumo",
+   "texto": "El PPD positivo confirma tuberculosis activa.",
+   "v": false,
+   "exp": "Solo indica infección; activa se confirma con bacilo."
+  },
+  {
+   "id": "neumo-v07",
+   "sistema": "neumo",
+   "texto": "La MDR-TB es resistente al menos a isoniazida y rifampicina.",
+   "v": true,
+   "exp": "Definición de multirresistencia."
+  },
+  {
+   "id": "neumo-v08",
+   "sistema": "neumo",
+   "texto": "En el neumotórax a tensión no se espera la radiografía para descomprimir.",
+   "v": true,
+   "exp": "El diagnóstico es clínico."
+  },
+  {
+   "id": "neumo-v09",
+   "sistema": "neumo",
+   "texto": "Con Wells > 4 para TEP, primero se pide dímero D.",
+   "v": false,
+   "exp": "Probable: angioTAC directa."
+  },
+  {
+   "id": "neumo-v10",
+   "sistema": "neumo",
+   "texto": "El TEP con hipotensión persistente se trata con trombólisis sistémica.",
+   "v": true,
+   "exp": "Es TEP de alto riesgo."
+  },
+  {
+   "id": "neumo-v11",
+   "sistema": "neumo",
+   "texto": "El carcinoma de células pequeñas se asocia a SIADH.",
+   "v": true,
+   "exp": "También a Cushing ectópico y Lambert-Eaton."
+  },
+  {
+   "id": "neumo-v12",
+   "sistema": "neumo",
+   "texto": "El adenocarcinoma pulmonar suele ser central.",
+   "v": false,
+   "exp": "Suele ser periférico."
+  },
+  {
+   "id": "neumo-v13",
+   "sistema": "neumo",
+   "texto": "La silicosis aumenta el riesgo de tuberculosis.",
+   "v": true,
+   "exp": "Por eso se tamiza TB en silicóticos."
+  },
+  {
+   "id": "neumo-v14",
+   "sistema": "neumo",
+   "texto": "La asbestosis predomina en los lóbulos superiores.",
+   "v": false,
+   "exp": "Predomina en bases, con placas pleurales."
+  },
+  {
+   "id": "neumo-v15",
+   "sistema": "neumo",
+   "texto": "La fibrosis pulmonar idiopática se trata con pirfenidona o nintedanib.",
+   "v": true,
+   "exp": "Los antifibróticos enlentecen la caída de la FVC."
+  },
+  {
+   "id": "neumo-v16",
+   "sistema": "neumo",
+   "texto": "En EPOC exacerbado con pH < 7.35 y PaCO₂ alta está indicada la VMNI.",
+   "v": true,
+   "exp": "Reduce intubación y mortalidad."
+  },
+  {
+   "id": "neumo-v17",
+   "sistema": "neumo",
+   "texto": "GINA recomienda salbutamol solo como tratamiento del asma leve.",
+   "v": false,
+   "exp": "Recomienda ICS-formoterol a demanda."
+  },
+  {
+   "id": "neumo-v18",
+   "sistema": "neumo",
+   "texto": "El tórax silente en crisis asmática indica amenaza a la vida.",
+   "v": true,
+   "exp": "Casi no entra aire."
+  },
+  {
+   "id": "neumo-v19",
+   "sistema": "neumo",
+   "texto": "La apnea obstructiva del sueño grave tiene un IAH ≥ 30.",
+   "v": true,
+   "exp": "Leve 5–14, moderada 15–29."
+  },
+  {
+   "id": "neumo-v20",
+   "sistema": "neumo",
+   "texto": "En COVID sin requerimiento de oxígeno se recomienda dexametasona.",
+   "v": false,
+   "exp": "Solo si necesita oxígeno."
+  },
+  {
+   "id": "cardio-v01",
+   "sistema": "cardio",
+   "texto": "La meta de PA en la mayoría de los adultos hipertensos es < 130/80.",
+   "v": true,
+   "exp": "Según AHA y ESC actuales."
+  },
+  {
+   "id": "cardio-v02",
+   "sistema": "cardio",
+   "texto": "Los IECA son seguros en el embarazo.",
+   "v": false,
+   "exp": "Están contraindicados: usar labetalol o nifedipino."
+  },
+  {
+   "id": "cardio-v03",
+   "sistema": "cardio",
+   "texto": "La tos por IECA mejora al cambiar a un ARA-II.",
+   "v": true,
+   "exp": "La tos se debe a bradicinina."
+  },
+  {
+   "id": "cardio-v04",
+   "sistema": "cardio",
+   "texto": "Entre suspender un IECA e iniciar sacubitril/valsartán deben pasar 36 h.",
+   "v": true,
+   "exp": "Por riesgo de angioedema."
+  },
+  {
+   "id": "cardio-v05",
+   "sistema": "cardio",
+   "texto": "En el infarto, todo paciente debe recibir oxígeno.",
+   "v": false,
+   "exp": "Solo si SatO₂ < 90 %."
+  },
+  {
+   "id": "cardio-v06",
+   "sistema": "cardio",
+   "texto": "La elevación del ST en DII, DIII y aVF sugiere oclusión de la coronaria derecha.",
+   "v": true,
+   "exp": "Infarto inferior."
+  },
+  {
+   "id": "cardio-v07",
+   "sistema": "cardio",
+   "texto": "En la fibrilación ventricular se desfibrila de inmediato.",
+   "v": true,
+   "exp": "Ritmo desfibrilable."
+  },
+  {
+   "id": "cardio-v08",
+   "sistema": "cardio",
+   "texto": "La asistolia se trata con desfibrilación.",
+   "v": false,
+   "exp": "No es desfibrilable: RCP y epinefrina."
+  },
+  {
+   "id": "cardio-v09",
+   "sistema": "cardio",
+   "texto": "El S4 indica un ventrículo rígido.",
+   "v": true,
+   "exp": "Contracción auricular contra ventrículo poco distensible."
+  },
+  {
+   "id": "cardio-v10",
+   "sistema": "cardio",
+   "texto": "El desdoblamiento fijo del S2 es normal en jóvenes.",
+   "v": false,
+   "exp": "Sugiere comunicación interauricular."
+  },
+  {
+   "id": "cardio-v11",
+   "sistema": "cardio",
+   "texto": "La estenosis mitral grave tiene un área ≤ 1.5 cm².",
+   "v": true,
+   "exp": "Criterio ACC/AHA 2020."
+  },
+  {
+   "id": "cardio-v12",
+   "sistema": "cardio",
+   "texto": "Los 4 pilares de la IC con FE reducida incluyen un iSGLT2.",
+   "v": true,
+   "exp": "ARNI/IECA, BB, ARM e iSGLT2."
+  },
+  {
+   "id": "cardio-v13",
+   "sistema": "cardio",
+   "texto": "Killip IV corresponde a edema agudo pulmonar sin choque.",
+   "v": false,
+   "exp": "Killip IV es choque cardiogénico."
+  },
+  {
+   "id": "cardio-v14",
+   "sistema": "cardio",
+   "texto": "El pulso en martillo de agua es típico de insuficiencia aórtica.",
+   "v": true,
+   "exp": "Pulso de Corrigan."
+  },
+  {
+   "id": "cardio-v15",
+   "sistema": "cardio",
+   "texto": "El feocromocitoma se diagnostica con cortisol en orina.",
+   "v": false,
+   "exp": "Con metanefrinas."
+  },
+  {
+   "id": "cardio-v16",
+   "sistema": "cardio",
+   "texto": "La coartación aórtica da pulsos femorales débiles y retrasados.",
+   "v": true,
+   "exp": "HTA en brazos y pulsos bajos en piernas."
+  },
+  {
+   "id": "cardio-v17",
+   "sistema": "cardio",
+   "texto": "La pericarditis aguda se trata con AINE más colchicina.",
+   "v": true,
+   "exp": "La colchicina reduce recurrencias."
+  },
+  {
+   "id": "cardio-v18",
+   "sistema": "cardio",
+   "texto": "La hipertensión de bata blanca es alta en casa y normal en consultorio.",
+   "v": false,
+   "exp": "Es al revés; eso es la enmascarada."
+  },
+  {
+   "id": "cardio-v19",
+   "sistema": "cardio",
+   "texto": "La angioplastia primaria es de elección en el IAMCEST si se logra a tiempo.",
+   "v": true,
+   "exp": "Meta ≤ 90–120 min."
+  },
+  {
+   "id": "cardio-v20",
+   "sistema": "cardio",
+   "texto": "Las tiazidas bajan el ácido úrico.",
+   "v": false,
+   "exp": "Lo suben y pueden desencadenar gota."
+  },
+  {
+   "id": "nefro-v01",
+   "sistema": "nefro",
+   "texto": "En la LRA prerrenal la FENa suele ser < 1 %.",
+   "v": true,
+   "exp": "El riñón sano ahorra sodio."
+  },
+  {
+   "id": "nefro-v02",
+   "sistema": "nefro",
+   "texto": "En la necrosis tubular aguda la FENa suele ser < 1 %.",
+   "v": false,
+   "exp": "Suele ser > 2 %."
+  },
+  {
+   "id": "nefro-v03",
+   "sistema": "nefro",
+   "texto": "En la hiperkalemia con cambios en el ECG, lo primero es gluconato de calcio.",
+   "v": true,
+   "exp": "Estabiliza la membrana."
+  },
+  {
+   "id": "nefro-v04",
+   "sistema": "nefro",
+   "texto": "La hiponatremia crónica se corrige 20 mEq/L el primer día.",
+   "v": false,
+   "exp": "Máximo 8–10 mEq/L en 24 h."
+  },
+  {
+   "id": "nefro-v05",
+   "sistema": "nefro",
+   "texto": "La rabdomiólisis da tira reactiva positiva para sangre sin eritrocitos.",
+   "v": true,
+   "exp": "Es mioglobina."
+  },
+  {
+   "id": "nefro-v06",
+   "sistema": "nefro",
+   "texto": "La nitrofurantoína no sirve para tratar pielonefritis.",
+   "v": true,
+   "exp": "No alcanza niveles en el riñón."
+  },
+  {
+   "id": "nefro-v07",
+   "sistema": "nefro",
+   "texto": "El SIADH es una hiponatremia euvolémica con orina concentrada.",
+   "v": true,
+   "exp": "Tras descartar hipotiroidismo y suprarrenal."
+  },
+  {
+   "id": "nefro-v08",
+   "sistema": "nefro",
+   "texto": "La diarrea causa acidosis con anion gap elevado.",
+   "v": false,
+   "exp": "Da acidosis hiperclorémica (AG normal)."
+  },
+  {
+   "id": "nefro-v09",
+   "sistema": "nefro",
+   "texto": "El etilenglicol produce cristales de oxalato de calcio en orina.",
+   "v": true,
+   "exp": "Y se trata con fomepizol."
+  },
+  {
+   "id": "nefro-v10",
+   "sistema": "nefro",
+   "texto": "La ERC se define por daño o TFG baja por más de 3 meses.",
+   "v": true,
+   "exp": "Definición KDIGO."
+  },
+  {
+   "id": "nefro-v11",
+   "sistema": "nefro",
+   "texto": "En la anemia de la ERC se inicia EPO aunque falte hierro.",
+   "v": false,
+   "exp": "Primero reponer hierro."
+  },
+  {
+   "id": "nefro-v12",
+   "sistema": "nefro",
+   "texto": "La enfermedad de cambios mínimos es la causa más común de nefrótico en niños.",
+   "v": true,
+   "exp": "Responde a esteroides."
+  },
+  {
+   "id": "nefro-v13",
+   "sistema": "nefro",
+   "texto": "La nefropatía membranosa se asocia a anticuerpos anti-PLA2R.",
+   "v": true,
+   "exp": "Forma primaria."
+  },
+  {
+   "id": "nefro-v14",
+   "sistema": "nefro",
+   "texto": "La GN postestreptocócica aparece al mismo tiempo que la faringitis.",
+   "v": false,
+   "exp": "Aparece 1–3 semanas después."
+  },
+  {
+   "id": "nefro-v15",
+   "sistema": "nefro",
+   "texto": "La nefropatía por IgA da hematuria a los pocos días de una infección.",
+   "v": true,
+   "exp": "Sinfaringítica."
+  },
+  {
+   "id": "nefro-v16",
+   "sistema": "nefro",
+   "texto": "El síndrome de Goodpasture tiene anticuerpos anti-membrana basal.",
+   "v": true,
+   "exp": "Riñón y pulmón."
+  },
+  {
+   "id": "nefro-v17",
+   "sistema": "nefro",
+   "texto": "La tamsulosina ayuda a expulsar litos ureterales distales de 5–10 mm.",
+   "v": true,
+   "exp": "Terapia médica expulsiva."
+  },
+  {
+   "id": "nefro-v18",
+   "sistema": "nefro",
+   "texto": "La hipercalcemia grave se trata primero con furosemida sola.",
+   "v": false,
+   "exp": "Primero salina IV."
+  },
+  {
+   "id": "nefro-v19",
+   "sistema": "nefro",
+   "texto": "La poliquistosis renal del adulto se asocia a aneurismas cerebrales.",
+   "v": true,
+   "exp": "Tamizar si hay antecedente familiar."
+  },
+  {
+   "id": "nefro-v20",
+   "sistema": "nefro",
+   "texto": "La displasia fibromuscular es causa de estenosis renal en mujeres jóvenes.",
+   "v": true,
+   "exp": "Imagen en cuentas de rosario."
+  },
+  {
+   "id": "gastro-v01",
+   "sistema": "gastro",
+   "texto": "La ERGE con disfagia o pérdida de peso requiere endoscopia.",
+   "v": true,
+   "exp": "Son datos de alarma."
+  },
+  {
+   "id": "gastro-v02",
+   "sistema": "gastro",
+   "texto": "El esófago de Barrett es precursor del adenocarcinoma de esófago.",
+   "v": true,
+   "exp": "Metaplasia intestinal."
+  },
+  {
+   "id": "gastro-v03",
+   "sistema": "gastro",
+   "texto": "La acalasia se confirma con endoscopia.",
+   "v": false,
+   "exp": "Se confirma con manometría."
+  },
+  {
+   "id": "gastro-v04",
+   "sistema": "gastro",
+   "texto": "La primera línea para H. pylori en México es la cuádruple con bismuto.",
+   "v": true,
+   "exp": "Por resistencia a claritromicina."
+  },
+  {
+   "id": "gastro-v05",
+   "sistema": "gastro",
+   "texto": "Un Forrest III requiere terapia endoscópica.",
+   "v": false,
+   "exp": "Base limpia: bajo riesgo, IBP oral."
+  },
+  {
+   "id": "gastro-v06",
+   "sistema": "gastro",
+   "texto": "En el sangrado variceal se da ceftriaxona profiláctica.",
+   "v": true,
+   "exp": "Reduce infecciones y mortalidad."
+  },
+  {
+   "id": "gastro-v07",
+   "sistema": "gastro",
+   "texto": "C. difficile se trata de primera línea con metronidazol.",
+   "v": false,
+   "exp": "Vancomicina oral o fidaxomicina."
+  },
+  {
+   "id": "gastro-v08",
+   "sistema": "gastro",
+   "texto": "Campylobacter se asocia a síndrome de Guillain-Barré.",
+   "v": true,
+   "exp": "Por mimetismo molecular."
+  },
+  {
+   "id": "gastro-v09",
+   "sistema": "gastro",
+   "texto": "En la diarrea por E. coli O157:H7 los antibióticos aumentan el riesgo de SHU.",
+   "v": true,
+   "exp": "Liberan más toxina."
+  },
+  {
+   "id": "gastro-v10",
+   "sistema": "gastro",
+   "texto": "La celiaquía se tamiza con antitransglutaminasa IgA más IgA total.",
+   "v": true,
+   "exp": "El déficit de IgA da falsos negativos."
+  },
+  {
+   "id": "gastro-v11",
+   "sistema": "gastro",
+   "texto": "La colitis ulcerosa es transmural y salteada.",
+   "v": false,
+   "exp": "Eso es Crohn; la CU es continua y de mucosa."
+  },
+  {
+   "id": "gastro-v12",
+   "sistema": "gastro",
+   "texto": "El tabaco empeora la enfermedad de Crohn.",
+   "v": true,
+   "exp": "Y \"protege\" en colitis ulcerosa."
+  },
+  {
+   "id": "gastro-v13",
+   "sistema": "gastro",
+   "texto": "El tamizaje de cáncer colorrectal en riesgo promedio inicia a los 45 años.",
+   "v": true,
+   "exp": "USPSTF 2021."
+  },
+  {
+   "id": "gastro-v14",
+   "sistema": "gastro",
+   "texto": "La poliposis adenomatosa familiar se debe a mutación del gen APC.",
+   "v": true,
+   "exp": "Requiere colectomía profiláctica."
+  },
+  {
+   "id": "gastro-v15",
+   "sistema": "gastro",
+   "texto": "La colelitiasis asintomática siempre se opera.",
+   "v": false,
+   "exp": "Por lo general no."
+  },
+  {
+   "id": "gastro-v16",
+   "sistema": "gastro",
+   "texto": "La colangitis aguda se manifiesta con fiebre, ictericia y dolor (Charcot).",
+   "v": true,
+   "exp": "Con hipotensión y confusión: Reynolds."
+  },
+  {
+   "id": "gastro-v17",
+   "sistema": "gastro",
+   "texto": "La pancreatitis se diagnostica con 2 de 3 criterios de Atlanta.",
+   "v": true,
+   "exp": "Dolor, lipasa ≥ 3×, imagen."
+  },
+  {
+   "id": "gastro-v18",
+   "sistema": "gastro",
+   "texto": "En pancreatitis aguda se dan antibióticos profilácticos.",
+   "v": false,
+   "exp": "Solo si hay necrosis infectada."
+  },
+  {
+   "id": "gastro-v19",
+   "sistema": "gastro",
+   "texto": "El signo de Courvoisier sugiere obstrucción maligna distal.",
+   "v": true,
+   "exp": "Vesícula palpable no dolorosa con ictericia."
+  },
+  {
+   "id": "gastro-v20",
+   "sistema": "gastro",
+   "texto": "El marcador del cáncer de páncreas es el CA 19-9.",
+   "v": true,
+   "exp": "Útil en seguimiento, no en tamizaje."
+  },
+  {
+   "id": "hepato-v01",
+   "sistema": "hepato",
+   "texto": "La hepatitis A no se cronifica.",
+   "v": true,
+   "exp": "Fecal-oral y autolimitada."
+  },
+  {
+   "id": "hepato-v02",
+   "sistema": "hepato",
+   "texto": "IgM anti-HBc positiva indica hepatitis B aguda.",
+   "v": true,
+   "exp": "Infección reciente."
+  },
+  {
+   "id": "hepato-v03",
+   "sistema": "hepato",
+   "texto": "Anti-HBs positivo aislado indica infección activa por VHB.",
+   "v": false,
+   "exp": "Indica inmunidad (vacuna)."
+  },
+  {
+   "id": "hepato-v04",
+   "sistema": "hepato",
+   "texto": "La hepatitis B crónica se trata con tenofovir o entecavir.",
+   "v": true,
+   "exp": "Alta barrera a la resistencia."
+  },
+  {
+   "id": "hepato-v05",
+   "sistema": "hepato",
+   "texto": "La hepatitis C se trata hoy con interferón y ribavirina.",
+   "v": false,
+   "exp": "Antivirales de acción directa."
+  },
+  {
+   "id": "hepato-v06",
+   "sistema": "hepato",
+   "texto": "La hepatitis E puede ser fulminante en embarazadas.",
+   "v": true,
+   "exp": "Sobre todo en el tercer trimestre."
+  },
+  {
+   "id": "hepato-v07",
+   "sistema": "hepato",
+   "texto": "La hepatitis D solo infecta si hay hepatitis B.",
+   "v": true,
+   "exp": "Usa el HBsAg."
+  },
+  {
+   "id": "hepato-v08",
+   "sistema": "hepato",
+   "texto": "Un GASA ≥ 1.1 indica hipertensión portal.",
+   "v": true,
+   "exp": "Albúmina sérica menos la de ascitis."
+  },
+  {
+   "id": "hepato-v09",
+   "sistema": "hepato",
+   "texto": "La PBE se diagnostica con ≥ 250 PMN/mm³ en ascitis.",
+   "v": true,
+   "exp": "No se espera el cultivo."
+  },
+  {
+   "id": "hepato-v10",
+   "sistema": "hepato",
+   "texto": "En la encefalopatía hepática se restringen las proteínas.",
+   "v": false,
+   "exp": "No: empeora la desnutrición."
+  },
+  {
+   "id": "hepato-v11",
+   "sistema": "hepato",
+   "texto": "El síndrome hepatorrenal se trata con terlipresina más albúmina.",
+   "v": true,
+   "exp": "El definitivo es el trasplante."
+  },
+  {
+   "id": "hepato-v12",
+   "sistema": "hepato",
+   "texto": "Child-Pugh C corresponde a 10–15 puntos.",
+   "v": true,
+   "exp": "A 5–6, B 7–9."
+  },
+  {
+   "id": "hepato-v13",
+   "sistema": "hepato",
+   "texto": "La colangitis biliar primaria tiene anticuerpos antimitocondriales.",
+   "v": true,
+   "exp": "Se trata con ursodiol."
+  },
+  {
+   "id": "hepato-v14",
+   "sistema": "hepato",
+   "texto": "La colangitis esclerosante primaria es típica de mujeres con artritis.",
+   "v": false,
+   "exp": "Hombres con colitis ulcerosa."
+  },
+  {
+   "id": "hepato-v15",
+   "sistema": "hepato",
+   "texto": "El antídoto del paracetamol es la N-acetilcisteína.",
+   "v": true,
+   "exp": "Repone glutatión."
+  },
+  {
+   "id": "hepato-v16",
+   "sistema": "hepato",
+   "texto": "Un nódulo en cirrosis con realce arterial y lavado es hepatocarcinoma sin biopsia.",
+   "v": true,
+   "exp": "LI-RADS 5."
+  },
+  {
+   "id": "hepato-v17",
+   "sistema": "hepato",
+   "texto": "Un FIB-4 < 1.3 indica bajo riesgo de fibrosis.",
+   "v": true,
+   "exp": "En hígado graso."
+  },
+  {
+   "id": "hepato-v18",
+   "sistema": "hepato",
+   "texto": "En la enfermedad de Wilson la ceruloplasmina está alta.",
+   "v": false,
+   "exp": "Está baja, con cobre urinario alto."
+  },
+  {
+   "id": "hepato-v19",
+   "sistema": "hepato",
+   "texto": "La hemocromatosis hereditaria se asocia al gen HFE (C282Y).",
+   "v": true,
+   "exp": "Y se trata con flebotomías."
+  },
+  {
+   "id": "hepato-v20",
+   "sistema": "hepato",
+   "texto": "La hepatitis alcohólica grave (Maddrey ≥ 32) se trata con prednisolona.",
+   "v": true,
+   "exp": "Si no hay infección ni sangrado."
+  },
+  {
+   "id": "endo-v01",
+   "sistema": "endo",
+   "texto": "Una glucosa en ayuno ≥ 126 mg/dL confirmada diagnostica diabetes.",
+   "v": true,
+   "exp": "Criterio ADA."
+  },
+  {
+   "id": "endo-v02",
+   "sistema": "endo",
+   "texto": "Una HbA1c de 5.7–6.4 % corresponde a prediabetes.",
+   "v": true,
+   "exp": "≥ 6.5 % es diabetes."
+  },
+  {
+   "id": "endo-v03",
+   "sistema": "endo",
+   "texto": "En la cetoacidosis se inicia insulina aunque el K⁺ esté en 3.0.",
+   "v": false,
+   "exp": "Primero potasio hasta ≥ 3.5."
+  },
+  {
+   "id": "endo-v04",
+   "sistema": "endo",
+   "texto": "El bicarbonato en cetoacidosis solo se considera con pH < 7.0.",
+   "v": true,
+   "exp": "Si no, no se usa."
+  },
+  {
+   "id": "endo-v05",
+   "sistema": "endo",
+   "texto": "El estado hiperosmolar se trata sobre todo con líquidos IV.",
+   "v": true,
+   "exp": "Déficit de agua enorme."
+  },
+  {
+   "id": "endo-v06",
+   "sistema": "endo",
+   "texto": "La metformina se suspende con TFG < 30.",
+   "v": true,
+   "exp": "Riesgo de acidosis láctica."
+  },
+  {
+   "id": "endo-v07",
+   "sistema": "endo",
+   "texto": "La pioglitazona es buena opción en insuficiencia cardiaca.",
+   "v": false,
+   "exp": "Está contraindicada: retiene líquidos."
+  },
+  {
+   "id": "endo-v08",
+   "sistema": "endo",
+   "texto": "Los iSGLT2 protegen corazón y riñón en DM2.",
+   "v": true,
+   "exp": "Independiente de la HbA1c."
+  },
+  {
+   "id": "endo-v09",
+   "sistema": "endo",
+   "texto": "La lorcaserina sigue en el mercado para obesidad.",
+   "v": false,
+   "exp": "Retirada en 2020."
+  },
+  {
+   "id": "endo-v10",
+   "sistema": "endo",
+   "texto": "La enfermedad de Graves se asocia a anticuerpos contra el receptor de TSH.",
+   "v": true,
+   "exp": "TRAb estimulantes."
+  },
+  {
+   "id": "endo-v11",
+   "sistema": "endo",
+   "texto": "La tiroiditis de De Quervain se trata con metimazol.",
+   "v": false,
+   "exp": "AINE y betabloqueador."
+  },
+  {
+   "id": "endo-v12",
+   "sistema": "endo",
+   "texto": "El carcinoma papilar de tiroides tiene cuerpos de psamoma.",
+   "v": true,
+   "exp": "Y núcleos en vidrio esmerilado."
+  },
+  {
+   "id": "endo-v13",
+   "sistema": "endo",
+   "texto": "El carcinoma medular de tiroides se asocia a MEN 2.",
+   "v": true,
+   "exp": "Células C, calcitonina."
+  },
+  {
+   "id": "endo-v14",
+   "sistema": "endo",
+   "texto": "La causa más común de Cushing es el uso de glucocorticoides.",
+   "v": true,
+   "exp": "Iatrogénica."
+  },
+  {
+   "id": "endo-v15",
+   "sistema": "endo",
+   "texto": "En la crisis suprarrenal se espera el cortisol antes de tratar.",
+   "v": false,
+   "exp": "Hidrocortisona de inmediato."
+  },
+  {
+   "id": "endo-v16",
+   "sistema": "endo",
+   "texto": "El prolactinoma se trata de primera línea con cabergolina.",
+   "v": true,
+   "exp": "Agonista dopaminérgico."
+  },
+  {
+   "id": "endo-v17",
+   "sistema": "endo",
+   "texto": "El síndrome de Sheehan suele iniciar con falta de lactancia.",
+   "v": true,
+   "exp": "Necrosis hipofisaria posparto."
+  },
+  {
+   "id": "endo-v18",
+   "sistema": "endo",
+   "texto": "Klinefelter (47,XXY) tiene FSH y LH elevadas.",
+   "v": true,
+   "exp": "Hipogonadismo primario."
+  },
+  {
+   "id": "endo-v19",
+   "sistema": "endo",
+   "texto": "El síndrome de Kallmann cursa con anosmia.",
+   "v": true,
+   "exp": "Déficit de GnRH."
+  },
+  {
+   "id": "endo-v20",
+   "sistema": "endo",
+   "texto": "En el síndrome de Laron se trata con hormona de crecimiento.",
+   "v": false,
+   "exp": "Hay resistencia a GH: mecasermina (IGF-1)."
+  },
+  {
+   "id": "endogine-v01",
+   "sistema": "endogine",
+   "texto": "El SOP se diagnostica con 2 de 3 criterios de Rotterdam.",
+   "v": true,
+   "exp": "Excluyendo otras causas."
+  },
+  {
+   "id": "endogine-v02",
+   "sistema": "endogine",
+   "texto": "En SOP con deseo de embarazo, el letrozol es de primera línea.",
+   "v": true,
+   "exp": "Más eficaz que el clomifeno."
+  },
+  {
+   "id": "endogine-v03",
+   "sistema": "endogine",
+   "texto": "La anovulación crónica aumenta el riesgo de cáncer de endometrio.",
+   "v": true,
+   "exp": "Estrógeno sin oposición."
+  },
+  {
+   "id": "endogine-v04",
+   "sistema": "endogine",
+   "texto": "El síndrome de Turner cursa con FSH y LH elevadas.",
+   "v": true,
+   "exp": "Disgenesia gonadal."
+  },
+  {
+   "id": "endogine-v05",
+   "sistema": "endogine",
+   "texto": "En la insensibilidad completa a andrógenos hay útero.",
+   "v": false,
+   "exp": "No hay útero (46,XY)."
+  },
+  {
+   "id": "endogine-v06",
+   "sistema": "endogine",
+   "texto": "El síndrome de Asherman se diagnostica y trata con histeroscopia.",
+   "v": true,
+   "exp": "Adherencias intrauterinas."
+  },
+  {
+   "id": "endogine-v07",
+   "sistema": "endogine",
+   "texto": "La insuficiencia ovárica prematura ocurre antes de los 40 años.",
+   "v": true,
+   "exp": "FSH > 25 en dos tomas."
+  },
+  {
+   "id": "endogine-v08",
+   "sistema": "endogine",
+   "texto": "En la menopausia con útero se da estrógeno solo.",
+   "v": false,
+   "exp": "Con útero: estrógeno + progestágeno."
+  },
+  {
+   "id": "endogine-v09",
+   "sistema": "endogine",
+   "texto": "Un T-score ≤ -2.5 indica osteoporosis.",
+   "v": true,
+   "exp": "Entre -1 y -2.5 es osteopenia."
+  },
+  {
+   "id": "endogine-v10",
+   "sistema": "endogine",
+   "texto": "La hiperplasia suprarrenal congénita más común es por déficit de 21-hidroxilasa.",
+   "v": true,
+   "exp": "17-OH-progesterona alta."
+  }
+ ]
+}

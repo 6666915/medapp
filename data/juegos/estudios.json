@@ -1,0 +1,590 @@
+{
+ "estudios": [
+  {
+   "id": "est-e01",
+   "tipo": "ecg",
+   "ritmo": "fa",
+   "contexto": "Mujer de 74 años con palpitaciones. Pulso irregular.",
+   "pregunta": "¿Qué ritmo es?",
+   "opciones": [
+    "Flutter auricular",
+    "Fibrilación auricular",
+    "Taquicardia sinusal",
+    "Extrasístoles auriculares"
+   ],
+   "correcta": 1,
+   "explicacion": "Fibrilación auricular: sin ondas P, línea de base fibrilatoria y QRS irregularmente irregulares. Se calcula el CHA₂DS₂-VA para decidir anticoagulación y se controla la frecuencia."
+  },
+  {
+   "id": "est-e02",
+   "tipo": "ecg",
+   "ritmo": "flutter",
+   "contexto": "Hombre de 66 años con palpitaciones regulares.",
+   "pregunta": "¿Qué ritmo es?",
+   "opciones": [
+    "Fibrilación auricular",
+    "Flutter auricular con conducción 4:1",
+    "Taquicardia ventricular",
+    "Ritmo sinusal"
+   ],
+   "correcta": 1,
+   "explicacion": "Flutter: ondas F en \"dientes de sierra\" (~300/min, mejor vistas en DII, DIII, aVF) con conducción fija. La ablación del istmo cavotricuspídeo es muy eficaz."
+  },
+  {
+   "id": "est-e03",
+   "tipo": "ecg",
+   "ritmo": "tv",
+   "contexto": "Paciente con infarto previo, palpitaciones y PA 70/40.",
+   "pregunta": "¿Qué ritmo es y qué haces?",
+   "opciones": [
+    "TSV; adenosina",
+    "TV inestable; cardioversión sincronizada",
+    "FA; diltiazem",
+    "Taquicardia sinusal; líquidos"
+   ],
+   "correcta": 1,
+   "explicacion": "Taquicardia de QRS ancho regular en un cardiópata = TV hasta demostrar lo contrario. Con inestabilidad (hipotensión): cardioversión eléctrica sincronizada. Sin pulso: desfibrilación."
+  },
+  {
+   "id": "est-e04",
+   "tipo": "ecg",
+   "ritmo": "fv",
+   "contexto": "Paciente que se desploma en la sala de espera, sin pulso.",
+   "pregunta": "¿Qué ritmo es y qué haces?",
+   "opciones": [
+    "Asistolia; epinefrina",
+    "FV; desfibrilar de inmediato",
+    "TV con pulso; amiodarona",
+    "Artefacto; revisar electrodos"
+   ],
+   "correcta": 1,
+   "explicacion": "Fibrilación ventricular: actividad caótica sin QRS identificables. Ritmo desfibrilable: descarga lo antes posible y RCP."
+  },
+  {
+   "id": "est-e05",
+   "tipo": "ecg",
+   "ritmo": "asistolia",
+   "contexto": "Paciente sin pulso. Ya verificaste los electrodos y la ganancia en dos derivaciones.",
+   "pregunta": "¿Qué haces?",
+   "opciones": [
+    "Desfibrilar",
+    "RCP y epinefrina 1 mg cada 3–5 min",
+    "Cardioversión sincronizada",
+    "Atropina 3 mg"
+   ],
+   "correcta": 1,
+   "explicacion": "Asistolia: ritmo NO desfibrilable. RCP de alta calidad, epinefrina lo antes posible y buscar causas reversibles (5H y 5T)."
+  },
+  {
+   "id": "est-e06",
+   "tipo": "ecg",
+   "ritmo": "bav3",
+   "contexto": "Hombre de 80 años con mareo y síncope. FC 38.",
+   "pregunta": "¿Qué trastorno es?",
+   "opciones": [
+    "BAV de 1.er grado",
+    "BAV de 3.er grado (completo)",
+    "Bradicardia sinusal",
+    "Mobitz I"
+   ],
+   "correcta": 1,
+   "explicacion": "BAV completo: ondas P y QRS sin relación entre sí (disociación AV), con escape ancho y lento. Tratamiento: marcapasos (transcutáneo o atropina/dopamina como puente y luego definitivo)."
+  },
+  {
+   "id": "est-e07",
+   "tipo": "ecg",
+   "ritmo": "bav1",
+   "contexto": "Joven deportista asintomático.",
+   "pregunta": "¿Qué hallazgo tiene?",
+   "opciones": [
+    "BAV de 1.er grado (PR > 200 ms)",
+    "BAV completo",
+    "Mobitz II",
+    "Preexcitación (WPW)"
+   ],
+   "correcta": 0,
+   "explicacion": "BAV de primer grado: PR prolongado (> 200 ms, más de 5 cuadros chicos) y todas las P conducen. Suele ser benigno y no requiere tratamiento."
+  },
+  {
+   "id": "est-e08",
+   "tipo": "ecg",
+   "ritmo": "wenckebach",
+   "contexto": "Paciente con mareo leve que toma digoxina.",
+   "pregunta": "¿Qué trastorno es?",
+   "opciones": [
+    "Mobitz I (Wenckebach)",
+    "Mobitz II",
+    "BAV completo",
+    "FA lenta"
+   ],
+   "correcta": 0,
+   "explicacion": "Mobitz I: el PR se alarga progresivamente hasta que una P no conduce. Suele ser nodal y benigno; revisar fármacos (digoxina, betabloqueadores, calcioantagonistas). El Mobitz II (PR fijo con bloqueos súbitos) requiere marcapasos."
+  },
+  {
+   "id": "est-e09",
+   "tipo": "ecg",
+   "ritmo": "hiperk",
+   "contexto": "Paciente en hemodiálisis que no fue a su sesión.",
+   "pregunta": "¿Qué alteración sugiere el trazo?",
+   "opciones": [
+    "Hipokalemia",
+    "Hiperkalemia",
+    "Hipercalcemia",
+    "Isquemia anterior"
+   ],
+   "correcta": 1,
+   "explicacion": "Ondas T altas, picudas y estrechas: hiperkalemia. Si avanza: P aplanada, QRS ancho y patrón sinusoidal. Gluconato de calcio de inmediato."
+  },
+  {
+   "id": "est-e10",
+   "tipo": "ecg",
+   "ritmo": "stemi",
+   "contexto": "Dolor opresivo de 1 hora. Trazo en DII (también elevado en DIII y aVF).",
+   "pregunta": "¿Qué muestra?",
+   "opciones": [
+    "Pericarditis",
+    "Elevación del ST: IAM inferior",
+    "Repolarización precoz",
+    "Hiperkalemia"
+   ],
+   "correcta": 1,
+   "explicacion": "Elevación del ST convexa en derivaciones inferiores = IAMCEST inferior (coronaria derecha en la mayoría). Buscar infarto de VD (V4R) y evitar nitratos si lo hay."
+  },
+  {
+   "id": "est-e11",
+   "tipo": "ecg",
+   "ritmo": "bradi",
+   "contexto": "Corredor de maratón de 25 años, asintomático. FC 42.",
+   "pregunta": "¿Qué haces?",
+   "opciones": [
+    "Marcapasos",
+    "Nada: bradicardia sinusal fisiológica",
+    "Atropina",
+    "Isoproterenol"
+   ],
+   "correcta": 1,
+   "explicacion": "Bradicardia sinusal en un atleta asintomático es normal (tono vagal alto). Solo se trata si da síntomas o inestabilidad."
+  },
+  {
+   "id": "est-e12",
+   "tipo": "ecg",
+   "ritmo": "taqui",
+   "contexto": "Mujer de 30 años con fiebre de 39 °C y deshidratación. FC 130.",
+   "pregunta": "¿Qué ritmo es y cómo se trata?",
+   "opciones": [
+    "TSV; adenosina",
+    "Taquicardia sinusal; tratar la causa",
+    "Flutter; cardioversión",
+    "FA; anticoagular"
+   ],
+   "correcta": 1,
+   "explicacion": "Taquicardia sinusal: P normal antes de cada QRS. Es una respuesta a fiebre, dolor, hipovolemia, anemia, etc.: se trata la causa, no la frecuencia."
+  },
+  {
+   "id": "est-l01",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "pH",
+     "7.15",
+     "7.35–7.45",
+     "b"
+    ],
+    [
+     "PaCO₂",
+     "22 mmHg",
+     "35–45",
+     "b"
+    ],
+    [
+     "HCO₃⁻",
+     "8 mEq/L",
+     "22–26",
+     "b"
+    ],
+    [
+     "Na⁺",
+     "135 mEq/L",
+     "135–145",
+     ""
+    ],
+    [
+     "Cl⁻",
+     "98 mEq/L",
+     "98–106",
+     ""
+    ]
+   ],
+   "contexto": "Joven con DM1, vómito y respiración profunda.",
+   "pregunta": "¿Qué trastorno ácido-base tiene?",
+   "opciones": [
+    "Acidosis respiratoria",
+    "Acidosis metabólica con anion gap elevado",
+    "Acidosis metabólica hiperclorémica",
+    "Alcalosis metabólica"
+   ],
+   "correcta": 1,
+   "explicacion": "pH bajo con HCO₃⁻ bajo = acidosis metabólica. AG = 135 − (98 + 8) = 29 (elevado): cetoacidosis. Compensación esperada (Winter): PaCO₂ = 1.5 × 8 + 8 = 20 ± 2 → 22 está bien compensada."
+  },
+  {
+   "id": "est-l02",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "pH",
+     "7.22",
+     "7.35–7.45",
+     "b"
+    ],
+    [
+     "PaCO₂",
+     "70 mmHg",
+     "35–45",
+     "a"
+    ],
+    [
+     "HCO₃⁻",
+     "27 mEq/L",
+     "22–26",
+     "a"
+    ],
+    [
+     "PaO₂",
+     "58 mmHg",
+     "80–100",
+     "b"
+    ]
+   ],
+   "contexto": "Joven encontrado somnoliento tras consumir opioides. FR 6 rpm.",
+   "pregunta": "¿Qué trastorno tiene?",
+   "opciones": [
+    "Acidosis respiratoria aguda",
+    "Acidosis metabólica",
+    "Alcalosis respiratoria",
+    "Acidosis respiratoria crónica compensada"
+   ],
+   "correcta": 0,
+   "explicacion": "PaCO₂ alta con pH bajo = acidosis respiratoria. En la aguda el HCO₃⁻ sube solo ~1 por cada 10 de PaCO₂ (aquí 27): aún no hay compensación renal. Tratamiento: naloxona y ventilación."
+  },
+  {
+   "id": "est-l03",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "pH",
+     "7.52",
+     "7.35–7.45",
+     "a"
+    ],
+    [
+     "PaCO₂",
+     "47 mmHg",
+     "35–45",
+     "a"
+    ],
+    [
+     "HCO₃⁻",
+     "36 mEq/L",
+     "22–26",
+     "a"
+    ],
+    [
+     "Cl⁻",
+     "86 mEq/L",
+     "98–106",
+     "b"
+    ],
+    [
+     "K⁺",
+     "2.9 mEq/L",
+     "3.5–5.0",
+     "b"
+    ]
+   ],
+   "contexto": "Mujer con vómito incoercible por 5 días.",
+   "pregunta": "¿Qué trastorno tiene?",
+   "opciones": [
+    "Alcalosis respiratoria",
+    "Alcalosis metabólica hipoclorémica",
+    "Acidosis metabólica",
+    "Acidosis respiratoria"
+   ],
+   "correcta": 1,
+   "explicacion": "pH alto con HCO₃⁻ alto = alcalosis metabólica por pérdida de HCl gástrico; la PaCO₂ sube como compensación. Responde a solución salina (cloruro) y reposición de potasio."
+  },
+  {
+   "id": "est-l04",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "pH",
+     "7.51",
+     "7.35–7.45",
+     "a"
+    ],
+    [
+     "PaCO₂",
+     "26 mmHg",
+     "35–45",
+     "b"
+    ],
+    [
+     "HCO₃⁻",
+     "22 mEq/L",
+     "22–26",
+     ""
+    ],
+    [
+     "PaO₂",
+     "102 mmHg",
+     "80–100",
+     ""
+    ]
+   ],
+   "contexto": "Mujer de 28 años con crisis de ansiedad, hormigueo en manos y peribucal.",
+   "pregunta": "¿Qué trastorno tiene?",
+   "opciones": [
+    "Alcalosis respiratoria aguda",
+    "Alcalosis metabólica",
+    "Acidosis respiratoria",
+    "Normal"
+   ],
+   "correcta": 0,
+   "explicacion": "PaCO₂ baja con pH alto = alcalosis respiratoria por hiperventilación; la alcalosis baja el calcio ionizado (parestesias). Ojo: también se ve en TEP, sepsis temprana y salicilatos."
+  },
+  {
+   "id": "est-l05",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "TSH",
+     "18.4 mUI/L",
+     "0.4–4.0",
+     "a"
+    ],
+    [
+     "T4 libre",
+     "0.5 ng/dL",
+     "0.9–1.7",
+     "b"
+    ],
+    [
+     "Anti-TPO",
+     "Positivos",
+     "Negativos",
+     "a"
+    ]
+   ],
+   "contexto": "Mujer de 45 años con cansancio, frío, estreñimiento y piel seca.",
+   "pregunta": "¿Qué diagnóstico tiene?",
+   "opciones": [
+    "Hipotiroidismo primario por Hashimoto",
+    "Hipotiroidismo central",
+    "Hipertiroidismo",
+    "Hipotiroidismo subclínico"
+   ],
+   "correcta": 0,
+   "explicacion": "TSH alta con T4 libre baja = hipotiroidismo primario; anti-TPO positivos indican Hashimoto. Tratamiento: levotiroxina, ajustando con la TSH."
+  },
+  {
+   "id": "est-l06",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "HBsAg",
+     "Positivo",
+     "",
+     "a"
+    ],
+    [
+     "IgM anti-HBc",
+     "Positivo",
+     "",
+     "a"
+    ],
+    [
+     "Anti-HBs",
+     "Negativo",
+     "",
+     ""
+    ],
+    [
+     "HBeAg",
+     "Positivo",
+     "",
+     "a"
+    ]
+   ],
+   "contexto": "Paciente con hepatitis aguda: ictericia y ALT 1,600.",
+   "pregunta": "¿Cómo se interpreta?",
+   "opciones": [
+    "Hepatitis B crónica",
+    "Hepatitis B aguda",
+    "Vacunado",
+    "Infección pasada resuelta"
+   ],
+   "correcta": 1,
+   "explicacion": "HBsAg + IgM anti-HBc = hepatitis B aguda (HBeAg indica replicación alta). Si el HBsAg persiste > 6 meses, se vuelve crónica."
+  },
+  {
+   "id": "est-l07",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "HBsAg",
+     "Negativo",
+     "",
+     ""
+    ],
+    [
+     "Anti-HBc total",
+     "Negativo",
+     "",
+     ""
+    ],
+    [
+     "Anti-HBs",
+     "Positivo (85 mUI/mL)",
+     "> 10",
+     "a"
+    ]
+   ],
+   "contexto": "Estudiante de medicina en su examen de ingreso al hospital.",
+   "pregunta": "¿Cómo se interpreta?",
+   "opciones": [
+    "Infección pasada",
+    "Inmunidad por vacuna",
+    "Hepatitis B crónica",
+    "Periodo de ventana"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo anti-HBs positivo (sin anti-HBc) = inmunidad por vacunación. Si también tuviera anti-HBc, sería inmunidad por infección pasada."
+  },
+  {
+   "id": "est-l08",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "Hemoglobina",
+     "9.1 g/dL",
+     "12–16",
+     "b"
+    ],
+    [
+     "VCM",
+     "68 fL",
+     "80–100",
+     "b"
+    ],
+    [
+     "Ferritina",
+     "6 ng/mL",
+     "15–150",
+     "b"
+    ],
+    [
+     "RDW",
+     "18 %",
+     "11.5–14.5",
+     "a"
+    ]
+   ],
+   "contexto": "Mujer de 32 años con menstruaciones abundantes y fatiga.",
+   "pregunta": "¿Qué tipo de anemia es?",
+   "opciones": [
+    "Anemia por enfermedad crónica",
+    "Anemia ferropénica",
+    "Talasemia menor",
+    "Anemia megaloblástica"
+   ],
+   "correcta": 1,
+   "explicacion": "Microcítica con ferritina baja y RDW alto = deficiencia de hierro. En la talasemia menor la ferritina es normal y el RDW suele ser normal; en la anemia de enfermedad crónica la ferritina es normal o alta."
+  },
+  {
+   "id": "est-l09",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "Hemoglobina",
+     "8.7 g/dL",
+     "13–17",
+     "b"
+    ],
+    [
+     "VCM",
+     "116 fL",
+     "80–100",
+     "a"
+    ],
+    [
+     "Vitamina B12",
+     "110 pg/mL",
+     "200–900",
+     "b"
+    ],
+    [
+     "Homocisteína",
+     "Alta",
+     "",
+     "a"
+    ],
+    [
+     "Ácido metilmalónico",
+     "Alto",
+     "",
+     "a"
+    ]
+   ],
+   "contexto": "Hombre de 68 años, vegano estricto, con parestesias en pies y glositis.",
+   "pregunta": "¿Qué tiene?",
+   "opciones": [
+    "Deficiencia de folato",
+    "Deficiencia de vitamina B12",
+    "Anemia ferropénica",
+    "Hipotiroidismo"
+   ],
+   "correcta": 1,
+   "explicacion": "Macrocítica con B12 baja y ácido metilmalónico alto = deficiencia de B12 (en folato el metilmalónico es normal). Los síntomas neurológicos son de B12. No dar folato solo: empeora la neuropatía."
+  },
+  {
+   "id": "est-l10",
+   "tipo": "labs",
+   "tabla": [
+    [
+     "Creatinina",
+     "2.4 mg/dL",
+     "0.7–1.2",
+     "a"
+    ],
+    [
+     "BUN",
+     "68 mg/dL",
+     "7–20",
+     "a"
+    ],
+    [
+     "Na urinario",
+     "8 mEq/L",
+     "",
+     "b"
+    ],
+    [
+     "FENa",
+     "0.3 %",
+     "",
+     "b"
+    ]
+   ],
+   "contexto": "Hombre de 74 años con diarrea y PA baja.",
+   "pregunta": "¿Qué tipo de lesión renal es?",
+   "opciones": [
+    "Prerrenal",
+    "Necrosis tubular aguda",
+    "Posrenal",
+    "Glomerulonefritis"
+   ],
+   "correcta": 0,
+   "explicacion": "BUN/Cr > 20, sodio urinario < 20 y FENa < 1 % = LRA prerrenal. Se corrige con volumen."
+  }
+ ]
+}

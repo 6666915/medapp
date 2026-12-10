@@ -1,0 +1,169 @@
+{
+ "ordenar": [
+  {
+   "id": "orden-01",
+   "titulo": "Cetoacidosis diabética",
+   "sistema": "endo",
+   "contexto": "Joven con DM1, glucosa 480, pH 7.12, K⁺ 4.6. Ordena el manejo.",
+   "pasos": [
+    "Confirmar el diagnóstico (glucosa, cetonas, gasometría)",
+    "Solución salina 0.9 % IV",
+    "Agregar potasio a las soluciones",
+    "Insulina IV en infusión",
+    "Al bajar la glucosa a ~250, agregar dextrosa",
+    "Pasar a insulina subcutánea con traslape"
+   ],
+   "explicacion": "Primero volumen; el potasio se agrega a las soluciones (si estuviera < 3.5, se repone antes de la insulina). Con la glucosa en ~250 se agrega dextrosa para seguir con insulina hasta cerrar el anion gap, y la SC se traslapa 1–2 h antes de parar la IV."
+  },
+  {
+   "id": "orden-02",
+   "titulo": "Hiperkalemia con cambios en el ECG",
+   "sistema": "nefro",
+   "contexto": "K⁺ 7.2 mEq/L con ondas T picudas y QRS ancho. Ordena el manejo.",
+   "pasos": [
+    "Gluconato de calcio IV",
+    "Insulina rápida + glucosa IV",
+    "Salbutamol nebulizado",
+    "Eliminar potasio: diurético, quelante o diálisis"
+   ],
+   "explicacion": "El calcio estabiliza la membrana en minutos (no baja el K⁺). Luego se mete el potasio a la célula (insulina, salbutamol) y al final se elimina del cuerpo."
+  },
+  {
+   "id": "orden-03",
+   "titulo": "Paro por fibrilación ventricular",
+   "sistema": "cardio",
+   "contexto": "Paciente sin pulso con FV en el monitor. Ordena las acciones.",
+   "pasos": [
+    "Iniciar RCP de alta calidad",
+    "Desfibrilar",
+    "Reanudar RCP 2 minutos sin revisar pulso",
+    "Epinefrina 1 mg IV tras la 2.ª descarga",
+    "Amiodarona 300 mg tras la 3.ª descarga"
+   ],
+   "explicacion": "En ritmos desfibrilables: RCP y descarga lo antes posible, ciclos de 2 min, epinefrina después de la segunda descarga y amiodarona después de la tercera."
+  },
+  {
+   "id": "orden-04",
+   "titulo": "Anafilaxia",
+   "sistema": "inmuno",
+   "contexto": "Tras una picadura: urticaria, sibilancias e hipotensión. Ordena el manejo.",
+   "pasos": [
+    "Retirar el desencadenante y pedir ayuda",
+    "Adrenalina 0.5 mg IM en el muslo",
+    "Oxígeno y líquidos IV",
+    "Antihistamínico y corticoide como apoyo",
+    "Observar varias horas por reacción bifásica"
+   ],
+   "explicacion": "La adrenalina IM es el tratamiento de primera línea y no debe retrasarse. Antihistamínicos y esteroides son adyuvantes; no sustituyen a la adrenalina."
+  },
+  {
+   "id": "orden-05",
+   "titulo": "Infarto con elevación del ST",
+   "sistema": "cardio",
+   "contexto": "Dolor opresivo de 1 hora. Ordena el abordaje.",
+   "pasos": [
+    "ECG en los primeros 10 minutos",
+    "Aspirina masticada",
+    "Inhibidor P2Y12 y anticoagulante",
+    "Angioplastia primaria (≤ 90–120 min)"
+   ],
+   "explicacion": "El ECG define el IAMCEST; la antiagregación se inicia de inmediato y la reperfusión con angioplastia primaria es de elección si se logra a tiempo (si no, fibrinólisis)."
+  },
+  {
+   "id": "orden-06",
+   "titulo": "Hemorragia por várices",
+   "sistema": "hepato",
+   "contexto": "Cirrótico con hematemesis e hipotensión. Ordena el manejo.",
+   "pasos": [
+    "Asegurar vía aérea y 2 accesos venosos",
+    "Octreotida o terlipresina + ceftriaxona",
+    "Transfusión restrictiva (Hb meta 7–8)",
+    "Endoscopia con ligadura en < 12 h",
+    "TIPS si el sangrado persiste"
+   ],
+   "explicacion": "Reanimar, iniciar vasoactivo y antibiótico antes de la endoscopia, transfundir sin pasarse (eleva la presión portal) y ligar. TIPS es el rescate."
+  },
+  {
+   "id": "orden-07",
+   "titulo": "Crisis asmática grave",
+   "sistema": "neumo",
+   "contexto": "Paciente que solo dice palabras sueltas, SatO₂ 89 %. Ordena el manejo.",
+   "pasos": [
+    "Oxígeno para SatO₂ 93–95 %",
+    "Salbutamol + ipratropio nebulizados",
+    "Corticoide sistémico",
+    "Sulfato de magnesio IV si no mejora"
+   ],
+   "explicacion": "Broncodilatador + anticolinérgico de inicio, esteroide temprano (efecto en horas) y magnesio en crisis graves que no responden."
+  },
+  {
+   "id": "orden-08",
+   "titulo": "Crisis suprarrenal",
+   "sistema": "endo",
+   "contexto": "Paciente con Addison, vómito e hipotensión. Ordena el manejo.",
+   "pasos": [
+    "Sospechar la crisis por la clínica",
+    "Tomar cortisol y ACTH sin esperar resultados",
+    "Hidrocortisona 100 mg IV",
+    "Solución salina con glucosa",
+    "Buscar y tratar el desencadenante"
+   ],
+   "explicacion": "No se espera a confirmar: la muestra se toma y se trata de inmediato. La hidrocortisona a dosis alta también da efecto mineralocorticoide."
+  },
+  {
+   "id": "orden-09",
+   "titulo": "Choque séptico: primera hora",
+   "sistema": "infecto",
+   "contexto": "Neumonía con PA 82/45 y lactato 4.2. Ordena el paquete de la primera hora.",
+   "pasos": [
+    "Medir lactato",
+    "Hemocultivos",
+    "Antibiótico de amplio espectro",
+    "Cristaloides 30 mL/kg",
+    "Norepinefrina si la PAM sigue < 65"
+   ],
+   "explicacion": "Hemocultivos antes del antibiótico (sin retrasarlo), líquidos en hipoperfusión y vasopresor (norepinefrina) si la PAM no llega a 65 mmHg."
+  },
+  {
+   "id": "orden-10",
+   "titulo": "Hipoglucemia en paciente consciente",
+   "sistema": "endo",
+   "contexto": "Glucosa capilar de 52 mg/dL, puede tragar. Ordena los pasos.",
+   "pasos": [
+    "Confirmar la glucosa capilar",
+    "Dar 15 g de carbohidratos rápidos",
+    "Revalorar a los 15 minutos",
+    "Repetir si sigue < 70 mg/dL",
+    "Dar una colación al normalizarse"
+   ],
+   "explicacion": "Regla 15-15. La colación evita que vuelva a bajar, sobre todo con sulfonilureas o insulina de acción larga."
+  },
+  {
+   "id": "orden-11",
+   "titulo": "Trauma: revisión primaria",
+   "sistema": "cirugia",
+   "contexto": "Llega un politraumatizado. Ordena la revisión primaria (ATLS).",
+   "pasos": [
+    "Vía aérea con control cervical",
+    "Ventilación y respiración",
+    "Circulación y control de hemorragias",
+    "Déficit neurológico (Glasgow, pupilas)",
+    "Exposición y control de temperatura"
+   ],
+   "explicacion": "ABCDE: se resuelve cada problema antes de pasar al siguiente. Hoy muchos protocolos agregan una X al inicio para hemorragia exanguinante."
+  },
+  {
+   "id": "orden-12",
+   "titulo": "Neumotórax a tensión",
+   "sistema": "neumo",
+   "contexto": "Herida torácica, hipotensión y tráquea desviada. Ordena el manejo.",
+   "pasos": [
+    "Diagnóstico clínico (sin esperar imagen)",
+    "Descompresión con aguja",
+    "Colocar sonda pleural",
+    "Radiografía de control"
+   ],
+   "explicacion": "La descompresión es inmediata; la sonda pleural es el tratamiento definitivo y la radiografía confirma la reexpansión."
+  }
+ ]
+}

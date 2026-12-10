@@ -1,10 +1,12 @@
 import * as store from '../store.js';
 import { toast, confeti, esc, vibrar, hoja } from '../ui.js';
-import { mascota } from '../mascota.js';
+import { mascota, ACCESORIOS } from '../mascota.js';
+import { sonar } from '../sonido.js';
 
 export function miMascota(estado, size = 140) {
   const s = store.estado();
-  return mascota(s.perfil?.mascota || 'pulsito', estado, store.nivelInfo().outfit, size);
+  const acc = s.accesorio && s.logros[ACCESORIOS.find((a) => a.id === s.accesorio)?.logro] ? s.accesorio : null;
+  return mascota(s.perfil?.mascota || 'pulsito', estado, store.nivelInfo().outfit, size, acc);
 }
 
 export function animoMascota() {
@@ -20,7 +22,7 @@ export function animoMascota() {
   return { estado: 'feliz', msg: nombre ? `¡Hola, ${nombre}! ¿Le entramos a unos casos?` : '¡Hola! ¿Le entramos a unos casos?' };
 }
 
-export function procesarEventos() {
+export function procesarEventos({ sinConfeti = false } = {}) {
   const ev = store.tomarEventos();
   let t = 0;
   for (const e of ev) {
@@ -28,6 +30,7 @@ export function procesarEventos() {
       if (e.tipo === 'logro') {
         toast(`<span style="font-size:26px">${e.logro.icono}</span><span>Logro desbloqueado<br><b style="color:#5EEAD4">${esc(e.logro.nombre)}</b></span>`, 2600);
         vibrar([10, 40, 10]);
+        sonar('logro');
       } else if (e.tipo === 'nivel') {
         confeti(90);
         vibrar([20, 50, 20, 50, 40]);
@@ -39,11 +42,11 @@ export function procesarEventos() {
           <button class="btn" data-x>¡Vamos!</button>`);
         sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
       } else if (e.tipo === 'meta') {
-        confeti(50);
+        if (!sinConfeti) confeti(50);
         toast(`<span style="font-size:26px">🔥</span><span>¡Meta diaria cumplida!<br><b style="color:#FDBA74">Racha: ${e.racha} ${e.racha === 1 ? 'día' : 'días'}</b></span>`, 2800);
       }
     }, t);
-    t += 1400;
+    t += e.tipo === 'nivel' ? 0 : 120;
   }
 }
 

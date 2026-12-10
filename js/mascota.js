@@ -37,7 +37,19 @@ export function installDefs(){
   }
 }
 
-export function mascota(tipo='pulsito',estado='feliz',nivel='ninguno',size=140){
+export const ACCESORIOS=[
+  {id:'corona',nombre:'Corona',em:'👑',logro:'racha7',req:'Racha de 7 días'},
+  {id:'medalla',nombre:'Medalla',em:'🥇',logro:'simulacro90',req:'90+ en simulacro'},
+  {id:'chispas',nombre:'Chispas',em:'✨',logro:'rayo',req:'15 en Contrarreloj'},
+  {id:'fiesta',nombre:'Gorro de fiesta',em:'🥳',logro:'explorador',req:'Juega 4 juegos'}
+];
+const ACC={
+  corona:v=>`<svg class="mp" viewBox="0 0 120 120" aria-hidden="true"><g transform="${v.shift} translate(0 -12)"><path d="M44 18L48 4L56 13L60 1L64 13L72 4L76 18Z" fill="#FBBF24" stroke="#B45309" stroke-width="1.6" stroke-linejoin="round"/><rect x="44" y="16" width="32" height="5" rx="2" fill="#F59E0B" stroke="#B45309" stroke-width="1.4"/><circle cx="60" cy="10" r="2.2" fill="#F43F5E"/><circle cx="50" cy="12" r="1.6" fill="#38BDF8"/><circle cx="70" cy="12" r="1.6" fill="#38BDF8"/></g></svg>`,
+  medalla:v=>`<svg class="mp" viewBox="0 0 120 120" aria-hidden="true"><g transform="${v.shift}"><path d="M30 70L36 84M42 70L36 84" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/><circle cx="36" cy="89" r="7.5" fill="#FBBF24" stroke="#B45309" stroke-width="1.6"/><path d="M36 85l1.3 2.6 2.8.4-2 2 .5 2.8-2.6-1.4-2.6 1.4.5-2.8-2-2 2.8-.4z" fill="#FEF3C7"/><animateTransform attributeName="transform" type="rotate" additive="sum" values="-3 36 70;3 36 70;-3 36 70" dur="2.2s" repeatCount="indefinite"/></g></svg>`,
+  chispas:v=>`<svg class="mp" viewBox="0 0 120 120" aria-hidden="true">${[[18,30,0],[100,26,.6],[14,74,1.1],[104,68,.3],[30,10,1.5]].map(([x,y,d])=>`<path d="M${x} ${y-6}l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" fill="#FDE047"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="${d}s" repeatCount="indefinite"/></path>`).join('')}</svg>`,
+  fiesta:v=>`<svg class="mp" viewBox="0 0 120 120" aria-hidden="true"><g transform="${v.shift} translate(0 -10) rotate(14 60 20)"><path d="M48 22L60 -6L72 22Z" fill="#A78BFA" stroke="#6D28D9" stroke-width="1.6" stroke-linejoin="round"/><path d="M52 14L66 10M50 19L70 15M56 4L63 2" stroke="#FDE047" stroke-width="2.4" stroke-linecap="round"/><circle cx="60" cy="-7" r="3.4" fill="#F472B6"/></g></svg>`
+};
+export function mascota(tipo='pulsito',estado='feliz',nivel='ninguno',size=140,accesorio=null){
   const v={
     shift:SHIFT[tipo]||'translate(0 0)',
     gorroColor:nivel==='interno'?'#93C5FD':'#14B8A6',
@@ -52,5 +64,5 @@ export function mascota(tipo='pulsito',estado='feliz',nivel='ninguno',size=140){
   if(nivel==='residente')on.push('gorro','bata','steto');
   if(nivel==='adscrito')on.push('espejo','bata','steto');
   const order=Object.keys(P).filter(k=>on.includes(k));
-  return `<div class="mascota" style="width:${size}px;height:${size}px">${GROUND}<div class="mascota-cuerpo" style="animation:${ANIM[estado]||'none'}">${order.map(k=>P[k](v)).join('')}</div></div>`;
+  return `<div class="mascota" style="width:${size}px;height:${size}px">${GROUND}<div class="mascota-cuerpo" style="animation:${ANIM[estado]||'none'}">${order.map(k=>P[k](v)).join('')}${accesorio&&ACC[accesorio]?ACC[accesorio](v):''}</div></div>`;
 }

@@ -37,10 +37,10 @@
       "caso": "Mujer de 24 años con SOP, ciclos irregulares, acné e hirsutismo. No desea embarazo por ahora.",
       "pregunta": "¿Cuál es el tratamiento farmacológico de primera línea para regular ciclos e hiperandrogenismo?",
       "opciones": [
-        "Letrozol",
+        "Letrozol para inducir la ovulación",
         "Anticonceptivos orales combinados",
-        "Clomifeno",
-        "Estrógenos solos"
+        "Clomifeno de forma continua",
+        "Estrógenos solos sin progestágeno"
       ],
       "correcta": 1,
       "pista": "Regulan el ciclo y bajan los andrógenos.",
@@ -52,10 +52,10 @@
       "caso": "Mujer de 34 años con SOP de muchos años sin tratamiento; menstrúa 3–4 veces al año. Tiene obesidad. Ahora presenta sangrado irregular abundante.",
       "pregunta": "¿Qué riesgo a largo plazo aumenta la anovulación crónica?",
       "opciones": [
-        "Cáncer de cérvix",
+        "Cáncer cervicouterino por VPH",
         "Hiperplasia y cáncer de endometrio",
-        "Cáncer de mama masculino",
-        "Osteoporosis temprana"
+        "Cáncer de ovario epitelial",
+        "Osteoporosis antes de los 40"
       ],
       "correcta": 1,
       "pista": "Estrógeno sin progesterona.",
@@ -113,9 +113,9 @@
       "pregunta": "¿Cuál es el diagnóstico y cómo se confirma?",
       "opciones": [
         "Insuficiencia ovárica; FSH repetida",
-        "Síndrome de Asherman (sinequias); histeroscopia",
-        "Prolactinoma; RM",
-        "SOP; ultrasonido"
+        "Asherman; histeroscopia",
+        "Prolactinoma; RM de hipófisis",
+        "SOP; ultrasonido transvaginal"
       ],
       "correcta": 1,
       "pista": "El problema está en el útero.",
@@ -127,10 +127,10 @@
       "caso": "Mujer de 36 años con 6 meses sin menstruar, bochornos y sequedad vaginal. Prueba de embarazo negativa. FSH de 58 mUI/mL en dos ocasiones con 4 semanas de diferencia.",
       "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
       "opciones": [
-        "Menopausia normal; sin tratamiento",
-        "Insuficiencia ovárica prematura; terapia hormonal hasta la edad de la menopausia natural",
-        "Amenorrea hipotalámica; ganar peso",
-        "Hiperprolactinemia; cabergolina"
+        "Menopausia normal; no requiere tratamiento",
+        "Insuficiencia ovárica prematura; terapia hormonal",
+        "Amenorrea hipotalámica; ganar peso y comer más",
+        "Hiperprolactinemia; cabergolina diaria"
       ],
       "correcta": 1,
       "pista": "Antes de los 40 años.",
@@ -142,10 +142,10 @@
       "caso": "Mujer de 52 años con 1 año sin menstruar, bochornos intensos que la despiertan y sequedad vaginal. Sana, sin antecedente de cáncer ni trombosis. Conserva el útero.",
       "pregunta": "¿Cuál es el tratamiento más eficaz?",
       "opciones": [
-        "Estrógeno solo",
-        "Estrógeno + progestágeno (terapia hormonal combinada)",
-        "Fitoestrógenos",
-        "Calcio y vitamina D"
+        "Estrógeno solo por vía oral",
+        "Estrógeno + progestágeno",
+        "Fitoestrógenos de soya diarios",
+        "Calcio y vitamina D nada más"
       ],
       "correcta": 1,
       "pista": "Si hay útero, hay que protegerlo.",
@@ -157,10 +157,10 @@
       "caso": "Mujer de 55 años con antecedente de cáncer de mama receptor hormonal positivo, con bochornos intensos.",
       "pregunta": "¿Cuál es una opción no hormonal para los síntomas vasomotores?",
       "opciones": [
-        "Estrógeno transdérmico",
-        "ISRS/IRSN (paroxetina, venlafaxina) o fezolinetant",
-        "Tibolona",
-        "Testosterona"
+        "Estrógeno transdérmico a dosis baja",
+        "Venlafaxina o fezolinetant",
+        "Tibolona por las noches",
+        "Testosterona en gel"
       ],
       "correcta": 1,
       "pista": "Las hormonas están contraindicadas.",
@@ -172,10 +172,10 @@
       "caso": "Mujer de 64 años, posmenopáusica, sin fracturas. Densitometría con T-score de -2.8 en columna lumbar.",
       "pregunta": "¿Cuál es el diagnóstico y el tratamiento de primera línea?",
       "opciones": [
-        "Osteopenia; solo calcio",
-        "Osteoporosis; bisfosfonato (alendronato) + calcio y vitamina D",
+        "Osteopenia; solo calcio y vitamina D",
+        "Osteoporosis; alendronato + calcio y vit. D",
         "Osteomalacia; vitamina D a dosis altas",
-        "Normal para la edad"
+        "Normal para la edad; repetir en 5 años"
       ],
       "correcta": 1,
       "pista": "T-score ≤ -2.5.",
@@ -187,10 +187,10 @@
       "caso": "Mujer de 25 años, gimnasta, con amenorrea, fracturas por estrés y densidad mineral ósea baja para su edad.",
       "pregunta": "¿Qué síndrome describe la combinación de baja disponibilidad energética, alteración menstrual y pérdida ósea?",
       "opciones": [
-        "Síndrome de Sheehan",
-        "Tríada de la mujer deportista (RED-S)",
-        "Síndrome de Turner",
-        "Síndrome de Cushing"
+        "Síndrome de Sheehan posparto",
+        "Tríada de la deportista (RED-S)",
+        "Síndrome de Turner en mosaico",
+        "Síndrome de Cushing exógeno"
       ],
       "correcta": 1,
       "pista": "Tres componentes en deportistas.",
@@ -217,10 +217,10 @@
       "caso": "Mujer de 47 años con ciclos irregulares (cada 40–60 días) en el último año, bochornos ocasionales e insomnio.",
       "pregunta": "¿Qué estudio necesitas para diagnosticar la perimenopausia?",
       "opciones": [
-        "FSH obligatoria",
-        "Ninguno: el diagnóstico es clínico en mayores de 45 años",
-        "Estradiol diario",
-        "Ultrasonido de ovarios"
+        "FSH obligatoria en dos tomas",
+        "Ninguno: es diagnóstico clínico",
+        "Estradiol sérico diario por un mes",
+        "Ultrasonido de ovarios y endometrio"
       ],
       "correcta": 1,
       "pista": "En esta edad los niveles hormonales fluctúan mucho.",

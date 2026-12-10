@@ -1,9 +1,10 @@
 import * as store from '../store.js';
 import * as nav from '../nav.js';
 import { h, esc, ico, llamaSVG, hoja, confeti, xpPop, toast, mmss } from '../ui.js';
-import { sistemas, todosLosCasos, barajar, rng } from '../content.js';
+import { sistemas, todosLosCasos, barajar, rng, elegir } from '../content.js';
 import { miMascota, animoMascota, procesarEventos } from './comun.js';
-import { vistaQuiz, preguntasRepaso } from './quiz.js';
+import { vistaQuiz, preguntasRepaso, compartirReto } from './quiz.js';
+import { abrirJuego } from './nuevos.js';
 import { vistaSistema, vistaCasosLista } from './sistema.js';
 import { vistaQuienSoy } from './quiensoy.js';
 import { vistaFlash } from './flash.js';
@@ -25,27 +26,46 @@ function sinVidas() {
     if (b.dataset.op === 'rescate') {
       const qs = await preguntasRepaso();
       nav.abrir(vistaQuiz, { titulo: 'Recupera una vida', preguntas: qs.length ? qs.slice(0, 1) : barajar(await todosLosCasos()).slice(0, 1), modo: 'rescate' });
-    } else nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: barajar(await todosLosCasos()).slice(0, 3), modo: 'mini' });
+    } else nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: await elegir(await todosLosCasos(), 3), modo: 'mini' });
   }));
 }
 
 export async function abrirReto() {
   if (store.retoHoy()) {
     const r = store.retoHoy();
-    const sh = hoja(`<h2>🎯 Reto de hoy completado</h2><div class="exp">Sacaste ${r.aciertos}/${r.total}. Mañana hay uno nuevo. Mientras, prueba un simulacro, practica por sistema o repasa tus errores.</div><button class="btn" data-x>Va</button>`);
+    const m = r.marcas || [];
+    const sh = hoja(`<h2>🎯 Reto de hoy completado</h2>
+      ${m.length ? `<div class="marcas">${m.map((x) => `<span class="${x === null ? '' : x ? 'si' : 'no'}">${x === null ? '–' : x ? '✓' : '✗'}</span>`).join('')}</div>` : ''}
+      <div class="exp">Sacaste ${r.aciertos}/${r.total}. Mañana hay uno nuevo y es el mismo para todos: compártelo y compárate con tus compañeros.</div>
+      <button class="btn" data-comp>${ico('compartir')}Compartir mi resultado</button>
+      <button class="btn sec" data-x>Cerrar</button>`);
     sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
+    sh.querySelector('[data-comp]').addEventListener('click', () => compartirReto(m.length ? m : Array(r.total).fill(null).map((_, i) => i < r.aciertos), r.aciertos, r.total));
+    return;
+  }
+  const casos = await todosLosCasos();
+  const preguntas = barajar(casos, rng('reto-' + store.fechaHoy())).slice(0, 5);
+  if (store.primerReto()) {
+    nav.abrir(vistaQuiz, { titulo: 'Reto del día', preguntas, modo: 'reto', sinVidas: true });
+    setTimeout(() => toast('🎁 Tu primer reto no cuesta vidas'), 450);
     return;
   }
   if (store.estado().vidas === 0) return sinVidas();
-  const casos = await todosLosCasos();
-  const preguntas = barajar(casos, rng('reto-' + store.fechaHoy())).slice(0, 5);
   nav.abrir(vistaQuiz, { titulo: 'Reto del día', preguntas, modo: 'reto' });
 }
 
 export async function abrirSimulacro() {
-  if (store.estado().vidas === 0) return sinVidas();
-  const casos = await todosLosCasos();
-  nav.abrir(vistaQuiz, { titulo: 'Simulacro', preguntas: barajar(casos).slice(0, 15), modo: 'simulacro' });
+  const rec = store.estado().records.simulacro;
+  const sh = hoja(`<div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+      <div style="font-size:54px">📝</div><h2 style="justify-content:center">Simulacro de examen</h2>
+      <div class="exp">15 casos de todos los sistemas · 18:45 min<br>Sin vidas ni comodines, como examen real.<br>Ves tus respuestas y tu calificación al final.</div>
+      ${rec ? `<div class="pill" style="color:#93C5FD">🏆 Tu récord: ${rec}</div>` : ''}</div>
+    <button class="btn" data-ok>${ico('play', { fill: true, size: 20 })}Empezar</button><button class="btn sec" data-x>Ahora no</button>`);
+  sh.querySelector('[data-x]').addEventListener('click', () => sh.cerrar());
+  sh.querySelector('[data-ok]').addEventListener('click', async () => {
+    sh.cerrar();
+    nav.abrir(vistaQuiz, { titulo: 'Simulacro', preguntas: await elegir(await todosLosCasos(), 15), modo: 'simulacro' });
+  });
 }
 
 export function abrirCofre(boton) {
@@ -96,7 +116,7 @@ export function vistaInicio() {
       <button class="reto ${reto ? 'hecho' : ''}" data-reto>
         <div style="display:flex;flex-direction:column;gap:2px">
           <div class="eti">Reto del día</div>
-          <div class="tit">${reto ? `Completado · ${reto.aciertos}/${reto.total}` : '5 casos mixtos · usa vidas'}</div>
+          <div class="tit">${reto ? `Completado · ${reto.aciertos}/${reto.total}` : (store.primerReto() ? '5 casos mixtos · ¡el primero es gratis!' : '5 casos mixtos · usa vidas')}</div>
         </div>
         <div class="boton">${ico(reto ? 'check' : 'play', { fill: !reto, size: 22, sw: 3 })}</div>
       </button>
@@ -105,15 +125,24 @@ export function vistaInicio() {
         <span style="flex:1"><b style="display:block;font-size:17px;font-weight:900;color:#FDE047">Cofre diario</b><small class="sub" style="font-size:13px">Tócalo para abrirlo</small></span>
         ${ico('chev', { cls: 'chev' })}
       </button>` : ''}
+      <button class="card fila juego-nuevo" data-ir="paciente" style="width:100%;text-align:left;border:2px solid #831843;background:#2A1426">
+        <span class="fila" style="width:46px;height:46px;border-radius:14px;background:#F472B6;color:#3B0A24;justify-content:center;flex:none">${ico('paciente', { size: 26 })}</span>
+        <span style="flex:1"><b style="display:block;font-size:17px;font-weight:900;color:#F9A8D4">Paciente del día</b><small class="sub" style="font-size:13px">${s.pacienteHoy?.fecha === store.fechaHoy() ? `Atendido · ${s.pacienteHoy.aciertos}/${s.pacienteHoy.total} decisiones` : 'Un caso nuevo por etapas · 4 decisiones'}</small></span>
+        ${ico('chev', { cls: 'chev' })}
+      </button>
       <div class="grid2">
         <button class="tile" data-ir="casos" style="background:#BE123C;box-shadow:0 5px 0 #881337">${ico('steto', { size: 32 })}<b>Casos clínicos</b></button>
         <button class="tile" data-ir="quien" style="background:#1D4ED8;box-shadow:0 5px 0 #1E3A8A;animation-delay:.06s">${ico('pregunta', { size: 32 })}<b>¿Quién soy?</b></button>
         <button class="tile" data-ir="mnemo" style="background:#C2410C;box-shadow:0 5px 0 #7C2D12;animation-delay:.12s">${ico('foco', { size: 32 })}<b>Mnemotecnias</b></button>
         <button class="tile" data-ir="flash" style="background:#6D28D9;box-shadow:0 5px 0 #4C1D95;animation-delay:.18s">${ico('cartas', { size: 32 })}<b>Flashcards</b></button>
+        <button class="tile juego-nuevo" data-ir="contrarreloj" style="background:#A16207;box-shadow:0 5px 0 #713F12;animation-delay:.24s">${ico('rayo', { size: 32 })}<b>Contrarreloj</b></button>
+        <button class="tile juego-nuevo" data-ir="estudio" style="background:#B91C1C;box-shadow:0 5px 0 #7F1D1D;animation-delay:.3s">${ico('onda', { size: 32 })}<b>Interpreta el estudio</b></button>
+        <button class="tile juego-nuevo" data-ir="scores" style="background:#1E40AF;box-shadow:0 5px 0 #172554;animation-delay:.36s">${ico('calc', { size: 32 })}<b>Calcula el score</b></button>
+        <button class="tile juego-nuevo" data-ir="ordenar" style="background:#047857;box-shadow:0 5px 0 #064E3B;animation-delay:.42s">${ico('lista', { size: 32 })}<b>Ordena el manejo</b></button>
       </div>
       ${s.errores.length ? `<button class="card fila" data-ir="repaso" style="width:100%;text-align:left">
         <span class="fila" style="width:42px;height:42px;border-radius:14px;background:#3B1219;color:#FB7185;justify-content:center">${ico('repaso')}</span>
-        <span style="flex:1"><b style="display:block;font-size:17px;font-weight:900">Repaso de errores</b><small class="sub" style="font-size:13px">${s.errores.length} ${s.errores.length === 1 ? 'pregunta pendiente' : 'preguntas pendientes'}</small></span>
+        <span style="flex:1"><b style="display:block;font-size:17px;font-weight:900">Repaso de errores</b><small class="sub" style="font-size:13px">${textoRepaso()}</small></span>
         ${ico('chev', { cls: 'chev' })}
       </button>` : ''}
       ${instalable() ? `<button class="card fila" data-instalar style="width:100%;text-align:left;border:2px solid #4C1D95;background:#1E1636">
@@ -145,6 +174,15 @@ export function vistaInicio() {
   return { el, onShow: pintar };
 }
 
+function textoRepaso() {
+  const n = store.erroresPendientes().length;
+  if (n) return `${n} para hoy · vuelven a los 1, 3 y 7 días`;
+  const p = store.proximoRepaso();
+  if (!p) return 'Sin pendientes';
+  const d = Math.round((new Date(p + 'T12:00:00') - new Date(store.fechaHoy() + 'T12:00:00')) / 86400000);
+  return `Al día ✓ · el siguiente repaso ${d <= 1 ? 'es mañana' : `en ${d} días`}`;
+}
+
 function instalable() {
   return !(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone);
 }
@@ -169,7 +207,8 @@ export async function irA(dest) {
     const qs = await preguntasRepaso();
     nav.abrir(vistaQuiz, { titulo: 'Repaso de errores', preguntas: qs, modo: 'repaso' });
   }
-  if (dest === 'mini') nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: barajar(await todosLosCasos()).slice(0, 3), modo: 'mini' });
+  if (dest === 'mini') nav.abrir(vistaQuiz, { titulo: 'Mini-reto', preguntas: await elegir(await todosLosCasos(), 3), modo: 'mini' });
+  if (['contrarreloj', 'scores', 'ordenar', 'paciente', 'estudio'].includes(dest)) abrirJuego(dest);
   if (dest === 'reto') abrirReto();
   if (dest === 'simulacro') abrirSimulacro();
 }

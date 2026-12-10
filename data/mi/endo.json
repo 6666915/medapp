@@ -7,10 +7,10 @@
       "caso": "Hombre de 44 años con crecimiento de manos y pies, prognatismo, separación de dientes y sudoración excesiva. IGF-1 elevado para su edad y sexo.",
       "pregunta": "¿Qué prueba confirma el diagnóstico?",
       "opciones": [
-        "GH basal aislada",
-        "Falta de supresión de GH en la curva de tolerancia oral a la glucosa",
-        "Cortisol libre urinario",
-        "Prolactina sérica"
+        "GH basal aislada en ayuno",
+        "GH que no se suprime con glucosa oral",
+        "Cortisol libre urinario de 24 h",
+        "Prolactina sérica en ayuno"
       ],
       "correcta": 1,
       "pista": "Normalmente la glucosa suprime la GH.",
@@ -37,10 +37,10 @@
       "caso": "Mujer de 41 años con fatiga, pérdida de peso, hipotensión ortostática, antojo de sal e hiperpigmentación de pliegues y mucosas. Na⁺ 128 mEq/L, K⁺ 5.9 mEq/L.",
       "pregunta": "¿Cuál es el tratamiento de mantenimiento?",
       "opciones": [
-        "Levotiroxina",
+        "Levotiroxina a dosis plena",
         "Hidrocortisona + fludrocortisona",
-        "Espironolactona",
-        "Solo dieta alta en sal"
+        "Espironolactona y restricción de sal",
+        "Solo dieta alta en sal y líquidos"
       ],
       "correcta": 1,
       "pista": "Le faltan glucocorticoide y mineralocorticoide.",
@@ -52,10 +52,10 @@
       "caso": "Mujer de 47 años, 24 h después de una tiroidectomía total, refiere parestesias peribucales. Al percutir delante del trago se contrae la comisura labial; al inflar el baumanómetro aparece espasmo del carpo.",
       "pregunta": "¿Qué alteración presenta?",
       "opciones": [
-        "Hipercalcemia",
-        "Hipocalcemia por hipoparatiroidismo posquirúrgico",
-        "Hipokalemia",
-        "Tormenta tiroidea"
+        "Hipercalcemia por hiperparatiroidismo",
+        "Hipocalcemia por hipoparatiroidismo",
+        "Hipokalemia por hiperaldosteronismo",
+        "Tormenta tiroidea posquirúrgica"
       ],
       "correcta": 1,
       "pista": "Signos de Chvostek y Trousseau.",
@@ -67,10 +67,10 @@
       "caso": "Mujer de 39 años con nódulo tiroideo de 2 cm, sólido, hipoecoico y con microcalcificaciones en el ultrasonido. TSH normal.",
       "pregunta": "¿Cuál es el siguiente paso?",
       "opciones": [
-        "Gammagrama tiroideo",
-        "Biopsia por aspiración con aguja fina (BAAF)",
+        "Gammagrama tiroideo con tecnecio",
+        "BAAF (aspiración con aguja fina)",
         "Tiroidectomía total inmediata",
-        "Repetir ultrasonido en 5 años"
+        "Repetir el ultrasonido en 5 años"
       ],
       "correcta": 1,
       "pista": "Con TSH normal y datos sospechosos, se necesita citología.",
@@ -188,9 +188,9 @@
       "pregunta": "Después de iniciar solución salina 0.9 %, ¿qué sigue?",
       "opciones": [
         "Iniciar insulina IV de inmediato",
-        "Reponer potasio y no iniciar insulina hasta que K⁺ ≥ 3.5",
-        "Bicarbonato IV",
-        "Insulina subcutánea y alta"
+        "Reponer K⁺ antes de la insulina",
+        "Bicarbonato IV para corregir el pH",
+        "Insulina subcutánea y dar de alta"
       ],
       "correcta": 1,
       "pista": "La insulina mete el potasio a la célula.",
@@ -202,9 +202,9 @@
       "caso": "Hombre de 78 años con DM2, confuso y muy deshidratado tras una semana con infección urinaria. Glucosa 920 mg/dL, osmolaridad efectiva 348 mOsm/kg, pH 7.36, HCO₃⁻ 22, cetonas negativas.",
       "pregunta": "¿Cuál es el diagnóstico y la base del tratamiento?",
       "opciones": [
-        "Cetoacidosis diabética; bicarbonato",
-        "Estado hiperglucémico hiperosmolar; líquidos IV abundantes",
-        "Hipoglucemia; glucosa IV",
+        "Cetoacidosis diabética; bicarbonato IV",
+        "Estado hiperosmolar; líquidos IV",
+        "Hipoglucemia grave; dextrosa al 50 %",
         "Acidosis láctica; suspender metformina"
       ],
       "correcta": 1,
@@ -217,8 +217,8 @@
       "caso": "Hombre de 70 años con DM2 en glibenclamida. Lo encuentran sudoroso, tembloroso y ansioso, pero consciente y capaz de tragar. Glucosa capilar 48 mg/dL.",
       "pregunta": "¿Cuál es el manejo inicial?",
       "opciones": [
-        "Glucagón 1 mg IM",
-        "15 g de carbohidratos de absorción rápida y revalorar en 15 min",
+        "Glucagón 1 mg intramuscular",
+        "15 g de azúcar y revalorar a los 15 min",
         "Dextrosa al 50 % IV de inmediato",
         "Suspender la glibenclamida y observar"
       ],
@@ -232,9 +232,9 @@
       "caso": "Mujer de 66 años con DM2, HbA1c 8.1 %, en metformina. Su TFG bajó a 25 mL/min/1.73 m².",
       "pregunta": "¿Qué haces con la metformina?",
       "opciones": [
-        "Subirla a 2,550 mg/día",
-        "Suspenderla (contraindicada con TFG < 30)",
-        "Mantener la misma dosis",
+        "Subirla a 2,550 mg al día",
+        "Suspenderla (TFG < 30)",
+        "Mantener la misma dosis de siempre",
         "Cambiarla por clorpropamida"
       ],
       "correcta": 1,
@@ -247,10 +247,10 @@
       "caso": "Hombre de 63 años con DM2 en metformina, HbA1c 7.8 %, insuficiencia cardiaca con FEVI 35 % y TFG de 55 mL/min.",
       "pregunta": "¿Qué grupo de fármaco conviene agregar por beneficio cardiorrenal?",
       "opciones": [
-        "Sulfonilurea",
-        "Inhibidor de SGLT2 (dapagliflozina o empagliflozina)",
-        "Pioglitazona",
-        "Insulina NPH"
+        "Sulfonilurea como glibenclamida",
+        "iSGLT2 (dapagliflozina)",
+        "Pioglitazona 30 mg al día",
+        "Insulina NPH por las noches"
       ],
       "correcta": 1,
       "pista": "Ayuda al corazón y al riñón, no solo a la glucosa.",
@@ -263,9 +263,9 @@
       "pregunta": "¿Qué etapa es y cuál es el tratamiento?",
       "opciones": [
         "No proliferativa leve; control glucémico",
-        "Retinopatía proliferativa; panfotocoagulación láser y/o anti-VEGF",
-        "Retinopatía hipertensiva; antihipertensivos",
-        "Catarata; cirugía"
+        "Proliferativa; láser y/o anti-VEGF",
+        "Retinopatía hipertensiva; antihipertensivo",
+        "Catarata diabética; cirugía de catarata"
       ],
       "correcta": 1,
       "pista": "La neovascularización marca la etapa.",
@@ -277,9 +277,9 @@
       "caso": "Hombre de 58 años con DM2 de 10 años. Acude a su revisión anual de pies. Niega síntomas.",
       "pregunta": "¿Cuál es la prueba de tamizaje recomendada para neuropatía periférica que pone en riesgo el pie?",
       "opciones": [
-        "Electromiografía",
-        "Monofilamento de 10 g (más diapasón de 128 Hz)",
-        "Biopsia de nervio",
+        "Electromiografía con velocidad de conducción",
+        "Monofilamento de 10 g",
+        "Biopsia de nervio sural",
         "Resonancia de columna lumbar"
       ],
       "correcta": 1,
@@ -292,10 +292,10 @@
       "caso": "Mujer de 42 años con IMC 34, DM2 e hipertensión. Siguió dieta y ejercicio 6 meses con poca pérdida de peso. Pide \"la pastilla de lorcaserina que le dieron a su tía\".",
       "pregunta": "¿Cuál es la mejor opción farmacológica?",
       "opciones": [
-        "Lorcaserina",
-        "Agonista GLP-1 como semaglutida (o tirzepatida)",
-        "Hormona tiroidea",
-        "Diurético"
+        "Lorcaserina 10 mg dos veces al día",
+        "Semaglutida (agonista GLP-1)",
+        "Hormona tiroidea para el metabolismo",
+        "Diurético para bajar el peso"
       ],
       "correcta": 1,
       "pista": "Uno de estos fármacos fue retirado del mercado.",
@@ -322,10 +322,10 @@
       "caso": "Hombre de 44 años con obesidad y alcoholismo. Triglicéridos de 1,350 mg/dL en ayuno. LDL no medible por la hipertrigliceridemia. Sin dolor abdominal.",
       "pregunta": "¿Cuál es la prioridad terapéutica?",
       "opciones": [
-        "Solo estatina",
-        "Bajar los triglicéridos para prevenir pancreatitis: dieta muy baja en grasa, suspender alcohol y fibrato",
-        "Ezetimiba",
-        "Ninguna, es asintomático"
+        "Solo estatina a dosis alta",
+        "Dieta sin grasa, cero alcohol y fibrato",
+        "Ezetimiba sola de por vida",
+        "Ninguna, porque es asintomático"
       ],
       "correcta": 1,
       "pista": "Con TG > 1,000 el riesgo principal es abdominal.",
@@ -337,10 +337,10 @@
       "caso": "Mujer de 62 años que inició atorvastatina 80 mg hace 2 meses. Presenta dolor y debilidad muscular generalizados y orina oscura.",
       "pregunta": "¿Qué estudio pides primero?",
       "opciones": [
-        "TSH",
-        "CPK (creatina-fosfocinasa) y función renal",
-        "Perfil lipídico",
-        "Densitometría"
+        "TSH y T4 libre",
+        "CPK y función renal",
+        "Perfil lipídico completo",
+        "Densitometría ósea"
       ],
       "correcta": 1,
       "pista": "Sospecha de daño muscular.",
@@ -352,10 +352,10 @@
       "caso": "Mujer de 32 años con pérdida de peso, palpitaciones, intolerancia al calor, temblor fino, bocio difuso no doloroso y exoftalmos. TSH suprimida, T4 libre elevada.",
       "pregunta": "¿Cuál es el diagnóstico y qué anticuerpo lo confirma?",
       "opciones": [
-        "Tiroiditis de Hashimoto; anti-TPO",
-        "Enfermedad de Graves; anticuerpos contra el receptor de TSH (TRAb)",
+        "Hashimoto; anticuerpos anti-TPO",
+        "Graves; anticuerpos TRAb",
         "Bocio multinodular tóxico; ninguno",
-        "Tiroiditis subaguda; VSG"
+        "Tiroiditis subaguda; VSG elevada"
       ],
       "correcta": 1,
       "pista": "La oftalmopatía es exclusiva de una causa.",
@@ -367,10 +367,10 @@
       "caso": "Mujer de 38 años que hace 3 semanas tuvo una infección respiratoria. Ahora tiene dolor intenso en el cuello que se irradia a los oídos, fiebre y palpitaciones. Tiroides muy dolorosa a la palpación. TSH baja, T4 libre alta, VSG 85 mm/h y captación de yodo muy baja.",
       "pregunta": "¿Cuál es el tratamiento?",
       "opciones": [
-        "Metimazol",
-        "AINE o aspirina + betabloqueador (prednisona si es grave)",
-        "Yodo radiactivo",
-        "Tiroidectomía"
+        "Metimazol a dosis altas",
+        "AINE + betabloqueador",
+        "Yodo radiactivo ablativo",
+        "Tiroidectomía total urgente"
       ],
       "correcta": 1,
       "pista": "La tiroides está inflamada, no hiperfuncionante.",
@@ -428,7 +428,7 @@
       "pregunta": "¿Dónde está la lesión y qué estudio sigue?",
       "opciones": [
         "Suprarrenal; TAC de abdomen",
-        "Hipófisis (enfermedad de Cushing); RM de hipófisis",
+        "Hipófisis; RM de silla turca",
         "Tumor ectópico pulmonar; TAC de tórax",
         "Ovario; ultrasonido pélvico"
       ],
@@ -442,10 +442,10 @@
       "caso": "Mujer de 40 años con enfermedad de Addison que suspendió su hidrocortisona hace 3 días por vómito y gastroenteritis. Llega confundida, con PA 70/40, dolor abdominal, Na⁺ 124 y K⁺ 6.0.",
       "pregunta": "¿Cuál es el manejo inmediato?",
       "opciones": [
-        "Esperar los resultados del cortisol",
-        "Hidrocortisona 100 mg IV en bolo + solución salina 0.9 % (con glucosa)",
-        "Fludrocortisona oral sola",
-        "Furosemida IV"
+        "Esperar el resultado del cortisol",
+        "Hidrocortisona 100 mg IV + salina",
+        "Fludrocortisona oral sola en casa",
+        "Furosemida IV por la hiperkalemia"
       ],
       "correcta": 1,
       "pista": "No se espera a confirmar.",
@@ -487,10 +487,10 @@
       "caso": "Hombre de 52 años con macroadenoma hipofisario conocido. Presenta cefalea súbita e intensísima, visión doble por oftalmoplejía, disminución de la agudeza visual e hipotensión.",
       "pregunta": "¿Cuál es el diagnóstico y la medida inmediata?",
       "opciones": [
-        "Migraña; triptán",
-        "Apoplejía hipofisaria; hidrocortisona IV a dosis de estrés y valorar descompresión quirúrgica",
-        "Hemorragia subaracnoidea; nimodipino solo",
-        "Sinusitis; antibiótico"
+        "Migraña con aura; triptán",
+        "Apoplejía hipofisaria; hidrocortisona IV",
+        "Hemorragia subaracnoidea; nimodipino",
+        "Sinusitis esfenoidal; antibiótico IV"
       ],
       "correcta": 1,
       "pista": "Hemorragia o infarto dentro de un tumor hipofisario.",
@@ -503,9 +503,9 @@
       "pregunta": "¿Cuál es el diagnóstico más probable?",
       "opciones": [
         "Déficit de hormona de crecimiento",
-        "Retraso constitucional del crecimiento y la pubertad",
-        "Talla baja familiar",
-        "Hipotiroidismo"
+        "Retraso constitucional del crecimiento",
+        "Talla baja familiar (genética)",
+        "Hipotiroidismo primario adquirido"
       ],
       "correcta": 1,
       "pista": "Edad ósea retrasada con velocidad normal.",

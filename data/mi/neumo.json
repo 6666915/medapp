@@ -52,10 +52,10 @@
       "caso": "Hombre de 45 años con tos productiva diaria con expectoración abundante desde hace 4 años e infecciones respiratorias recurrentes. Crepitantes en bases. Antecedente de tosferina en la infancia.",
       "pregunta": "¿Cuál es el estudio de elección para confirmar el diagnóstico más probable?",
       "opciones": [
-        "Radiografía de tórax",
-        "Espirometría",
-        "Broncoscopia",
-        "Tomografía de alta resolución (TACAR)"
+        "Radiografía de tórax PA y lateral",
+        "Espirometría con broncodilatador",
+        "Broncoscopia con lavado",
+        "TACAR (tomografía de alta resolución)"
       ],
       "correcta": 3,
       "pista": "Sospechas bronquiectasias.",
@@ -187,10 +187,10 @@
       "caso": "Hombre de 70 años con diabetes. Hace 36 horas inició con fiebre súbita, mialgias, cefalea y tos seca. Prueba rápida de influenza A positiva.",
       "pregunta": "¿Cuál es el tratamiento indicado?",
       "opciones": [
-        "Amoxicilina",
-        "Oseltamivir 75 mg VO cada 12 h por 5 días",
-        "Dexametasona",
-        "Aciclovir"
+        "Amoxicilina 1 g cada 8 h",
+        "Oseltamivir por 5 días",
+        "Dexametasona 6 mg al día",
+        "Aciclovir IV cada 8 h"
       ],
       "correcta": 1,
       "pista": "Antiviral, idealmente en las primeras 48 h.",
@@ -203,9 +203,9 @@
       "pregunta": "¿Qué fármaco ha demostrado reducir la mortalidad en su caso?",
       "opciones": [
         "Dexametasona 6 mg al día",
-        "Azitromicina",
-        "Ivermectina",
-        "Hidroxicloroquina"
+        "Azitromicina por 5 días",
+        "Ivermectina a dosis altas",
+        "Hidroxicloroquina 400 mg"
       ],
       "correcta": 0,
       "pista": "Funciona solo si el paciente necesita oxígeno.",
@@ -217,9 +217,9 @@
       "caso": "Enfermera de 29 años, asintomática, con PPD de 12 mm en su examen de ingreso. Radiografía de tórax normal.",
       "pregunta": "¿Cuál es la conducta?",
       "opciones": [
-        "Iniciar HRZE",
-        "Tratar tuberculosis latente (por ejemplo, isoniazida 6–9 meses o rifampicina 4 meses)",
-        "No hacer nada",
+        "Iniciar HRZE por 6 meses",
+        "Tratar TB latente",
+        "No hacer nada; es un falso positivo",
         "Repetir el PPD en 1 año"
       ],
       "correcta": 1,
@@ -279,7 +279,7 @@
       "opciones": [
         "Grupo A; broncodilatador de rescate",
         "Grupo B; LABA + LAMA",
-        "Grupo E; LABA + LAMA, considerando agregar corticoide inhalado (triple)",
+        "Grupo E; LABA + LAMA ± ICS",
         "Grupo E; corticoide inhalado solo"
       ],
       "correcta": 2,
@@ -293,9 +293,9 @@
       "pregunta": "¿Qué soporte ventilatorio está indicado?",
       "opciones": [
         "Oxígeno al 100 % con mascarilla",
-        "Ventilación mecánica no invasiva (BiPAP)",
+        "VMNI (BiPAP)",
         "Ninguno; solo broncodilatadores",
-        "Traqueostomía"
+        "Traqueostomía programada"
       ],
       "correcta": 1,
       "pista": "Acidosis respiratoria hipercápnica.",
@@ -308,9 +308,9 @@
       "pregunta": "Según GINA (track 1, preferido), ¿cuál es el tratamiento recomendado?",
       "opciones": [
         "Salbutamol a demanda solo",
-        "Budesonida-formoterol a dosis baja a demanda",
-        "Montelukast diario",
-        "Prednisona oral"
+        "Budesonida-formoterol a demanda",
+        "Montelukast diario por la noche",
+        "Prednisona oral en ciclos cortos"
       ],
       "correcta": 1,
       "pista": "GINA ya no recomienda SABA solo.",
@@ -322,9 +322,9 @@
       "caso": "Joven de 17 años con crisis asmática: no puede hablar, está somnoliento, SatO₂ 88 % y a la auscultación casi no se escucha entrada de aire.",
       "pregunta": "¿Cómo se clasifica la crisis?",
       "opciones": [
-        "Leve",
-        "Moderada",
-        "Grave",
+        "Leve (habla en frases)",
+        "Moderada (habla con pausas)",
+        "Grave (solo palabras sueltas)",
         "Con amenaza a la vida"
       ],
       "correcta": 3,
@@ -338,9 +338,9 @@
       "pregunta": "¿Cuál es la conducta inmediata?",
       "opciones": [
         "Radiografía de tórax urgente",
-        "Descompresión inmediata con aguja y después sonda pleural",
-        "Intubación y observar",
-        "Pericardiocentesis"
+        "Descompresión con aguja y sonda",
+        "Intubación y observar evolución",
+        "Pericardiocentesis inmediata"
       ],
       "correcta": 1,
       "pista": "El diagnóstico es clínico y no hay tiempo para imagen.",
@@ -353,8 +353,8 @@
       "pregunta": "¿Cuál es el tratamiento?",
       "opciones": [
         "Solo heparina de bajo peso molecular",
-        "Trombólisis sistémica (alteplasa) + anticoagulación",
-        "Aspirina",
+        "Trombólisis + anticoagulación",
+        "Aspirina y vigilancia en piso",
         "Filtro de vena cava de inmediato"
       ],
       "correcta": 1,
@@ -382,10 +382,10 @@
       "caso": "Hombre de 66 años, fumador de 50 paquetes-año, con tos, pérdida de peso y una masa hiliar central. Na⁺ 122 mEq/L con osmolaridad urinaria alta y euvolemia.",
       "pregunta": "¿Cuál es el tipo histológico más probable?",
       "opciones": [
-        "Adenocarcinoma",
+        "Adenocarcinoma periférico",
         "Carcinoma de células pequeñas",
-        "Mesotelioma",
-        "Hamartoma"
+        "Mesotelioma pleural maligno",
+        "Hamartoma pulmonar central"
       ],
       "correcta": 1,
       "pista": "Central + síndrome paraneoplásico por ADH.",
@@ -428,9 +428,9 @@
       "pregunta": "¿Qué tratamiento enlentece la progresión?",
       "opciones": [
         "Prednisona a dosis altas",
-        "Antifibróticos: pirfenidona o nintedanib",
-        "Broncodilatadores",
-        "Antibióticos"
+        "Pirfenidona o nintedanib",
+        "Broncodilatadores inhalados",
+        "Antibióticos de amplio espectro"
       ],
       "correcta": 1,
       "pista": "Patrón de neumonía intersticial usual.",
@@ -443,9 +443,9 @@
       "pregunta": "¿Cuál es el diagnóstico y la medida más importante?",
       "opciones": [
         "Asma ocupacional; salbutamol",
-        "Neumonitis por hipersensibilidad; evitar el antígeno (± corticoide)",
-        "Histoplasmosis; anfotericina",
-        "Tuberculosis; HRZE"
+        "Neumonitis por hipersensibilidad; evitarlo",
+        "Histoplasmosis aguda; anfotericina B",
+        "Tuberculosis pulmonar; esquema HRZE"
       ],
       "correcta": 1,
       "pista": "Polvo orgánico de aves.",
@@ -458,7 +458,7 @@
       "pregunta": "¿Cuál es el diagnóstico?",
       "opciones": [
         "Fibrosis quística",
-        "Síndrome de Kartagener (discinesia ciliar primaria)",
+        "Síndrome de Kartagener",
         "Déficit de alfa-1 antitripsina",
         "Aspergilosis broncopulmonar alérgica"
       ],

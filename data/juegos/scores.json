@@ -1,0 +1,564 @@
+{
+ "scores": [
+  {
+   "id": "score-01",
+   "score": "CURB-65",
+   "sistema": "neumo",
+   "caso": "Hombre de 78 años con neumonía. Está confundido. BUN 25 mg/dL, FR 24 rpm, PA 110/70 mmHg.",
+   "opciones": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Confusión",
+     1
+    ],
+    [
+     "Urea / BUN > 19 mg/dL",
+     1
+    ],
+    [
+     "FR ≥ 30 (tiene 24)",
+     0
+    ],
+    [
+     "PAS < 90 o PAD ≤ 60",
+     0
+    ],
+    [
+     "Edad ≥ 65",
+     1
+    ]
+   ],
+   "interpretacion": "3 puntos = neumonía grave: hospitalizar y valorar UCI. 0–1: casa; 2: hospitalización breve."
+  },
+  {
+   "id": "score-02",
+   "score": "CURB-65",
+   "sistema": "neumo",
+   "caso": "Mujer de 34 años con neumonía, orientada. BUN 12 mg/dL, FR 20 rpm, PA 118/76 mmHg.",
+   "opciones": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Confusión",
+     0
+    ],
+    [
+     "BUN > 19",
+     0
+    ],
+    [
+     "FR ≥ 30",
+     0
+    ],
+    [
+     "Presión baja",
+     0
+    ],
+    [
+     "Edad ≥ 65",
+     0
+    ]
+   ],
+   "interpretacion": "0 puntos: manejo ambulatorio (por ejemplo, amoxicilina si no tiene comorbilidades)."
+  },
+  {
+   "id": "score-03",
+   "score": "Wells para TEP",
+   "sistema": "neumo",
+   "caso": "Mujer de 58 años con cáncer de mama en quimioterapia. Pierna derecha edematosa y dolorosa, FC 110 lpm. Hay otros diagnósticos posibles igual de probables.",
+   "opciones": [
+    "4",
+    "5.5",
+    "7",
+    "3"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Signos clínicos de TVP",
+     3
+    ],
+    [
+     "TEP es el diagnóstico más probable",
+     0
+    ],
+    [
+     "FC > 100",
+     1.5
+    ],
+    [
+     "Inmovilización o cirugía reciente",
+     0
+    ],
+    [
+     "TVP/TEP previa",
+     0
+    ],
+    [
+     "Hemoptisis",
+     0
+    ],
+    [
+     "Cáncer activo",
+     1
+    ]
+   ],
+   "interpretacion": "5.5 puntos (> 4) = TEP probable: angioTAC pulmonar directa, sin dímero D."
+  },
+  {
+   "id": "score-04",
+   "score": "Wells para TEP",
+   "sistema": "neumo",
+   "caso": "Hombre de 45 años operado de rodilla hace 2 semanas, con disnea leve y hemoptisis. FC 88 lpm, sin signos de TVP. Otro diagnóstico es más probable.",
+   "opciones": [
+    "2.5",
+    "1.5",
+    "4",
+    "3.5"
+   ],
+   "correcta": 0,
+   "desglose": [
+    [
+     "Signos de TVP",
+     0
+    ],
+    [
+     "TEP más probable",
+     0
+    ],
+    [
+     "FC > 100",
+     0
+    ],
+    [
+     "Cirugía en las últimas 4 semanas",
+     1.5
+    ],
+    [
+     "Hemoptisis",
+     1
+    ],
+    [
+     "Cáncer",
+     0
+    ]
+   ],
+   "interpretacion": "2.5 puntos (≤ 4) = TEP improbable: pedir dímero D (ajustado por edad si > 50 años). Si es negativo, se descarta."
+  },
+  {
+   "id": "score-05",
+   "score": "Child-Pugh",
+   "sistema": "hepato",
+   "caso": "Cirrótico con bilirrubina 1.5 mg/dL, albúmina 3.2 g/dL, INR 1.5, ascitis leve controlada con diurético y sin encefalopatía.",
+   "opciones": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Bilirrubina < 2",
+     1
+    ],
+    [
+     "Albúmina 2.8–3.5",
+     2
+    ],
+    [
+     "INR < 1.7",
+     1
+    ],
+    [
+     "Ascitis leve",
+     2
+    ],
+    [
+     "Sin encefalopatía",
+     1
+    ]
+   ],
+   "interpretacion": "7 puntos = Child-Pugh B (7–9). A: 5–6, C: 10–15."
+  },
+  {
+   "id": "score-06",
+   "score": "Child-Pugh",
+   "sistema": "hepato",
+   "caso": "Cirrótico compensado: bilirrubina 1.2 mg/dL, albúmina 3.8 g/dL, INR 1.2, sin ascitis ni encefalopatía.",
+   "opciones": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "correcta": 0,
+   "desglose": [
+    [
+     "Bilirrubina < 2",
+     1
+    ],
+    [
+     "Albúmina > 3.5",
+     1
+    ],
+    [
+     "INR < 1.7",
+     1
+    ],
+    [
+     "Sin ascitis",
+     1
+    ],
+    [
+     "Sin encefalopatía",
+     1
+    ]
+   ],
+   "interpretacion": "5 puntos = Child-Pugh A (el mínimo posible es 5)."
+  },
+  {
+   "id": "score-07",
+   "score": "Escala de Glasgow",
+   "sistema": "neuro",
+   "caso": "Motociclista tras un choque: abre los ojos al estímulo doloroso, dice palabras inapropiadas y localiza el dolor.",
+   "opciones": [
+    "9",
+    "10",
+    "11",
+    "8"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Ocular: al dolor",
+     2
+    ],
+    [
+     "Verbal: palabras inapropiadas",
+     3
+    ],
+    [
+     "Motor: localiza el dolor",
+     5
+    ]
+   ],
+   "interpretacion": "10 puntos = TCE moderado (9–12). Leve 13–15; grave ≤ 8."
+  },
+  {
+   "id": "score-08",
+   "score": "Escala de Glasgow",
+   "sistema": "neuro",
+   "caso": "Paciente que no abre los ojos, no emite sonidos y ante el dolor extiende las extremidades.",
+   "opciones": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Ocular: no abre",
+     1
+    ],
+    [
+     "Verbal: ninguna",
+     1
+    ],
+    [
+     "Motor: extensión (descerebración)",
+     2
+    ]
+   ],
+   "interpretacion": "4 puntos: TCE grave. Con Glasgow ≤ 8 se asegura la vía aérea (intubación)."
+  },
+  {
+   "id": "score-09",
+   "score": "CHA₂DS₂-VASc",
+   "sistema": "cardio",
+   "caso": "Hombre de 76 años con fibrilación auricular, hipertensión y diabetes. Sin insuficiencia cardiaca, sin EVC previo ni enfermedad vascular.",
+   "opciones": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Insuficiencia cardiaca",
+     0
+    ],
+    [
+     "Hipertensión",
+     1
+    ],
+    [
+     "Edad ≥ 75",
+     2
+    ],
+    [
+     "Diabetes",
+     1
+    ],
+    [
+     "EVC/AIT previo",
+     0
+    ],
+    [
+     "Enfermedad vascular",
+     0
+    ],
+    [
+     "Edad 65–74",
+     0
+    ],
+    [
+     "Sexo femenino",
+     0
+    ]
+   ],
+   "interpretacion": "4 puntos: anticoagular (de preferencia con un anticoagulante oral directo). La guía ESC 2024 usa CHA₂DS₂-VA, sin el punto por sexo."
+  },
+  {
+   "id": "score-10",
+   "score": "HAS-BLED",
+   "sistema": "cardio",
+   "caso": "Hombre de 70 años con FA, PA de 168/96 mmHg pese a tratamiento y que toma ibuprofeno a diario por artrosis. Función renal y hepática normales.",
+   "opciones": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "HTA no controlada (PAS > 160)",
+     1
+    ],
+    [
+     "Función renal o hepática anormal",
+     0
+    ],
+    [
+     "EVC previo",
+     0
+    ],
+    [
+     "Sangrado previo",
+     0
+    ],
+    [
+     "INR lábil",
+     0
+    ],
+    [
+     "Edad > 65",
+     1
+    ],
+    [
+     "Fármacos (AINE/antiagregante) o alcohol",
+     1
+    ]
+   ],
+   "interpretacion": "3 puntos = alto riesgo de sangrado. No contraindica anticoagular: obliga a corregir lo modificable (controlar la PA, suspender el AINE) y vigilar más."
+  },
+  {
+   "id": "score-11",
+   "score": "qSOFA",
+   "sistema": "infecto",
+   "caso": "Mujer de 67 años con pielonefritis, FR 24 rpm, PAS 95 mmHg y somnolienta.",
+   "opciones": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correcta": 2,
+   "desglose": [
+    [
+     "FR ≥ 22",
+     1
+    ],
+    [
+     "PAS ≤ 100",
+     1
+    ],
+    [
+     "Alteración del estado mental",
+     1
+    ]
+   ],
+   "interpretacion": "3 puntos (≥ 2) = alto riesgo de mala evolución: buscar disfunción orgánica (SOFA), lactato, hemocultivos y antibiótico temprano. No sirve solo como tamizaje de sepsis."
+  },
+  {
+   "id": "score-12",
+   "score": "Centor-McIsaac",
+   "sistema": "infecto",
+   "caso": "Niño de 8 años con fiebre de 38.6 °C, exudado amigdalino, adenopatías cervicales anteriores dolorosas y sin tos.",
+   "opciones": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Fiebre > 38 °C",
+     1
+    ],
+    [
+     "Exudado o inflamación amigdalina",
+     1
+    ],
+    [
+     "Adenopatía cervical anterior dolorosa",
+     1
+    ],
+    [
+     "Ausencia de tos",
+     1
+    ],
+    [
+     "Edad 3–14 años",
+     1
+    ]
+   ],
+   "interpretacion": "5 puntos: alta probabilidad de estreptococo. Confirmar con prueba rápida o cultivo y tratar con amoxicilina o penicilina si es positiva."
+  },
+  {
+   "id": "score-13",
+   "score": "Alvarado",
+   "sistema": "cirugia",
+   "caso": "Joven de 19 años con dolor que inició en el epigastrio y migró a fosa iliaca derecha, anorexia, náusea, rebote positivo, temperatura 38.1 °C y leucocitos 13,500 sin desviación a la izquierda.",
+   "opciones": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Dolor migratorio a FID",
+     1
+    ],
+    [
+     "Anorexia",
+     1
+    ],
+    [
+     "Náusea o vómito",
+     1
+    ],
+    [
+     "Dolor en FID",
+     2
+    ],
+    [
+     "Rebote",
+     1
+    ],
+    [
+     "Fiebre ≥ 37.3 °C",
+     1
+    ],
+    [
+     "Leucocitosis > 10,000",
+     2
+    ],
+    [
+     "Desviación a la izquierda",
+     0
+    ]
+   ],
+   "interpretacion": "9 puntos (≥ 7) = alta probabilidad de apendicitis: valoración quirúrgica."
+  },
+  {
+   "id": "score-14",
+   "score": "BISAP",
+   "sistema": "gastro",
+   "caso": "Mujer de 68 años con pancreatitis aguda. BUN 30 mg/dL, orientada, sin criterios de SIRS y con derrame pleural en la radiografía.",
+   "opciones": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "BUN > 25",
+     1
+    ],
+    [
+     "Alteración del estado mental",
+     0
+    ],
+    [
+     "SIRS",
+     0
+    ],
+    [
+     "Edad > 60",
+     1
+    ],
+    [
+     "Derrame pleural",
+     1
+    ]
+   ],
+   "interpretacion": "3 puntos (≥ 3) = mayor riesgo de mortalidad: vigilancia estrecha, valorar UCI."
+  },
+  {
+   "id": "score-15",
+   "score": "Wells para TVP",
+   "sistema": "cardio",
+   "caso": "Hombre de 63 años con cáncer de próstata activo. Toda la pierna izquierda está edematosa, la pantorrilla mide 4 cm más que la derecha y se ven venas superficiales colaterales. No hay otro diagnóstico más probable.",
+   "opciones": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correcta": 1,
+   "desglose": [
+    [
+     "Cáncer activo",
+     1
+    ],
+    [
+     "Edema de toda la pierna",
+     1
+    ],
+    [
+     "Pantorrilla > 3 cm más grande",
+     1
+    ],
+    [
+     "Venas colaterales superficiales",
+     1
+    ],
+    [
+     "Otro diagnóstico igual o más probable",
+     0
+    ]
+   ],
+   "interpretacion": "4 puntos (≥ 2) = TVP probable: ultrasonido Doppler de compresión."
+  }
+ ]
+}

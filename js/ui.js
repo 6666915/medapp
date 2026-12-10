@@ -41,7 +41,15 @@ const P = {
   pulmon: '<path d="M12 4v8M12 9l-3 3M12 9l3 3"/><path d="M9 8C6 8 4 13 4 17c0 2 1 3 3 3s3-1 3-3V12M15 8c3 0 5 5 5 9 0 2-1 3-3 3s-3-1-3-3V12"/>',
   gota: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',
   estomago: '<path d="M9 3v4c0 2 1 3 3 3h2c3 0 5 2 5 5 0 4-3 6-7 6-5 0-8-3-8-7 0-2 1-3 3-3"/>',
-  tubo: '<path d="M9 3h6M10 3v13a2 2 0 0 0 4 0V3M10 11h4"/>'
+  tubo: '<path d="M9 3h6M10 3v13a2 2 0 0 0 4 0V3M10 11h4"/>',
+  compartir: '<path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>',
+  rayo: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+  calc: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h2M16 15v3"/>',
+  lista: '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>',
+  paciente: '<circle cx="12" cy="7" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/><path d="M12 13v4M10 15h4"/>',
+  onda: '<path d="M2 12h4l2-6 4 12 3-9 2 3h5"/>',
+  campana: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
+  bocina: '<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>'
 };
 
 export function ico(nombre, { size = 24, fill = false, sw = 2.2, cls = '' } = {}) {
@@ -56,14 +64,23 @@ export function barraNav(titulo = '', derecha = '') {
   </header>`;
 }
 
+const colaToast = [];
+let toastActivo = false;
 export function toast(html, ms = 2200) {
-  const t = h(`<div class="toast" role="status">${html}</div>`);
+  colaToast.push([html, ms]);
+  if (!toastActivo) sigToast();
+}
+function sigToast() {
+  const x = colaToast.shift();
+  if (!x) { toastActivo = false; return; }
+  toastActivo = true;
+  const t = h(`<div class="toast" role="status">${x[0]}</div>`);
   document.body.appendChild(t);
-  requestAnimationFrame(() => t.classList.add('on'));
+  requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('on')));
   setTimeout(() => {
     t.classList.remove('on');
-    setTimeout(() => t.remove(), 400);
-  }, ms);
+    setTimeout(() => { t.remove(); sigToast(); }, 380);
+  }, x[1]);
 }
 
 export function hoja(contenido, { cerrable = true, onClose } = {}) {

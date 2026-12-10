@@ -8,8 +8,8 @@
       "pregunta": "¿Cuál es la estrategia de reperfusión de elección?",
       "opciones": [
         "Fibrinólisis y alta en 24 h",
-        "Angioplastia primaria (puerta-balón ≤ 90 min)",
-        "Prueba de esfuerzo urgente",
+        "Angioplastia primaria (≤ 90 min)",
+        "Prueba de esfuerzo urgente hoy",
         "Solo antiagregación y observación"
       ],
       "correcta": 1,
@@ -22,10 +22,10 @@
       "caso": "Hombre de 49 años que acudió por dolor torácico que ya cedió. Troponina levemente elevada. En el ECG sin dolor: ondas T bifásicas en V2–V3, sin ondas Q y sin elevación significativa del ST.",
       "pregunta": "¿Qué sugiere este patrón y qué arteria está comprometida?",
       "opciones": [
-        "Pericarditis; ninguna arteria",
-        "Síndrome de Wellens; estenosis crítica proximal de la descendente anterior",
+        "Pericarditis; no hay arteria afectada",
+        "Wellens; descendente anterior proximal",
         "Infarto inferior; coronaria derecha",
-        "Repolarización precoz benigna"
+        "Repolarización precoz benigna; ninguna"
       ],
       "correcta": 1,
       "pista": "Un patrón 'engañoso' que aparece cuando ya no hay dolor.",
@@ -52,10 +52,10 @@
       "caso": "Mujer de 66 años con disnea de medianos esfuerzos y edema de miembros inferiores. Ecocardiograma: FEVI 45 %.",
       "pregunta": "¿Cómo se clasifica su insuficiencia cardiaca por FEVI?",
       "opciones": [
-        "IC con FE reducida",
+        "IC con FE reducida (≤ 40 %)",
         "IC con FE levemente reducida",
-        "IC con FE preservada",
-        "IC con FE mejorada"
+        "IC con FE preservada (≥ 50 %)",
+        "IC con FE mejorada tras tratamiento"
       ],
       "correcta": 1,
       "pista": "El rango intermedio va de 41 a 49 %.",
@@ -82,10 +82,10 @@
       "caso": "Hombre de 30 años con dolor torácico punzante tras un cuadro viral, que empeora al acostarse y mejora al inclinarse hacia adelante. Frote a la auscultación. ECG: elevación difusa del ST cóncava con descenso del PR.",
       "pregunta": "¿Cuál es el tratamiento de primera línea?",
       "opciones": [
-        "Fibrinólisis",
-        "AINE (ibuprofeno o aspirina) + colchicina",
-        "Anticoagulación plena",
-        "Angioplastia primaria"
+        "Fibrinólisis con alteplasa",
+        "AINE + colchicina",
+        "Anticoagulación plena con heparina",
+        "Angioplastia primaria urgente"
       ],
       "correcta": 1,
       "pista": "No es un infarto: el ST está elevado en casi todas las derivaciones.",
@@ -142,10 +142,10 @@
       "caso": "Hombre de 38 años con episodios de cefalea intensa, sudoración profusa y palpitaciones, durante los cuales su presión llega a 220/120 mmHg. Entre crisis la presión es normal.",
       "pregunta": "¿Cuál es el estudio bioquímico inicial?",
       "opciones": [
-        "Cortisol libre en orina",
-        "Metanefrinas libres en plasma o metanefrinas fraccionadas en orina de 24 h",
+        "Cortisol libre en orina de 24 h",
+        "Metanefrinas en plasma u orina",
         "Cociente aldosterona/renina",
-        "TSH y T4 libre"
+        "TSH y T4 libre en sangre"
       ],
       "correcta": 1,
       "pista": "Tríada clásica de un tumor de la médula suprarrenal.",
@@ -187,10 +187,10 @@
       "caso": "Mujer de 30 años con 14 semanas de embarazo e hipertensión crónica. Toma enalapril desde hace 2 años.",
       "pregunta": "¿Qué haces con su tratamiento?",
       "opciones": [
-        "Continuar enalapril",
-        "Suspender enalapril y cambiar a labetalol o nifedipino",
-        "Cambiar a losartán",
-        "Suspender todo y vigilar"
+        "Continuar enalapril a la misma dosis",
+        "Cambiar a labetalol o nifedipino",
+        "Cambiar a losartán en el embarazo",
+        "Suspender todo y solo vigilar"
       ],
       "correcta": 1,
       "pista": "Los fármacos del sistema renina-angiotensina son teratogénicos.",
@@ -217,9 +217,9 @@
       "caso": "Hombre de 64 años llega con disnea súbita, estertores bilaterales y presión de 220/130 mmHg. Radiografía con edema pulmonar.",
       "pregunta": "¿Cómo se clasifica y cómo se trata?",
       "opciones": [
-        "Urgencia hipertensiva; antihipertensivo oral y alta",
-        "Emergencia hipertensiva; antihipertensivo intravenoso en hospital",
-        "HTA grado 2; iniciar tiazida",
+        "Urgencia hipertensiva; oral y alta",
+        "Emergencia hipertensiva; IV en hospital",
+        "HTA grado 2; iniciar tiazida y citar",
         "Crisis de ansiedad; benzodiacepina"
       ],
       "correcta": 1,
@@ -262,10 +262,10 @@
       "caso": "Hombre de 62 años con infarto previo. Disnea de medianos esfuerzos, ortopnea y edema. Se ausculta un tercer ruido. Ecocardiograma: FEVI 30 % con ventrículo izquierdo dilatado. NT-proBNP muy elevado.",
       "pregunta": "¿Qué esquema reduce la mortalidad en su caso?",
       "opciones": [
-        "Furosemida sola",
-        "ARNI (o IECA/ARA-II) + betabloqueador + antagonista mineralocorticoide + iSGLT2",
-        "Digoxina + nitratos",
-        "Calcioantagonista no dihidropiridínico"
+        "Furosemida sola a dosis altas",
+        "Los 4 pilares: ARNI, BB, ARM e iSGLT2",
+        "Digoxina + nitratos de por vida",
+        "Verapamilo o diltiazem diario"
       ],
       "correcta": 1,
       "pista": "Son los \"cuatro pilares\".",
@@ -293,9 +293,9 @@
       "pregunta": "¿Qué precaución es obligatoria?",
       "opciones": [
         "Darlos juntos la primera semana",
-        "Suspender el enalapril al menos 36 horas antes de iniciar sacubitril/valsartán",
-        "Suspender el betabloqueador",
-        "Iniciar a dosis máxima"
+        "Suspender enalapril 36 h antes",
+        "Suspender primero el betabloqueador",
+        "Iniciar el ARNI a dosis máxima"
       ],
       "correcta": 1,
       "pista": "Ambos aumentan la bradicinina.",
@@ -397,10 +397,10 @@
       "caso": "Hombre de 66 años con IAMCEST extenso. Presión 80/50 mmHg pese a líquidos, piel fría y sudorosa, oliguria y confusión. Índice cardiaco 1.8 L/min/m² y presión capilar pulmonar de 24 mmHg.",
       "pregunta": "¿Cuál es el diagnóstico y la conducta clave?",
       "opciones": [
-        "Choque hipovolémico; más líquidos",
-        "Choque cardiogénico; vasopresor/inotrópico y revascularización urgente",
-        "Choque séptico; antibiótico",
-        "Síncope vasovagal; posición de Trendelenburg"
+        "Hipovolémico; más líquidos IV",
+        "Cardiogénico; inotrópico y revascularizar",
+        "Séptico; antibiótico de amplio espectro",
+        "Vasovagal; posición de Trendelenburg"
       ],
       "correcta": 1,
       "pista": "Gasto bajo con congestión.",
@@ -412,10 +412,10 @@
       "caso": "Hombre de 58 años se desploma. No responde ni respira normalmente y no tiene pulso. Ya se iniciaron compresiones. El monitor del desfibrilador muestra fibrilación ventricular.",
       "pregunta": "¿Qué sigue?",
       "opciones": [
-        "Cardioversión sincronizada",
-        "Descarga no sincronizada (desfibrilación) y continuar RCP de inmediato",
-        "Atropina IV",
-        "Esperar a tener acceso IV"
+        "Cardioversión sincronizada a 100 J",
+        "Desfibrilar y seguir RCP de inmediato",
+        "Atropina 1 mg IV y reevaluar",
+        "Esperar acceso IV antes de actuar"
       ],
       "correcta": 1,
       "pista": "Ritmo desfibrilable sin pulso.",
@@ -427,9 +427,9 @@
       "caso": "Durante una reanimación, el monitor muestra asistolia confirmada en dos derivaciones.",
       "pregunta": "¿Cuál es la conducta correcta?",
       "opciones": [
-        "Desfibrilar a máxima energía",
-        "Continuar RCP de alta calidad y dar epinefrina 1 mg IV cada 3–5 min",
-        "Cardioversión sincronizada",
+        "Desfibrilar a la máxima energía",
+        "Seguir RCP y epinefrina 1 mg c/3–5 min",
+        "Cardioversión sincronizada urgente",
         "Suspender la reanimación de inmediato"
       ],
       "correcta": 1,

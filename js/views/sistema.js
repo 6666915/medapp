@@ -1,7 +1,7 @@
 import * as store from '../store.js';
 import * as nav from '../nav.js';
 import { h, esc, ico, barraNav } from '../ui.js';
-import { sistemas, sistema, barajar, todosLosCasos } from '../content.js';
+import { sistemas, sistema, barajar, todosLosCasos, elegir } from '../content.js';
 import { vistaQuiz } from './quiz.js';
 import { vistaQuienSoy } from './quiensoy.js';
 import { vistaFlash } from './flash.js';
@@ -32,7 +32,7 @@ export function vistaCasosLista() {
         }).join('')}
       </div>`;
     cont.querySelector('[data-mix]').addEventListener('click', async () => {
-      nav.abrir(vistaQuiz, { titulo: 'Casos mezclados', preguntas: barajar(await todosLosCasos()).slice(0, 10), modo: 'practica' });
+      nav.abrir(vistaQuiz, { titulo: 'Casos mezclados', preguntas: await elegir(await todosLosCasos(), 10), modo: 'practica' });
     });
     cont.querySelectorAll('[data-sis]').forEach((b) => b.addEventListener('click', () => nav.abrir(vistaSistema, b.dataset.sis)));
   }
@@ -48,6 +48,8 @@ export function vistaSistema(id) {
     el.querySelector('.nav-title').textContent = s.nombre;
     const r = store.estado().respuestas;
     const p = progreso(s.casos);
+    const nuevas = s.casos.filter((c) => !r[c.id]);
+    const falladas = s.casos.filter((c) => r[c.id] && r[c.id].ultima === false);
     cont.innerHTML = `
       <div class="card fila" style="gap:14px;background:${s.color}1A;border:2px solid ${s.color}55">
         <span class="fila" style="width:56px;height:56px;border-radius:18px;background:${s.color};color:#0D1117;justify-content:center;flex:none">${ico(s.icono, { size: 30, sw: 2.4 })}</span>
@@ -56,7 +58,11 @@ export function vistaSistema(id) {
           <div class="sub">${p.hechos}/${p.total} casos · ${s.quiensoy.length} ¿Quién soy? · ${s.flashcards.length} tarjetas</div>
         </div>
       </div>
-      <button class="btn" data-todo style="background:${s.color};box-shadow:0 5px 0 #0A0E13;color:#0D1117">${ico('play', { fill: true, size: 20 })}Practicar todos los casos</button>
+      <button class="btn" data-todo style="background:${s.color};box-shadow:0 5px 0 #0A0E13;color:#0D1117">${ico('play', { fill: true, size: 20 })}Ronda de 10 casos</button>
+      <div class="fila" style="gap:8px">
+        <button class="btn sec" data-ronda="nuevas" style="flex:1;font-size:15px;min-height:46px" ${nuevas.length ? '' : 'disabled'}>✨ No vistos (${nuevas.length})</button>
+        <button class="btn sec" data-ronda="falladas" style="flex:1;font-size:15px;min-height:46px" ${falladas.length ? '' : 'disabled'}>❌ Fallados (${falladas.length})</button>
+      </div>
       <div class="grid2">
         <button class="tile" data-quien style="background:#1D4ED8;box-shadow:0 5px 0 #1E3A8A;min-height:96px">${ico('pregunta', { size: 28 })}<b>¿Quién soy?</b></button>
         <button class="tile" data-flash style="background:#6D28D9;box-shadow:0 5px 0 #4C1D95;min-height:96px">${ico('cartas', { size: 28 })}<b>Flashcards</b></button>
@@ -73,7 +79,11 @@ export function vistaSistema(id) {
           </button>`;
         }).join('')}
       </div>`;
-    cont.querySelector('[data-todo]').addEventListener('click', () => nav.abrir(vistaQuiz, { titulo: s.nombre, preguntas: barajar(s.casos), modo: 'practica' }));
+    cont.querySelector('[data-todo]').addEventListener('click', async () => nav.abrir(vistaQuiz, { titulo: s.nombre, preguntas: await elegir(s.casos, 10), modo: 'practica' }));
+    cont.querySelectorAll('[data-ronda]').forEach((b) => b.addEventListener('click', () => {
+      const base = b.dataset.ronda === 'nuevas' ? nuevas : falladas;
+      nav.abrir(vistaQuiz, { titulo: b.dataset.ronda === 'nuevas' ? 'No vistos' : 'Fallados', preguntas: barajar(base).slice(0, 10), modo: 'practica' });
+    }));
     cont.querySelector('[data-quien]').addEventListener('click', () => nav.abrir(vistaQuienSoy, id));
     cont.querySelector('[data-flash]').addEventListener('click', () => nav.abrir(vistaFlash, { sistema: id, filtro: 'todas' }));
     cont.querySelectorAll('[data-caso]').forEach((b) => b.addEventListener('click', () => {

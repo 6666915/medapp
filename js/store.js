@@ -29,7 +29,17 @@ export const LOGROS = [
   { id: 'racha30', nombre: 'Llama azul', desc: 'Racha de 30 días', icono: '💙' },
   { id: 'quiensoy', nombre: 'Detective', desc: 'Adivina un ¿Quién soy? con 1 pista', icono: '🕵️' },
   { id: 'errores', nombre: 'Aprendí la lección', desc: 'Corrige 5 errores en Repaso', icono: '📚' },
-  { id: 'cofre', nombre: 'Buscador de tesoros', desc: 'Abre tu primer cofre', icono: '🎁' }
+  { id: 'cofre', nombre: 'Buscador de tesoros', desc: 'Abre tu primer cofre', icono: '🎁' },
+  { id: 'simulacro', nombre: 'Examinado', desc: 'Termina un simulacro', icono: '📝' },
+  { id: 'simulacro90', nombre: 'Promedio de 90', desc: '90 o más en un simulacro', icono: '🎓' },
+  { id: 'rayo', nombre: 'Rayo', desc: '15 puntos en Contrarreloj', icono: '⚡' },
+  { id: 'calculadora', nombre: 'Calculadora humana', desc: 'Todos los scores correctos', icono: '🧮' },
+  { id: 'protocolo', nombre: 'Protocolo impecable', desc: 'Ordena todos los manejos perfecto', icono: '📋' },
+  { id: 'paciente', nombre: 'Paciente salvado', desc: 'Todas las decisiones bien en un paciente', icono: '🚑' },
+  { id: 'lector', nombre: 'Ojo de cardiólogo', desc: 'Todos los estudios correctos', icono: '📈' },
+  { id: 'dominadas', nombre: 'Memoria de elefante', desc: 'Domina 10 errores con el repaso', icono: '🐘' },
+  { id: 'explorador', nombre: 'Explorador', desc: 'Juega 4 juegos distintos', icono: '🧭' },
+  { id: 'incansable', nombre: 'Incansable', desc: 'Juega 25 partidas', icono: '🏅' }
 ];
 
 function hoy(d = new Date()) {
@@ -60,7 +70,14 @@ function base() {
     logros: {},
     cofre: null,
     reto: null,
-    vistasFlash: {}
+    vistasFlash: {},
+    srs: {},
+    hoyVistas: { fecha: hoy(), ids: [] },
+    records: {},
+    juegos: {},
+    sonido: true,
+    recordatorio: null,
+    accesorio: null
   };
 }
 
@@ -148,8 +165,32 @@ export function sumarXP(n) {
   guardar();
 }
 
+const CAJAS = [1, 3, 7];
+function enDias(n) { const d = new Date(); d.setDate(d.getDate() + n); return hoy(d); }
+
+export function vistaHoy(id) {
+  if (s.hoyVistas.fecha !== hoy()) s.hoyVistas = { fecha: hoy(), ids: [] };
+  if (!s.hoyVistas.ids.includes(id)) s.hoyVistas.ids.push(id);
+}
+
+export function prioridad(id) {
+  const vistaH = s.hoyVistas.fecha === hoy() && s.hoyVistas.ids.includes(id);
+  const r = s.respuestas[id];
+  return (vistaH ? 4 : 0) + (r ? (r.ultima ? 2 : 1) : 0);
+}
+
+export function erroresPendientes() {
+  const f = hoy();
+  return s.errores.filter((id) => !s.srs[id] || s.srs[id].prox <= f);
+}
+export function proximoRepaso() {
+  const f = s.errores.map((id) => s.srs[id]?.prox).filter(Boolean).sort();
+  return f[0] || null;
+}
+
 export function registrarRespuesta(id, ok, { modo = 'practica', combo = 0 } = {}) {
   tick();
+  vistaHoy(id);
   const r = s.respuestas[id] || { bien: 0, mal: 0 };
   ok ? r.bien++ : r.mal++;
   r.ultima = ok;
@@ -160,13 +201,20 @@ export function registrarRespuesta(id, ok, { modo = 'practica', combo = 0 } = {}
     if (s.correctasTotal >= 10) logro('diez');
     if (s.correctasTotal >= 50) logro('cincuenta');
     if (combo >= 5) logro('combo5');
-    if (modo === 'repaso' && s.errores.includes(id)) {
-      s.errores = s.errores.filter((e) => e !== id);
+    if ((modo === 'repaso' || modo === 'rescate') && s.errores.includes(id)) {
+      const caja = (s.srs[id]?.caja ?? -1) + 1;
       s.corregidos++;
       if (s.corregidos >= 5) logro('errores');
+      if (caja >= CAJAS.length) {
+        s.errores = s.errores.filter((e) => e !== id);
+        delete s.srs[id];
+        s.dominadas = (s.dominadas || 0) + 1;
+        if (s.dominadas >= 10) logro('dominadas');
+      } else s.srs[id] = { caja, prox: enDias(CAJAS[caja]) };
     }
-  } else if (!s.errores.includes(id)) {
-    s.errores = [...s.errores, id];
+  } else {
+    if (!s.errores.includes(id)) s.errores = [...s.errores, id];
+    s.srs[id] = { caja: -1, prox: modo === 'repaso' ? enDias(1) : hoy() };
   }
   guardar();
 }
@@ -217,8 +265,8 @@ export function abrirCofre() {
 }
 
 export function retoHoy() { return s.reto && s.reto.fecha === hoy() ? s.reto : null; }
-export function terminarReto(aciertos, total) {
-  s.reto = { fecha: hoy(), aciertos, total };
+export function terminarReto(aciertos, total, marcas = []) {
+  s.reto = { fecha: hoy(), aciertos, total, marcas };
   logro('reto');
   if (aciertos === total) logro('reto-perfecto');
   guardar();
@@ -241,3 +289,20 @@ export function semana() {
 }
 
 export function reiniciar() { s = base(); guardar(); }
+
+export function record(juego, valor) {
+  const prev = s.records[juego] || 0;
+  if (valor > prev) { s.records[juego] = valor; guardar(); return true; }
+  return false;
+}
+export function contarJuego(juego) {
+  s.juegos[juego] = (s.juegos[juego] || 0) + 1;
+  const total = Object.values(s.juegos).reduce((a, b) => a + b, 0);
+  const tipos = Object.keys(s.juegos).length;
+  if (tipos >= 4) logro('explorador');
+  if (total >= 25) logro('incansable');
+  guardar();
+}
+export function darLogro(id) { logro(id); guardar(); }
+export function setOpcion(k, v) { s[k] = v; guardar(); }
+export function primerReto() { return !s.reto && !s.logros.reto; }

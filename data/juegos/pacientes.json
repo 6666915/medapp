@@ -1,0 +1,460 @@
+{
+ "pacientes": [
+  {
+   "id": "pac-01",
+   "titulo": "Dolor de pecho en la madrugada",
+   "sistema": "cardio",
+   "intro": "Hombre de 61 años, fumador y diabético, llega a urgencias a las 3 am con dolor opresivo retroesternal de 50 minutos, irradiado al brazo izquierdo, con diaforesis.",
+   "cierre": "IAM anterior con elevación del ST tratado con angioplastia primaria. Al alta: aspirina + P2Y12 por 12 meses, estatina de alta intensidad, betabloqueador, IECA y rehabilitación cardiaca.",
+   "etapas": [
+    {
+     "dato": "Llega con PA 138/84, FC 96, SatO₂ 97 %.",
+     "pregunta": "¿Qué haces primero?",
+     "opciones": [
+      "ECG de 12 derivaciones en < 10 min",
+      "Troponina y esperar resultado",
+      "Radiografía de tórax",
+      "Prueba de esfuerzo"
+     ],
+     "correcta": 0,
+     "explicacion": "El ECG en los primeros 10 minutos define si es IAMCEST y cambia todo el manejo; no se espera la troponina para decidir reperfusión."
+    },
+    {
+     "dato": "ECG: elevación del ST de 3 mm en V1–V4.",
+     "pregunta": "¿Qué arteria es la responsable más probable?",
+     "opciones": [
+      "Coronaria derecha",
+      "Descendente anterior",
+      "Circunfleja",
+      "Tronco común"
+     ],
+     "correcta": 1,
+     "explicacion": "V1–V4 corresponde a la cara anterior: descendente anterior."
+    },
+    {
+     "dato": "Su SatO₂ es de 97 %.",
+     "pregunta": "¿Cuál de estos NO está indicado?",
+     "opciones": [
+      "Aspirina 300 mg masticada",
+      "Oxígeno suplementario",
+      "Inhibidor P2Y12",
+      "Anticoagulación"
+     ],
+     "correcta": 1,
+     "explicacion": "El oxígeno solo se da si la SatO₂ es < 90 %; con saturación normal no aporta beneficio."
+    },
+    {
+     "dato": "El hospital tiene sala de hemodinamia disponible en 40 minutos.",
+     "pregunta": "¿Cuál es la reperfusión de elección?",
+     "opciones": [
+      "Fibrinólisis inmediata",
+      "Angioplastia primaria",
+      "Cirugía de revascularización",
+      "Esperar troponinas seriadas"
+     ],
+     "correcta": 1,
+     "explicacion": "Si la angioplastia primaria se puede hacer en ≤ 90–120 minutos, es de elección sobre la fibrinólisis."
+    }
+   ]
+  },
+  {
+   "id": "pac-02",
+   "titulo": "La niña que respira rápido",
+   "sistema": "endo",
+   "intro": "Adolescente de 15 años, previamente sana, traída por su mamá por 3 días de vómito, dolor abdominal y \"respiración muy profunda\". Bajó 5 kg en el último mes y tiene mucha sed.",
+   "cierre": "Debut de diabetes tipo 1 con cetoacidosis grave complicada con edema cerebral. Requiere insulina basal-bolo de por vida y educación en diabetes.",
+   "etapas": [
+    {
+     "dato": "Glucosa capilar: \"HI\" (> 500).",
+     "pregunta": "¿Qué estudios confirman tu sospecha principal?",
+     "opciones": [
+      "Gasometría, cetonas y electrolitos",
+      "Ultrasonido abdominal",
+      "TAC de cráneo",
+      "Amilasa y lipasa solamente"
+     ],
+     "correcta": 0,
+     "explicacion": "Sospecha de cetoacidosis diabética como debut de DM1: se confirma con acidosis (gasometría), cetonemia y electrolitos."
+    },
+    {
+     "dato": "pH 7.08, HCO₃⁻ 6, β-hidroxibutirato 6.2 mmol/L, K⁺ 5.4, Na⁺ 131.",
+     "pregunta": "¿Cuál es el primer tratamiento?",
+     "opciones": [
+      "Insulina IV en bolo",
+      "Solución salina 0.9 % IV",
+      "Bicarbonato IV",
+      "Potasio IV"
+     ],
+     "correcta": 1,
+     "explicacion": "Primero volumen. Con K⁺ ≥ 3.5 la insulina puede iniciarse después del primer bolo de líquidos. En niños los líquidos se dan con cautela por riesgo de edema cerebral."
+    },
+    {
+     "dato": "Tras 6 horas de tratamiento, la paciente refiere cefalea intensa y se vuelve somnolienta. Hay bradicardia.",
+     "pregunta": "¿Qué complicación sospechas?",
+     "opciones": [
+      "Hipoglucemia",
+      "Edema cerebral",
+      "Hipokalemia",
+      "Meningitis"
+     ],
+     "correcta": 1,
+     "explicacion": "El edema cerebral es la complicación más temida de la CAD pediátrica. Se trata con manitol o salina hipertónica y reducir el ritmo de líquidos."
+    },
+    {
+     "dato": "Ya resuelta la CAD, la mamá pregunta qué tipo de diabetes es.",
+     "pregunta": "¿Qué estudio apoya DM1?",
+     "opciones": [
+      "HbA1c",
+      "Anticuerpos anti-GAD (y péptido C bajo)",
+      "Curva de tolerancia a la glucosa",
+      "Perfil de lípidos"
+     ],
+     "correcta": 1,
+     "explicacion": "Los autoanticuerpos (anti-GAD, anti-IA2, anti-ZnT8) con péptido C bajo confirman el origen autoinmune."
+    }
+   ]
+  },
+  {
+   "id": "pac-03",
+   "titulo": "El cirrótico confundido",
+   "sistema": "hepato",
+   "intro": "Hombre de 58 años con cirrosis alcohólica conocida. Su esposa lo trae porque desde ayer está confundido y \"más amarillo\". Tiene el abdomen distendido.",
+   "cierre": "Cirrosis descompensada con PBE, encefalopatía y síndrome hepatorrenal. Al alta: profilaxis secundaria de PBE, lactulosa ± rifaximina, abstinencia y referencia a trasplante.",
+   "etapas": [
+    {
+     "dato": "Asterixis presente, febrícula de 37.9 °C, abdomen con ascitis moderada, dolor difuso leve.",
+     "pregunta": "¿Qué estudio NO puede faltar?",
+     "opciones": [
+      "TAC de cráneo",
+      "Paracentesis diagnóstica",
+      "Endoscopia",
+      "Biopsia hepática"
+     ],
+     "correcta": 1,
+     "explicacion": "Todo cirrótico con ascitis que se hospitaliza (más si tiene fiebre o encefalopatía) necesita paracentesis diagnóstica para descartar PBE."
+    },
+    {
+     "dato": "Líquido de ascitis: 620 PMN/mm³.",
+     "pregunta": "¿Cuál es el tratamiento?",
+     "opciones": [
+      "Esperar el cultivo",
+      "Ceftriaxona IV + albúmina IV",
+      "Paracentesis evacuadora",
+      "Metronidazol oral"
+     ],
+     "correcta": 1,
+     "explicacion": "PMN ≥ 250 = PBE. Cefalosporina de 3.ª generación y albúmina los días 1 y 3 para prevenir el síndrome hepatorrenal."
+    },
+    {
+     "dato": "Para la encefalopatía:",
+     "pregunta": "¿Qué indicas?",
+     "opciones": [
+      "Restricción total de proteínas",
+      "Lactulosa hasta 2–3 evacuaciones blandas",
+      "Lorazepam para la agitación",
+      "Neomicina de por vida"
+     ],
+     "correcta": 1,
+     "explicacion": "Lactulosa es la primera línea; se agrega rifaximina para prevenir recurrencias. No se restringen las proteínas ni se dan benzodiacepinas."
+    },
+    {
+     "dato": "Al día 3 la creatinina sube de 1.0 a 2.3 mg/dL, sodio urinario < 10, sin proteinuria y sin respuesta a albúmina.",
+     "pregunta": "¿Qué es y cómo se trata?",
+     "opciones": [
+      "NTA; diálisis",
+      "Síndrome hepatorrenal; terlipresina + albúmina",
+      "Nefritis por cefalosporina; esteroides",
+      "Uropatía obstructiva; sonda"
+     ],
+     "correcta": 1,
+     "explicacion": "Síndrome hepatorrenal: falla renal funcional en cirrosis avanzada. Terlipresina + albúmina y valorar trasplante hepático."
+    }
+   ]
+  },
+  {
+   "id": "pac-04",
+   "titulo": "Fiebre y tos en el abuelo",
+   "sistema": "neumo",
+   "intro": "Hombre de 79 años, con EPOC, que llega con 3 días de fiebre, tos con flemas verdes y disnea. Su hija dice que hoy \"no se ubica\".",
+   "cierre": "Neumonía grave en paciente con EPOC, con insuficiencia respiratoria hipercápnica manejada con VMNI.",
+   "etapas": [
+    {
+     "dato": "FR 32, PA 96/58, BUN 28 mg/dL, confundido. Rx con consolidación basal derecha.",
+     "pregunta": "¿Cuál es su CURB-65?",
+     "opciones": [
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "correcta": 2,
+     "explicacion": "Confusión (1) + BUN > 19 (1) + FR ≥ 30 (1) + PAD ≤ 60 (1) + edad ≥ 65 (1) = 5. Neumonía grave: hospitalizar y valorar UCI."
+    },
+    {
+     "dato": "Se hospitaliza en piso, sin factores de riesgo para MRSA ni Pseudomonas.",
+     "pregunta": "¿Qué esquema empírico es adecuado?",
+     "opciones": [
+      "Amoxicilina oral",
+      "Ceftriaxona IV + azitromicina",
+      "Vancomicina + meropenem",
+      "Oseltamivir solo"
+     ],
+     "correcta": 1,
+     "explicacion": "NAC hospitalizada sin riesgo de MRSA/Pseudomonas: betalactámico + macrólido (o fluoroquinolona respiratoria sola)."
+    },
+    {
+     "dato": "A las 12 h: gasometría pH 7.30, PaCO₂ 62, está más somnoliento pero protege la vía aérea.",
+     "pregunta": "¿Qué soporte das?",
+     "opciones": [
+      "Oxígeno al 100 % con mascarilla",
+      "Ventilación no invasiva (BiPAP)",
+      "Ninguno",
+      "Traqueostomía"
+     ],
+     "correcta": 1,
+     "explicacion": "Acidosis respiratoria hipercápnica en EPOC: VMNI. El oxígeno se titula a 88–92 % para no empeorar la hipercapnia."
+    },
+    {
+     "dato": "Mejora y se va de alta a los 6 días.",
+     "pregunta": "¿Qué vacunas le recomiendas?",
+     "opciones": [
+      "Ninguna, ya tuvo neumonía",
+      "Influenza anual y neumococo (y VSR por edad)",
+      "Solo BCG",
+      "Hepatitis A"
+     ],
+     "correcta": 1,
+     "explicacion": "Adultos ≥ 65 y con EPOC: influenza anual, neumococo y, por edad, VSR; también COVID según esquema vigente."
+    }
+   ]
+  },
+  {
+   "id": "pac-05",
+   "titulo": "Dolor en el epigastrio tras la fiesta",
+   "sistema": "gastro",
+   "intro": "Mujer de 44 años con obesidad que llega con dolor epigástrico intenso irradiado en cinturón y vómito, que inició tras una cena abundante.",
+   "cierre": "Pancreatitis aguda biliar leve. Colecistectomía antes del alta.",
+   "etapas": [
+    {
+     "dato": "Lipasa 5 veces el límite superior.",
+     "pregunta": "¿Necesitas TAC para el diagnóstico?",
+     "opciones": [
+      "Sí, siempre",
+      "No, ya cumple 2 de 3 criterios",
+      "Sí, porque la lipasa no es confiable",
+      "No, pero necesita CPRE"
+     ],
+     "correcta": 1,
+     "explicacion": "Dolor típico + lipasa ≥ 3× = pancreatitis (Atlanta). La TAC se reserva para duda diagnóstica o si no mejora después de 72 h."
+    },
+    {
+     "dato": "Ultrasonido: colelitiasis con colédoco de 5 mm. Triglicéridos normales, sin alcohol.",
+     "pregunta": "¿Cuál es la causa?",
+     "opciones": [
+      "Alcohol",
+      "Litiasis biliar",
+      "Hipertrigliceridemia",
+      "Fármacos"
+     ],
+     "correcta": 1,
+     "explicacion": "La litiasis biliar es la causa más común de pancreatitis aguda."
+    },
+    {
+     "dato": "Está estable, sin falla orgánica.",
+     "pregunta": "¿Cómo la hidratas y alimentas?",
+     "opciones": [
+      "Líquidos agresivos y ayuno 7 días",
+      "Ringer lactato moderado y comer cuando tolere",
+      "Nutrición parenteral",
+      "Ayuno hasta normalizar la lipasa"
+     ],
+     "correcta": 1,
+     "explicacion": "Hidratación moderada (estudio WATERFALL) y alimentación oral temprana. No hace falta esperar a que baje la lipasa."
+    },
+    {
+     "dato": "Mejora al día 3. No tuvo colangitis.",
+     "pregunta": "¿Cuándo se hace la colecistectomía?",
+     "opciones": [
+      "En 6 meses",
+      "En el mismo internamiento",
+      "Nunca, si ya mejoró",
+      "Solo si vuelve a pasar"
+     ],
+     "correcta": 1,
+     "explicacion": "En pancreatitis biliar leve, colecistectomía en el mismo internamiento para evitar recurrencias. La CPRE urgente solo si hay colangitis u obstrucción persistente."
+    }
+   ]
+  },
+  {
+   "id": "pac-06",
+   "titulo": "La paciente que no se recupera del parto",
+   "sistema": "endogine",
+   "intro": "Mujer de 30 años que hace 3 meses tuvo un parto complicado con hemorragia masiva que requirió transfusión de 6 paquetes. Desde entonces está muy cansada.",
+   "cierre": "Síndrome de Sheehan con panhipopituitarismo. Reemplazo de por vida y educación sobre la dosis de estrés.",
+   "etapas": [
+    {
+     "dato": "No pudo amamantar porque \"nunca le bajó la leche\". No ha vuelto a menstruar.",
+     "pregunta": "¿Qué sospechas?",
+     "opciones": [
+      "Depresión posparto",
+      "Síndrome de Sheehan",
+      "Síndrome de Asherman",
+      "Prolactinoma"
+     ],
+     "correcta": 1,
+     "explicacion": "Necrosis hipofisaria tras hemorragia posparto: la falta de lactancia es el primer dato."
+    },
+    {
+     "dato": "Cortisol matutino bajo, TSH baja-normal con T4 libre baja, prolactina baja.",
+     "pregunta": "¿Qué hormona repones PRIMERO?",
+     "opciones": [
+      "Levotiroxina",
+      "Hidrocortisona",
+      "Estrógenos",
+      "Hormona de crecimiento"
+     ],
+     "correcta": 1,
+     "explicacion": "Siempre primero el glucocorticoide: dar levotiroxina antes puede precipitar una crisis suprarrenal."
+    },
+    {
+     "dato": "Ya con hidrocortisona y levotiroxina.",
+     "pregunta": "¿Cómo ajustas la levotiroxina?",
+     "opciones": [
+      "Con la TSH",
+      "Con la T4 libre",
+      "Con la prolactina",
+      "No se ajusta"
+     ],
+     "correcta": 1,
+     "explicacion": "En hipotiroidismo central la TSH no sirve: se ajusta con T4 libre."
+    },
+    {
+     "dato": "Le explicas el plan para enfermedades agudas.",
+     "pregunta": "¿Qué le indicas si tiene fiebre?",
+     "opciones": [
+      "Suspender la hidrocortisona",
+      "Duplicar o triplicar la dosis de hidrocortisona",
+      "Tomar solo paracetamol",
+      "Doblar la levotiroxina"
+     ],
+     "correcta": 1,
+     "explicacion": "Reglas de días de enfermedad: aumentar la dosis de glucocorticoide; si vomita, hidrocortisona inyectada y acudir a urgencias."
+    }
+   ]
+  },
+  {
+   "id": "pac-07",
+   "titulo": "El sodio que no sube",
+   "sistema": "nefro",
+   "intro": "Mujer de 72 años que toma sertralina desde hace 2 meses. Llega por náusea, marcha inestable y confusión leve. Sin convulsiones.",
+   "cierre": "SIADH por ISRS. Corrección lenta y cambio de antidepresivo.",
+   "etapas": [
+    {
+     "dato": "Na⁺ 117 mEq/L, euvolémica.",
+     "pregunta": "¿Qué estudios pides para clasificar la hiponatremia?",
+     "opciones": [
+      "Osmolaridad sérica y urinaria y sodio urinario",
+      "TAC de abdomen",
+      "Biopsia renal",
+      "Solo repetir el sodio"
+     ],
+     "correcta": 0,
+     "explicacion": "Primero confirmar que es hipotónica (osmolaridad sérica) y luego ver la respuesta renal (osmolaridad y sodio urinarios), además de TSH y cortisol."
+    },
+    {
+     "dato": "Osm sérica 248, Osm urinaria 510, Na urinario 60. TSH y cortisol normales.",
+     "pregunta": "¿Diagnóstico?",
+     "opciones": [
+      "Polidipsia primaria",
+      "SIADH",
+      "Hipovolemia",
+      "Insuficiencia cardiaca"
+     ],
+     "correcta": 1,
+     "explicacion": "Hiponatremia hipotónica euvolémica con orina concentrada = SIADH; aquí probablemente por el ISRS."
+    },
+    {
+     "dato": "Sus síntomas son moderados.",
+     "pregunta": "¿Cuánto puedes subir el sodio en 24 h?",
+     "opciones": [
+      "Hasta 20 mEq/L",
+      "Máximo 8–10 mEq/L",
+      "Lo que sea necesario",
+      "Nada, solo observar"
+     ],
+     "correcta": 1,
+     "explicacion": "Hiponatremia crónica: máximo 8–10 mEq/L en 24 h para evitar la desmielinización osmótica."
+    },
+    {
+     "dato": "Además de suspender la sertralina,",
+     "pregunta": "¿cuál es el tratamiento de base?",
+     "opciones": [
+      "Salina 0.9 % a chorro",
+      "Restricción de líquidos",
+      "Furosemida sola",
+      "Desmopresina"
+     ],
+     "correcta": 1,
+     "explicacion": "En SIADH la base es la restricción de líquidos; luego tabletas de sal, urea o vaptanes. La salina isotónica puede empeorar el sodio."
+    }
+   ]
+  },
+  {
+   "id": "pac-08",
+   "titulo": "Disnea súbita tras el vuelo",
+   "sistema": "neumo",
+   "intro": "Mujer de 34 años que toma anticonceptivos orales y regresó ayer de un vuelo de 12 horas. Presenta disnea súbita y dolor pleurítico.",
+   "cierre": "TEP provocado (estrógenos + vuelo largo) tratado con anticoagulante oral directo por 3 meses.",
+   "etapas": [
+    {
+     "dato": "FC 112, SatO₂ 92 %, PA 124/78. Pantorrilla izquierda edematosa y dolorosa. TEP es el diagnóstico más probable.",
+     "pregunta": "¿Cuál es su Wells?",
+     "opciones": [
+      "3",
+      "6",
+      "7.5",
+      "9"
+     ],
+     "correcta": 2,
+     "explicacion": "Signos de TVP (3) + TEP más probable (3) + FC > 100 (1.5) = 7.5 → TEP probable."
+    },
+    {
+     "dato": "Con Wells de 7.5:",
+     "pregunta": "¿Qué sigue?",
+     "opciones": [
+      "Dímero D",
+      "AngioTAC pulmonar",
+      "Gammagrama V/Q siempre",
+      "Alta con analgésico"
+     ],
+     "correcta": 1,
+     "explicacion": "Con probabilidad alta se va directo a angioTAC; el dímero D solo sirve para descartar en probabilidad baja."
+    },
+    {
+     "dato": "AngioTAC: trombo en arterias segmentarias. Estable, sin datos de disfunción del VD.",
+     "pregunta": "¿Tratamiento?",
+     "opciones": [
+      "Trombólisis",
+      "Anticoagulación (por ejemplo, rivaroxabán o apixabán)",
+      "Filtro de vena cava",
+      "Solo aspirina"
+     ],
+     "correcta": 1,
+     "explicacion": "TEP estable: anticoagulación; los anticoagulantes orales directos son de elección. La trombólisis es para TEP con inestabilidad."
+    },
+    {
+     "dato": "Fue un TEP provocado por un factor transitorio.",
+     "pregunta": "¿Cuánto tiempo anticoagulas y qué haces con los anticonceptivos?",
+     "opciones": [
+      "Toda la vida y seguir el anticonceptivo",
+      "3 meses y cambiar a un método sin estrógenos",
+      "2 semanas",
+      "6 meses y doble anticonceptivo"
+     ],
+     "correcta": 1,
+     "explicacion": "TEP provocado por factor transitorio: 3 meses. Los estrógenos están contraindicados: DIU o método solo con progestágeno."
+    }
+   ]
+  }
+ ]
+}

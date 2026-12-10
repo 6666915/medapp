@@ -53,8 +53,8 @@
       "pregunta": "¿Cuál es el tratamiento actual?",
       "opciones": [
         "Interferón pegilado + ribavirina",
-        "Antivirales de acción directa pangenotípicos (sofosbuvir/velpatasvir 12 semanas)",
-        "Telaprevir + ribavirina",
+        "Sofosbuvir/velpatasvir 12 semanas",
+        "Telaprevir + ribavirina 48 semanas",
         "No tratar si no tiene cirrosis"
       ],
       "correcta": 1,
@@ -82,10 +82,10 @@
       "caso": "Hombre de 35 años con hepatitis B crónica que presenta un empeoramiento súbito de su hepatitis.",
       "pregunta": "¿Qué virus solo puede infectar si ya existe hepatitis B?",
       "opciones": [
-        "Hepatitis A",
+        "Hepatitis A (fecal-oral)",
         "Hepatitis D (delta)",
-        "Hepatitis E",
-        "Hepatitis G"
+        "Hepatitis E (agua)",
+        "Hepatitis G (GBV-C)"
       ],
       "correcta": 1,
       "pista": "Virus defectuoso que usa el HBsAg.",
@@ -98,9 +98,9 @@
       "pregunta": "¿Cuál es el siguiente paso?",
       "opciones": [
         "Biopsia hepática a todos",
-        "Elastografía (FibroScan) para estimar la fibrosis",
+        "Elastografía (FibroScan)",
         "Nada, el hígado graso es benigno",
-        "Iniciar interferón"
+        "Iniciar interferón alfa"
       ],
       "correcta": 1,
       "pista": "FIB-4 en zona indeterminada (1.3–2.67).",
@@ -127,10 +127,10 @@
       "caso": "Hombre de 60 años con cirrosis y ascitis que presenta fiebre, dolor abdominal leve y confusión. Paracentesis con 480 PMN/mm³ y cultivo pendiente.",
       "pregunta": "¿Cuál es el tratamiento?",
       "opciones": [
-        "Esperar al cultivo",
-        "Cefotaxima o ceftriaxona IV + albúmina IV (días 1 y 3)",
+        "Esperar al cultivo del líquido",
+        "Ceftriaxona IV + albúmina",
         "Paracentesis evacuadora sola",
-        "Cirugía urgente"
+        "Laparotomía exploradora urgente"
       ],
       "correcta": 1,
       "pista": "PMN ≥ 250 = PBE.",
@@ -142,10 +142,10 @@
       "caso": "Mujer de 62 años con cirrosis, confusión, somnolencia y asterixis tras un episodio de estreñimiento.",
       "pregunta": "¿Cuál es el tratamiento de primera línea?",
       "opciones": [
-        "Lactulosa (2–3 evacuaciones blandas al día)",
+        "Lactulosa",
         "Restricción total de proteínas",
-        "Benzodiacepinas",
-        "Neomicina de por vida"
+        "Benzodiacepinas para la agitación",
+        "Neomicina oral de por vida"
       ],
       "correcta": 0,
       "pista": "Atrapa amonio en el colon.",
@@ -158,9 +158,9 @@
       "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
       "opciones": [
         "Necrosis tubular aguda; diálisis",
-        "Síndrome hepatorrenal (LRA-SHR); terlipresina + albúmina",
-        "Glomerulonefritis; esteroides",
-        "Uropatía obstructiva; sonda"
+        "Hepatorrenal; terlipresina + albúmina",
+        "Glomerulonefritis; esteroides IV",
+        "Uropatía obstructiva; sonda Foley"
       ],
       "correcta": 1,
       "pista": "Riñón estructuralmente sano que no responde a volumen.",
@@ -232,10 +232,10 @@
       "caso": "Hombre de 63 años con cirrosis por hepatitis C. En su ultrasonido de vigilancia aparece un nódulo de 3 cm. La TAC trifásica muestra hiperrealce en fase arterial y lavado en fase venosa portal.",
       "pregunta": "¿Se necesita biopsia para diagnosticar hepatocarcinoma?",
       "opciones": [
-        "Sí, siempre",
-        "No: en un cirrótico, la imagen típica (LI-RADS 5) es diagnóstica",
-        "No, basta la AFP",
-        "Sí, y además PET"
+        "Sí, siempre hay que biopsiar",
+        "No: la imagen típica es diagnóstica",
+        "No, con la AFP alta es suficiente",
+        "Sí, y además se necesita un PET"
       ],
       "correcta": 1,
       "pista": "Patrón de realce típico.",
@@ -247,17 +247,109 @@
       "caso": "Hombre de 45 años con consumo intenso de alcohol durante años. Ictericia de 3 semanas, fiebre baja, hepatomegalia dolorosa. AST 240, ALT 95, bilirrubina 9 mg/dL. Función discriminante de Maddrey de 48.",
       "pregunta": "¿Cuál es el tratamiento además de suspender el alcohol?",
       "opciones": [
-        "Ninguno",
-        "Prednisolona 40 mg al día por 28 días (si no hay infección ni sangrado activo)",
-        "Interferón",
-        "Colecistectomía"
+        "Ninguno, solo abstinencia",
+        "Prednisolona 40 mg por 28 días",
+        "Interferón alfa por 6 meses",
+        "Pentoxifilina como única opción"
       ],
       "correcta": 1,
       "pista": "Maddrey ≥ 32 = grave.",
       "explicacion": "Hepatitis alcohólica: AST/ALT > 2 con AST < 400, ictericia y fiebre. Si es grave (Maddrey ≥ 32 o MELD > 20): prednisolona 40 mg/día por 28 días, tras descartar infección y sangrado; se evalúa la respuesta con el score de Lille al día 7. Lo fundamental es la abstinencia y la nutrición."
+    },
+    {
+      "id": "gastro-c03",
+      "titulo": "Hierro de más",
+      "caso": "Hombre de 50 años con fatiga, artralgias en 2.ª y 3.ª metacarpofalángicas, piel bronceada y diabetes de reciente diagnóstico. Saturación de transferrina 68 %, ferritina 1,500 ng/mL.",
+      "pregunta": "¿Qué estudio confirma el diagnóstico más probable?",
+      "opciones": [
+        "Ceruloplasmina sérica",
+        "Prueba genética del gen HFE (C282Y)",
+        "Alfafetoproteína",
+        "Anticuerpos antimitocondriales"
+      ],
+      "correcta": 1,
+      "pista": "Piel bronceada + diabetes = 'diabetes bronceada'.",
+      "explicacion": "Hemocromatosis hereditaria: el tamizaje es saturación de transferrina > 45 % con ferritina elevada; se confirma con la mutación HFE (C282Y homocigota). El tratamiento son flebotomías periódicas."
+    },
+    {
+      "id": "gastro-c04",
+      "titulo": "Joven con temblor y hepatitis",
+      "caso": "Mujer de 19 años con hepatitis de causa no aclarada, temblor, cambios de conducta y un anillo café-dorado en la periferia de la córnea.",
+      "pregunta": "¿Qué perfil de laboratorio esperas?",
+      "opciones": [
+        "Ceruloplasmina baja y cobre urinario alto",
+        "Ceruloplasmina alta y cobre urinario bajo",
+        "Saturación de transferrina > 45 %",
+        "Alfafetoproteína muy elevada"
+      ],
+      "correcta": 0,
+      "pista": "El anillo es de Kayser-Fleischer.",
+      "explicacion": "Enfermedad de Wilson: falla en la excreción biliar de cobre (gen ATP7B). Ceruloplasmina baja, cobre urinario de 24 h elevado y anillo de Kayser-Fleischer. El cobre sérico total puede ser variable, por eso no es la mejor prueba. Tratamiento: quelantes (penicilamina, trientina) y zinc."
+    },
+    {
+      "id": "gastro-c05",
+      "titulo": "Nódulo en el cirrótico",
+      "caso": "Hombre de 63 años con cirrosis por hepatitis C. En su ultrasonido de vigilancia aparece un nódulo hepático nuevo de 3 cm.",
+      "pregunta": "¿Qué marcador tumoral se asocia al tumor más probable?",
+      "opciones": [
+        "CA 19-9",
+        "Antígeno carcinoembrionario",
+        "Alfafetoproteína (AFP)",
+        "CA-125"
+      ],
+      "correcta": 2,
+      "pista": "Carcinoma hepatocelular.",
+      "explicacion": "El hepatocarcinoma se asocia a AFP. Ojo: el diagnóstico en un cirrótico se hace con imagen dinámica (TC o RM con contraste: hiperrealce arterial con lavado). CA 19-9 se asocia a páncreas y vía biliar; ACE a colon."
+    },
+    {
+      "id": "gastro-c14",
+      "titulo": "Várices que sangran",
+      "caso": "Hombre de 54 años con cirrosis alcohólica que llega con hematemesis abundante, PA 88/55 y FC 118.",
+      "pregunta": "Además de reanimación, ¿qué debes iniciar antes de la endoscopia?",
+      "opciones": [
+        "Omeprazol IV en bolo solo",
+        "Octreotida + ceftriaxona",
+        "Propranolol IV en infusión",
+        "Plasma fresco hasta INR normal"
+      ],
+      "correcta": 1,
+      "pista": "Vasoactivo y antibiótico.",
+      "explicacion": "Hemorragia variceal: vasoactivo (octreotida o terlipresina), ceftriaxona profiláctica (reduce infecciones y mortalidad) y transfusión restrictiva (Hb meta 7–8 g/dL; transfundir de más aumenta la presión portal). Endoscopia en las primeras 12 h con ligadura. Si falla: TIPS. Profilaxis secundaria: betabloqueador no selectivo (propranolol o carvedilol) + ligadura."
     }
   ],
   "quiensoy": [
+    {
+      "id": "gastro-q01",
+      "respuesta": "Enfermedad de Wilson",
+      "pistas": [
+        "Soy genética y me manifiesto en jóvenes.",
+        "Afecto el hígado y el cerebro.",
+        "Bajo la ceruloplasmina.",
+        "Dejo un anillo de Kayser-Fleischer en tu córnea."
+      ],
+      "opciones": [
+        "Hemocromatosis",
+        "Enfermedad de Wilson",
+        "Hepatitis autoinmune",
+        "Déficit de alfa-1 antitripsina"
+      ]
+    },
+    {
+      "id": "gastro-q02",
+      "respuesta": "Hemocromatosis hereditaria",
+      "pistas": [
+        "Me acumulo en hígado, páncreas, corazón y piel.",
+        "Te pongo bronceado y te doy diabetes.",
+        "Mi saturación de transferrina es mayor a 45 %.",
+        "Me quitan con flebotomías."
+      ],
+      "opciones": [
+        "Hemocromatosis hereditaria",
+        "Enfermedad de Wilson",
+        "Porfiria",
+        "Talasemia"
+      ]
+    },
     {
       "id": "hepato-q01",
       "respuesta": "Hepatitis C",
@@ -343,6 +435,12 @@
       "tipo": "mnemotecnia",
       "frente": "Hepatocarcinoma: vigilancia",
       "reverso": "Cirrosis (o VHB de alto riesgo) → ultrasonido ± AFP cada 6 meses.\nTAC/RM: realce arterial + lavado = diagnóstico sin biopsia."
+    },
+    {
+      "id": "gastro-f03",
+      "tipo": "concepto",
+      "frente": "Wilson vs hemocromatosis",
+      "reverso": "Wilson: cobre; ceruloplasmina ↓, cobre urinario ↑, anillo de Kayser-Fleischer, jóvenes.\nHemocromatosis: hierro; saturación de transferrina > 45 %, ferritina ↑, gen HFE, flebotomías."
     }
   ]
 }

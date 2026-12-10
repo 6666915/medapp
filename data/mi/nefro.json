@@ -37,10 +37,10 @@
       "caso": "Paciente con lesión renal aguda que, a pesar del tratamiento, presenta acidosis metabólica grave refractaria, edema pulmonar que no responde a diuréticos y alteración del estado de alerta con frote pericárdico.",
       "pregunta": "En la mnemotecnia AEIOU de diálisis urgente, ¿qué significa la 'I'?",
       "opciones": [
-        "Insuficiencia cardiaca",
-        "Infección",
-        "Intoxicaciones (dializables)",
-        "Isquemia"
+        "Insuficiencia cardiaca leve",
+        "Infección urinaria",
+        "Intoxicación dializable",
+        "Isquemia miocárdica"
       ],
       "correcta": 2,
       "pista": "Litio, metanol, etilenglicol, salicilatos…",
@@ -53,8 +53,8 @@
       "pregunta": "¿Cuál es la causa más probable y su tratamiento inicial?",
       "opciones": [
         "GN postestreptocócica; antibiótico",
-        "Enfermedad de cambios mínimos; corticoesteroides",
-        "Nefropatía por IgA; IECA",
+        "Cambios mínimos; corticoesteroides",
+        "Nefropatía por IgA; IECA y vigilar",
         "Nefropatía diabética; insulina"
       ],
       "correcta": 1,
@@ -67,9 +67,9 @@
       "caso": "Niño de 8 años, 2 semanas después de una faringoamigdalitis, presenta orina oscura, edema facial e hipertensión. Examen general de orina con cilindros eritrocitarios. C3 disminuido.",
       "pregunta": "¿Cuál es el diagnóstico más probable?",
       "opciones": [
-        "Nefropatía por IgA",
-        "Glomerulonefritis postestreptocócica",
-        "Síndrome de Alport",
+        "Nefropatía por IgA (Berger)",
+        "GN postestreptocócica",
+        "Síndrome de Alport hereditario",
         "Enfermedad de cambios mínimos"
       ],
       "correcta": 1,
@@ -82,14 +82,314 @@
       "caso": "Hombre de 60 años con diabetes e hipertensión. Su tasa de filtración glomerular estimada ha sido de 48 mL/min/1.73 m² en tres mediciones durante los últimos 5 meses, con albuminuria persistente.",
       "pregunta": "¿Qué criterio confirma enfermedad renal crónica según KDIGO?",
       "opciones": [
-        "Cualquier creatinina elevada en una sola medición",
-        "Alteración de la función o estructura renal por más de 3 meses",
-        "TFG menor de 15 mL/min",
-        "Necesidad de diálisis"
+        "Creatinina elevada en una sola medición",
+        "Daño o TFG baja por más de 3 meses",
+        "TFG menor de 15 mL/min en cualquier momento",
+        "Necesidad de diálisis en algún momento"
       ],
       "correcta": 1,
       "pista": "La palabra clave es 'crónica'.",
       "explicacion": "KDIGO define ERC como alteración de la estructura o función renal presente por más de 3 meses (p. ej., TFG < 60 mL/min/1.73 m² o albuminuria ≥ 30 mg/g). Este paciente está en G3a (TFG 45–59). La TFG < 15 es G5 (falla renal)."
+    },
+    {
+      "id": "nefro-c07",
+      "titulo": "Deshidratado y sin orinar",
+      "caso": "Hombre de 74 años con 3 días de diarrea y poca ingesta. PA 92/60, mucosas secas. Creatinina 2.3 mg/dL (basal 1.0), BUN/creatinina 28, sodio urinario 8 mEq/L, FENa 0.4 %.",
+      "pregunta": "¿Qué tipo de lesión renal aguda es?",
+      "opciones": [
+        "Prerrenal por hipovolemia",
+        "Necrosis tubular aguda isquémica",
+        "Posrenal por obstrucción",
+        "Nefritis intersticial aguda"
+      ],
+      "correcta": 0,
+      "pista": "El riñón está ahorrando sodio.",
+      "explicacion": "LRA prerrenal: el riñón sano retiene sodio y agua → FENa < 1 %, sodio urinario < 20, BUN/Cr > 20 y orina concentrada. Se corrige con volumen (cristaloides). En la necrosis tubular aguda el túbulo dañado pierde sodio: FENa > 2 %, sodio urinario > 40 y cilindros granulosos \"café lodoso\". Ojo: los diuréticos alteran la FENa (usar la FE de urea, < 35 % sugiere prerrenal)."
+    },
+    {
+      "id": "nefro-c08",
+      "titulo": "Cilindros café",
+      "caso": "Hombre de 66 años que estuvo 2 días en choque séptico. Ahora tiene oliguria, creatinina 4.1 mg/dL y FENa 3.5 %. El sedimento muestra cilindros granulosos pardos (\"café lodoso\").",
+      "pregunta": "¿Cuál es el diagnóstico?",
+      "opciones": [
+        "LRA prerrenal que responde a volumen",
+        "Necrosis tubular aguda",
+        "Glomerulonefritis rápidamente progresiva",
+        "Nefritis intersticial por fármacos"
+      ],
+      "correcta": 1,
+      "pista": "El túbulo ya no reabsorbe sodio.",
+      "explicacion": "Necrosis tubular aguda: causa más común de LRA intrínseca (isquemia por choque, nefrotóxicos como aminoglucósidos o contraste). FENa > 2 % y cilindros granulosos pigmentados. El manejo es de soporte: euvolemia, evitar nefrotóxicos, ajustar dosis y diálisis si hay criterios (AEIOU)."
+    },
+    {
+      "id": "nefro-c09",
+      "titulo": "Orina oscura después del gimnasio",
+      "caso": "Joven de 22 años tras una sesión extrema de sentadillas presenta dolor muscular intenso y orina color té. CPK 48,000 U/L. Tira reactiva positiva para sangre, pero el sedimento no muestra eritrocitos.",
+      "pregunta": "¿Cuál es la medida principal para proteger el riñón?",
+      "opciones": [
+        "Furosemida IV desde el inicio",
+        "Salina IV abundante",
+        "Restringir líquidos por el edema",
+        "Bicarbonato oral en casa"
+      ],
+      "correcta": 1,
+      "pista": "La mioglobina tapa y daña los túbulos.",
+      "explicacion": "Rabdomiólisis: la mioglobina da tira positiva para \"sangre\" sin eritrocitos en el sedimento. Causa necrosis tubular por toxicidad directa y obstrucción. Tratamiento: cristaloides IV agresivos para lograr una diuresis de ~200–300 mL/h, vigilar potasio, calcio y fósforo. La hiperkalemia es la complicación más peligrosa al inicio."
+    },
+    {
+      "id": "nefro-c10",
+      "titulo": "Fiebre y ronchas tras un antibiótico",
+      "caso": "Mujer de 45 años que hace 10 días inició un antibiótico betalactámico. Presenta fiebre, exantema, eosinofilia y creatinina que subió de 0.8 a 2.2 mg/dL. Leucocitos en orina con urocultivo negativo.",
+      "pregunta": "¿Cuál es el diagnóstico y el primer paso?",
+      "opciones": [
+        "Pielonefritis; cambiar de antibiótico",
+        "Nefritis intersticial aguda; suspender el fármaco",
+        "Glomerulonefritis lúpica; biopsia urgente",
+        "NTA isquémica; hemodiálisis"
+      ],
+      "correcta": 1,
+      "pista": "Fiebre + exantema + eosinofilia.",
+      "explicacion": "Nefritis intersticial aguda: reacción alérgica a fármacos (betalactámicos, AINE, IBP, sulfas, rifampicina). Tríada clásica (fiebre, exantema, eosinofilia) presente en una minoría; leucocituria estéril y cilindros leucocitarios. Lo más importante es suspender el fármaco; los corticoides se consideran si no mejora en pocos días."
+    },
+    {
+      "id": "nefro-c11",
+      "titulo": "Sodio de 118",
+      "caso": "Mujer de 70 años con náusea y confusión leve, sin crisis convulsivas. Na⁺ 118 mEq/L de evolución desconocida (más de 48 h). Euvolémica, osmolaridad urinaria alta y sodio urinario alto. Toma un ISRS.",
+      "pregunta": "¿Cuál es el límite de corrección del sodio en 24 horas?",
+      "opciones": [
+        "No hay límite si tiene síntomas",
+        "Subirlo máximo 8–10 mEq/L en 24 h",
+        "Llevarlo a 135 en las primeras 6 h",
+        "Subirlo 20 mEq/L el primer día"
+      ],
+      "correcta": 1,
+      "pista": "Una corrección rápida daña la mielina.",
+      "explicacion": "Hiponatremia crónica: corregir lento (máximo 8–10 mEq/L en 24 h; ~8 si hay alto riesgo: alcoholismo, desnutrición, hipokalemia) para evitar el síndrome de desmielinización osmótica. Si hay síntomas graves (convulsiones, coma): bolo de salina hipertónica al 3 % para subir 4–6 mEq/L. Aquí el cuadro sugiere SIADH por ISRS: restricción de líquidos y suspender el fármaco."
+    },
+    {
+      "id": "nefro-c12",
+      "titulo": "Hiponatremia y cáncer de pulmón",
+      "caso": "Hombre de 62 años, fumador, con carcinoma pulmonar de células pequeñas. Na⁺ 124 mEq/L, osmolaridad sérica baja, osmolaridad urinaria 480 mOsm/kg, sodio urinario 55 mEq/L, euvolémico, TSH y cortisol normales.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento inicial?",
+      "opciones": [
+        "Hipovolemia; solución salina",
+        "SIADH; restricción de líquidos",
+        "Insuficiencia suprarrenal; hidrocortisona",
+        "Polidipsia primaria; desmopresina"
+      ],
+      "correcta": 1,
+      "pista": "Orina concentrada con euvolemia.",
+      "explicacion": "SIADH: hiponatremia hipotónica euvolémica con orina inapropiadamente concentrada (> 100 mOsm/kg) y sodio urinario > 30, tras descartar hipotiroidismo e insuficiencia suprarrenal. Causas: tumores (células pequeñas), fármacos (ISRS, carbamazepina), enfermedad pulmonar o del SNC. Tratamiento: restricción de líquidos; luego tabletas de sal, urea o vaptanes."
+    },
+    {
+      "id": "nefro-c13",
+      "titulo": "Abuelita deshidratada con sodio alto",
+      "caso": "Mujer de 88 años con demencia, sin acceso fácil al agua, llega confusa. Na⁺ 158 mEq/L, signos de deshidratación.",
+      "pregunta": "¿Cómo se corrige?",
+      "opciones": [
+        "Salina hipertónica al 3 % IV",
+        "Agua libre, bajando ≤ 10–12 al día",
+        "Furosemida para eliminar el sodio",
+        "Bajarlo a 140 en las primeras 2 h"
+      ],
+      "correcta": 1,
+      "pista": "Le falta agua, no le sobra sal.",
+      "explicacion": "Hipernatremia: casi siempre déficit de agua en quien no puede beber (adultos mayores, lactantes). Se repone agua libre (VO, sonda o glucosado al 5 %; salina 0.9 % primero si hay choque). En la crónica, bajar el sodio ≤ 10–12 mEq/L en 24 h para evitar edema cerebral."
+    },
+    {
+      "id": "nefro-c14",
+      "titulo": "Calcio alto y huesos que duelen",
+      "caso": "Mujer de 68 años con estreñimiento, poliuria, confusión y dolor óseo. Calcio corregido 14.2 mg/dL, PTH suprimida, deshidratada.",
+      "pregunta": "¿Cuál es el tratamiento inicial?",
+      "opciones": [
+        "Furosemida IV como única medida",
+        "Salina IV + calcitonina y zoledronato",
+        "Calcio oral y vitamina D diarios",
+        "Restricción de líquidos estricta"
+      ],
+      "correcta": 1,
+      "pista": "Primero volumen.",
+      "explicacion": "Hipercalcemia grave (> 14 mg/dL): salina 0.9 % IV agresiva (la hipercalcemia causa diabetes insípida nefrogénica y deshidratación), calcitonina para efecto rápido (48 h) y zoledronato IV para efecto sostenido; denosumab si hay insuficiencia renal. La furosemida solo tras rehidratar y si hay sobrecarga. PTH suprimida → buscar cáncer (PTHrP, metástasis, mieloma)."
+    },
+    {
+      "id": "nefro-c15",
+      "titulo": "Anion gap alto",
+      "caso": "Paciente diabético con pH 7.18, HCO₃⁻ 10 mEq/L, Na⁺ 138, Cl⁻ 100.",
+      "pregunta": "¿Cuál es el anion gap y qué tipo de acidosis es?",
+      "opciones": [
+        "12; hiperclorémica",
+        "28; anion gap elevado",
+        "18; mixta respiratoria",
+        "8; no hay acidosis"
+      ],
+      "correcta": 1,
+      "pista": "AG = Na⁺ − (Cl⁻ + HCO₃⁻).",
+      "explicacion": "AG = 138 − (100 + 10) = 28 (normal ~8–12) → acidosis con anion gap elevado. Causas (GOLDMARK o MUDPILES): cetoacidosis, láctica, insuficiencia renal, metanol, etilenglicol, salicilatos, toluene/paracetamol (5-oxoprolina). Con AG normal (hiperclorémica): diarrea, acidosis tubular renal, salina en exceso."
+    },
+    {
+      "id": "nefro-c16",
+      "titulo": "Bebió anticongelante",
+      "caso": "Hombre de 35 años, intoxicado, con acidosis metabólica de anion gap elevado, brecha osmolar elevada y cristales de oxalato de calcio en orina.",
+      "pregunta": "¿Cuál es el antídoto?",
+      "opciones": [
+        "N-acetilcisteína",
+        "Fomepizol (o etanol) ± hemodiálisis",
+        "Naloxona",
+        "Bicarbonato como único tratamiento"
+      ],
+      "correcta": 1,
+      "pista": "Bloquea la alcohol deshidrogenasa.",
+      "explicacion": "Intoxicación por etilenglicol (anticongelante): acidosis con AG y brecha osmolar elevados, cristales de oxalato de calcio y lesión renal. El metanol daña la retina (ceguera). Tratamiento de ambos: fomepizol (inhibe la alcohol deshidrogenasa; el etanol es alternativa) y hemodiálisis si hay acidosis grave, daño de órgano o niveles altos."
+    },
+    {
+      "id": "nefro-c17",
+      "titulo": "Diarrea y cloro alto",
+      "caso": "Mujer de 40 años con 5 días de diarrea abundante. pH 7.28, HCO₃⁻ 14, Na⁺ 136, Cl⁻ 112.",
+      "pregunta": "¿Qué tipo de acidosis presenta?",
+      "opciones": [
+        "Anion gap elevado por cetosis",
+        "Hiperclorémica por diarrea",
+        "Respiratoria por hipoventilación",
+        "Alcalosis metabólica por vómito"
+      ],
+      "correcta": 1,
+      "pista": "Calcula el AG: 136 − (112 + 14).",
+      "explicacion": "AG = 10 (normal) → acidosis metabólica hiperclorémica. Causa más común: diarrea (pérdida intestinal de bicarbonato). El anion gap urinario ayuda a distinguirla de la acidosis tubular renal: negativo en diarrea (el riñón sí excreta amonio) y positivo en ATR distal."
+    },
+    {
+      "id": "nefro-c18",
+      "titulo": "Piedra en el uréter",
+      "caso": "Hombre de 38 años con dolor cólico intenso en flanco derecho irradiado a la ingle, hematuria microscópica y náusea. La TAC simple muestra un lito ureteral distal de 6 mm, sin hidronefrosis grave ni fiebre.",
+      "pregunta": "¿Cuál es el manejo inicial?",
+      "opciones": [
+        "Ureteroscopia urgente hoy",
+        "AINE + tamsulosina",
+        "Nefrectomía del lado afectado",
+        "Solo líquidos IV abundantes"
+      ],
+      "correcta": 1,
+      "pista": "Lito < 10 mm sin complicaciones.",
+      "explicacion": "Litiasis ureteral no complicada: AINE (mejor que opioides) y tamsulosina para facilitar la expulsión en litos de 5–10 mm distales. Estudio de elección: TAC simple. Urgencia urológica (derivar con catéter JJ o nefrostomía): lito con infección/fiebre, riñón único obstruido, LRA o dolor intratable. El lito más común es de oxalato de calcio."
+    },
+    {
+      "id": "nefro-c19",
+      "titulo": "Fiebre y dolor en el flanco",
+      "caso": "Mujer de 28 años, no embarazada, con fiebre de 39 °C, escalofríos, dolor lumbar izquierdo, puño percusión positiva y disuria. Tolera la vía oral y está estable.",
+      "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
+      "opciones": [
+        "Cistitis; nitrofurantoína 5 días",
+        "Pielonefritis; urocultivo y ceftriaxona",
+        "Litiasis renal; tamsulosina y AINE",
+        "Pielonefritis; nitrofurantoína oral"
+      ],
+      "correcta": 1,
+      "pista": "Afecta el riñón, no solo la vejiga.",
+      "explicacion": "Pielonefritis aguda: fiebre, dolor lumbar y puño percusión positiva. Siempre urocultivo. Tratamiento según resistencias locales: ceftriaxona (dosis inicial) seguida de una fluoroquinolona oral o un betalactámico/TMP-SMX según antibiograma. La nitrofurantoína y la fosfomicina NO sirven para pielonefritis (no alcanzan niveles en el riñón)."
+    },
+    {
+      "id": "nefro-c20",
+      "titulo": "Anemia en la ERC",
+      "caso": "Hombre de 60 años con ERC G4. Hb 8.9 g/dL, normocítica. Ferritina 50 ng/mL y saturación de transferrina 14 %.",
+      "pregunta": "¿Qué haces primero?",
+      "opciones": [
+        "Eritropoyetina de inmediato",
+        "Reponer hierro antes de la EPO",
+        "Transfundir 2 paquetes globulares",
+        "Dar ácido fólico como único manejo"
+      ],
+      "correcta": 1,
+      "pista": "Sin hierro, la EPO no funciona.",
+      "explicacion": "La anemia de la ERC se debe sobre todo a déficit de eritropoyetina, pero antes de dar agentes estimulantes de la eritropoyesis hay que reponer hierro si la ferritina es < 500 y la saturación < 30 %. Meta de Hb con EPO: no pasar de ~11.5 g/dL (más alto aumenta el riesgo de eventos cardiovasculares)."
+    },
+    {
+      "id": "nefro-c21",
+      "titulo": "Fósforo alto en la ERC",
+      "caso": "Paciente en hemodiálisis con fósforo 7.8 mg/dL, calcio bajo-normal y PTH muy elevada.",
+      "pregunta": "¿Qué trastorno presenta?",
+      "opciones": [
+        "Hiperparatiroidismo primario",
+        "Hiperparatiroidismo secundario",
+        "Hipoparatiroidismo autoinmune",
+        "Osteoporosis posmenopáusica"
+      ],
+      "correcta": 1,
+      "pista": "El riñón no elimina fósforo ni activa la vitamina D.",
+      "explicacion": "Alteración mineral y ósea de la ERC: retención de fósforo, menos calcitriol (vitamina D activa) e hipocalcemia → PTH alta (hiperparatiroidismo secundario). Manejo: dieta baja en fósforo, quelantes (sevelamer, carbonato de calcio), calcitriol o análogos y calcimiméticos (cinacalcet)."
+    },
+    {
+      "id": "nefro-c22",
+      "titulo": "Riñones gigantes",
+      "caso": "Hombre de 40 años con hipertensión, hematuria y dolor lumbar. Su padre se dializó a los 50 años. El ultrasonido muestra ambos riñones aumentados de tamaño con múltiples quistes.",
+      "pregunta": "¿Qué complicación extrarrenal debes buscar si hay antecedente familiar de hemorragia?",
+      "opciones": [
+        "Aneurismas cerebrales",
+        "Feocromocitoma bilateral",
+        "Cáncer de colon temprano",
+        "Coartación de la aorta"
+      ],
+      "correcta": 0,
+      "pista": "Hemorragia subaracnoidea en la familia.",
+      "explicacion": "Poliquistosis renal autosómica dominante (PKD1/PKD2): quistes renales bilaterales, HTA, hematuria y progresión a ERC. Se asocia a quistes hepáticos, aneurismas cerebrales (tamizar con angio-RM si hay antecedente familiar de hemorragia), prolapso mitral y divertículos. El tolvaptán enlentece la progresión en pacientes de alto riesgo."
+    },
+    {
+      "id": "nefro-c23",
+      "titulo": "Soplo abdominal",
+      "caso": "Mujer de 30 años con hipertensión de difícil control, soplo abdominal epigástrico y riñones asimétricos. La creatinina sube al iniciar enalapril.",
+      "pregunta": "¿Cuál es la causa más probable en una mujer joven?",
+      "opciones": [
+        "Aterosclerosis de la arteria renal",
+        "Displasia fibromuscular",
+        "Feocromocitoma",
+        "Coartación aórtica"
+      ],
+      "correcta": 1,
+      "pista": "Imagen \"en cuentas de rosario\".",
+      "explicacion": "Estenosis de la arteria renal: en mujeres jóvenes la causa típica es la displasia fibromuscular (imagen en cuentas de rosario; responde bien a angioplastia sin stent). En adultos mayores con factores de riesgo es aterosclerótica (tratamiento médico intensivo en la mayoría). Sospechar con HTA resistente, soplo abdominal, edema pulmonar súbito o creatinina que sube > 30 % con IECA/ARA-II."
+    },
+    {
+      "id": "nefro-c24",
+      "titulo": "Hemoptisis y hematuria",
+      "caso": "Hombre de 25 años con hemoptisis, hematuria con cilindros eritrocitarios y creatinina que subió de 1.0 a 3.8 mg/dL en 2 semanas. Anticuerpos anti-membrana basal glomerular positivos.",
+      "pregunta": "¿Cuál es el tratamiento?",
+      "opciones": [
+        "IECA y observar la evolución",
+        "Plasmaféresis + esteroide + ciclofosfamida",
+        "Antibióticos de amplio espectro",
+        "Hemodiálisis como único manejo"
+      ],
+      "correcta": 1,
+      "pista": "Hay que retirar los anticuerpos.",
+      "explicacion": "Enfermedad anti-MBG (síndrome de Goodpasture): anticuerpos contra el colágeno IV de la membrana basal de glomérulo y alvéolo → GN rápidamente progresiva (semilunas) + hemorragia pulmonar. Inmunofluorescencia lineal. Tratamiento urgente: plasmaféresis, corticoides y ciclofosfamida. Las vasculitis ANCA dan un cuadro parecido con inmunofluorescencia pauci-inmune."
+    },
+    {
+      "id": "nefro-c25",
+      "titulo": "Nefrótico en un adulto",
+      "caso": "Hombre de 55 años con edema, proteinuria de 9 g/24 h, albúmina 2.1 g/dL e hiperlipidemia. Anticuerpos anti-PLA2R positivos.",
+      "pregunta": "¿Cuál es la causa más probable?",
+      "opciones": [
+        "Enfermedad de cambios mínimos",
+        "Nefropatía membranosa",
+        "Nefropatía por IgA",
+        "Glomerulonefritis postestreptocócica"
+      ],
+      "correcta": 1,
+      "pista": "Anticuerpo contra el receptor de fosfolipasa A2.",
+      "explicacion": "Nefropatía membranosa: causa común de síndrome nefrótico en adultos; la forma primaria se asocia a anti-PLA2R. Tiene alto riesgo de trombosis (incluida la de vena renal). Buscar causas secundarias: cáncer, hepatitis B, lupus, fármacos. Cambios mínimos es la causa más común en niños; en adultos, la GEFS también es frecuente."
+    },
+    {
+      "id": "nefro-c26",
+      "titulo": "Lupus y proteinuria",
+      "caso": "Mujer de 26 años con lupus, edema, proteinuria de 3 g/24 h, hematuria con cilindros eritrocitarios, C3 y C4 bajos y anti-DNA alto.",
+      "pregunta": "¿Cuál es el paso siguiente?",
+      "opciones": [
+        "Solo hidroxicloroquina y vigilar",
+        "Biopsia renal",
+        "Hemodiálisis de inmediato",
+        "Esperar 6 meses y repetir"
+      ],
+      "correcta": 1,
+      "pista": "La clase cambia el tratamiento.",
+      "explicacion": "Nefritis lúpica: toda paciente con lupus y proteinuria > 0.5 g/día o sedimento activo requiere biopsia renal (clases I–VI; la IV, difusa, es la más común y grave). Tratamiento de las clases III–IV: corticoides + micofenolato o ciclofosfamida, más hidroxicloroquina en todos; se pueden agregar belimumab o un inhibidor de calcineurina."
     }
   ],
   "quiensoy": [
@@ -140,6 +440,38 @@
         "Lupus renal",
         "Cambios mínimos"
       ]
+    },
+    {
+      "id": "nefro-q04",
+      "respuesta": "SIADH",
+      "pistas": [
+        "Hago que retengas agua de más.",
+        "Tu sodio baja, pero no estás deshidratado.",
+        "Tu orina está concentrada cuando no debería.",
+        "Me provocan el cáncer de células pequeñas y los ISRS."
+      ],
+      "opciones": [
+        "Diabetes insípida",
+        "SIADH",
+        "Polidipsia primaria",
+        "Insuficiencia suprarrenal"
+      ]
+    },
+    {
+      "id": "nefro-q05",
+      "respuesta": "Rabdomiólisis",
+      "pistas": [
+        "Llego después del ejercicio extremo, aplastamiento o estatinas.",
+        "Tu CPK se va a las nubes.",
+        "Tu orina se pone color té.",
+        "La tira dice sangre, pero el microscopio no ve eritrocitos."
+      ],
+      "opciones": [
+        "Hemólisis",
+        "Rabdomiólisis",
+        "Glomerulonefritis",
+        "Litiasis renal"
+      ]
     }
   ],
   "flashcards": [
@@ -178,6 +510,24 @@
       "tipo": "concepto",
       "frente": "Estadios de ERC por TFG (KDIGO)",
       "reverso": "G1 ≥ 90 · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · G5 < 15 (mL/min/1.73 m²).\nERC = alteración > 3 meses."
+    },
+    {
+      "id": "nefro-f07",
+      "tipo": "concepto",
+      "frente": "LRA prerrenal vs NTA",
+      "reverso": "Prerrenal: FENa < 1 %, Na urinario < 20, BUN/Cr > 20, orina concentrada.\nNTA: FENa > 2 %, Na urinario > 40, cilindros granulosos \"café lodoso\"."
+    },
+    {
+      "id": "nefro-f08",
+      "tipo": "mnemotecnia",
+      "frente": "Anion gap elevado: GOLDMARK",
+      "reverso": "Glicoles (etilen/propilen) · Oxoprolina (paracetamol) · L-lactato · D-lactato · Metanol · Aspirina · Renal (uremia) · Ketonas\nAG = Na⁺ − (Cl⁻ + HCO₃⁻), normal 8–12."
+    },
+    {
+      "id": "nefro-f09",
+      "tipo": "concepto",
+      "frente": "Corrección del sodio",
+      "reverso": "Hiponatremia crónica: máximo 8–10 mEq/L en 24 h (desmielinización).\nSíntomas graves: salina al 3 % para subir 4–6 mEq/L.\nHipernatremia crónica: bajar ≤ 10–12 mEq/L en 24 h (edema cerebral)."
     }
   ]
 }

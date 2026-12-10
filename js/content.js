@@ -62,3 +62,10 @@ export function barajar(arr, r = Math.random) {
   }
   return a;
 }
+
+export async function elegir(casos, n) {
+  const store = await import('./store.js');
+  const a = barajar(casos).map((c, i) => ({ c, p: store.prioridad(c.id), i }));
+  a.sort((x, y) => x.p - y.p || x.i - y.i);
+  return a.slice(0, n).map((x) => x.c);
+}

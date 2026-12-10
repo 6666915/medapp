@@ -23,58 +23,13 @@
       "pregunta": "¿Está indicada una CPRE urgente?",
       "opciones": [
         "Sí, en toda pancreatitis biliar",
-        "No; la CPRE urgente se reserva para cuando hay colangitis (u obstrucción biliar persistente)",
-        "Sí, para prevenir recurrencia",
-        "No, nunca se hace CPRE en pancreatitis"
+        "No; solo si hay colangitis",
+        "Sí, para evitar que se repita",
+        "No, nunca se hace en pancreatitis"
       ],
       "correcta": 1,
       "pista": "¿Tiene colangitis?",
       "explicacion": "En pancreatitis biliar, la CPRE urgente solo está indicada si hay colangitis asociada (y se considera si hay obstrucción biliar persistente). Para evitar recurrencias, se hace colecistectomía en el mismo internamiento cuando la pancreatitis es leve."
-    },
-    {
-      "id": "gastro-c03",
-      "titulo": "Hierro de más",
-      "caso": "Hombre de 50 años con fatiga, artralgias en 2.ª y 3.ª metacarpofalángicas, piel bronceada y diabetes de reciente diagnóstico. Saturación de transferrina 68 %, ferritina 1,500 ng/mL.",
-      "pregunta": "¿Qué estudio confirma el diagnóstico más probable?",
-      "opciones": [
-        "Ceruloplasmina sérica",
-        "Prueba genética del gen HFE (C282Y)",
-        "Alfafetoproteína",
-        "Anticuerpos antimitocondriales"
-      ],
-      "correcta": 1,
-      "pista": "Piel bronceada + diabetes = 'diabetes bronceada'.",
-      "explicacion": "Hemocromatosis hereditaria: el tamizaje es saturación de transferrina > 45 % con ferritina elevada; se confirma con la mutación HFE (C282Y homocigota). El tratamiento son flebotomías periódicas."
-    },
-    {
-      "id": "gastro-c04",
-      "titulo": "Joven con temblor y hepatitis",
-      "caso": "Mujer de 19 años con hepatitis de causa no aclarada, temblor, cambios de conducta y un anillo café-dorado en la periferia de la córnea.",
-      "pregunta": "¿Qué perfil de laboratorio esperas?",
-      "opciones": [
-        "Ceruloplasmina baja y cobre urinario de 24 h elevado",
-        "Ceruloplasmina alta y cobre urinario bajo",
-        "Saturación de transferrina > 45 %",
-        "AFP muy elevada"
-      ],
-      "correcta": 0,
-      "pista": "El anillo es de Kayser-Fleischer.",
-      "explicacion": "Enfermedad de Wilson: falla en la excreción biliar de cobre (gen ATP7B). Ceruloplasmina baja, cobre urinario de 24 h elevado y anillo de Kayser-Fleischer. El cobre sérico total puede ser variable, por eso no es la mejor prueba. Tratamiento: quelantes (penicilamina, trientina) y zinc."
-    },
-    {
-      "id": "gastro-c05",
-      "titulo": "Nódulo en el cirrótico",
-      "caso": "Hombre de 63 años con cirrosis por hepatitis C. En su ultrasonido de vigilancia aparece un nódulo hepático nuevo de 3 cm.",
-      "pregunta": "¿Qué marcador tumoral se asocia al tumor más probable?",
-      "opciones": [
-        "CA 19-9",
-        "Antígeno carcinoembrionario",
-        "Alfafetoproteína (AFP)",
-        "CA-125"
-      ],
-      "correcta": 2,
-      "pista": "Carcinoma hepatocelular.",
-      "explicacion": "El hepatocarcinoma se asocia a AFP. Ojo: el diagnóstico en un cirrótico se hace con imagen dinámica (TC o RM con contraste: hiperrealce arterial con lavado). CA 19-9 se asocia a páncreas y vía biliar; ACE a colon."
     },
     {
       "id": "gastro-c06",
@@ -82,10 +37,10 @@
       "caso": "Mujer de 70 años que terminó clindamicina hace 5 días. Presenta 8 evacuaciones líquidas al día, fiebre y leucocitosis. Toxina de C. difficile positiva.",
       "pregunta": "¿Cuál es el tratamiento de elección?",
       "opciones": [
-        "Loperamida",
-        "Vancomicina oral (o fidaxomicina)",
-        "Vancomicina intravenosa",
-        "Ciprofloxacino"
+        "Loperamida para cortar la diarrea",
+        "Vancomicina oral o fidaxomicina",
+        "Vancomicina intravenosa 7 días",
+        "Ciprofloxacino oral 7 días"
       ],
       "correcta": 1,
       "pista": "La vancomicina IV no llega al colon.",
@@ -98,9 +53,9 @@
       "pregunta": "¿Cuál es la causa más probable?",
       "opciones": [
         "Hipertrigliceridemia",
-        "Hipercalcemia",
-        "Fármacos",
-        "Idiopática"
+        "Hipercalcemia por PTH alta",
+        "Fármacos (azatioprina)",
+        "Idiopática; sin causa"
       ],
       "correcta": 0,
       "pista": "Revisa los triglicéridos.",
@@ -143,9 +98,9 @@
       "pregunta": "¿Cuál es el riesgo principal y el seguimiento?",
       "opciones": [
         "Carcinoma epidermoide; ninguno",
-        "Adenocarcinoma de esófago; IBP y endoscopia de vigilancia periódica",
+        "Adenocarcinoma; IBP y vigilancia",
         "Linfoma MALT; erradicar H. pylori",
-        "Acalasia; dilatación"
+        "Acalasia secundaria; dilatación"
       ],
       "correcta": 1,
       "pista": "Metaplasia intestinal.",
@@ -173,9 +128,9 @@
       "pregunta": "¿Qué clasificación de Forrest es y qué se hace?",
       "opciones": [
         "Forrest III; solo IBP oral",
-        "Forrest IIa; tratamiento endoscópico + IBP IV",
+        "Forrest IIa; endoscopia + IBP IV",
         "Forrest Ib; cirugía de urgencia",
-        "Forrest IIc; alta"
+        "Forrest IIc; alta con IBP oral"
       ],
       "correcta": 1,
       "pista": "Vaso visible = alto riesgo de resangrado.",
@@ -187,29 +142,14 @@
       "caso": "Mujer de 45 años con úlcera duodenal y prueba de aliento positiva para H. pylori. Nunca ha recibido tratamiento de erradicación.",
       "pregunta": "¿Cuál es el esquema de primera línea recomendado?",
       "opciones": [
-        "IBP + claritromicina + amoxicilina 7 días",
-        "Cuádruple con bismuto: IBP + bismuto + tetraciclina + metronidazol por 14 días",
-        "Solo IBP 8 semanas",
-        "Levofloxacino + amoxicilina 5 días"
+        "Triple: IBP + claritromicina + amoxicilina",
+        "Cuádruple con bismuto por 14 días",
+        "Solo IBP a dosis doble por 8 semanas",
+        "Levofloxacino + amoxicilina por 5 días"
       ],
       "correcta": 1,
       "pista": "Por la resistencia a claritromicina.",
       "explicacion": "Por la alta resistencia a claritromicina (también en México), la primera línea es la terapia cuádruple con bismuto por 14 días (IBP + bismuto + tetraciclina + metronidazol). La triple con claritromicina solo si se confirma sensibilidad. Se confirma la erradicación ≥ 4 semanas después (prueba de aliento o antígeno en heces), con el IBP suspendido 2 semanas."
-    },
-    {
-      "id": "gastro-c14",
-      "titulo": "Várices que sangran",
-      "caso": "Hombre de 54 años con cirrosis alcohólica que llega con hematemesis abundante, PA 88/55 y FC 118.",
-      "pregunta": "Además de reanimación, ¿qué debes iniciar antes de la endoscopia?",
-      "opciones": [
-        "Omeprazol solo",
-        "Octreotida (o terlipresina) + antibiótico profiláctico (ceftriaxona)",
-        "Propranolol IV",
-        "Plasma fresco para INR normal"
-      ],
-      "correcta": 1,
-      "pista": "Vasoactivo y antibiótico.",
-      "explicacion": "Hemorragia variceal: vasoactivo (octreotida o terlipresina), ceftriaxona profiláctica (reduce infecciones y mortalidad) y transfusión restrictiva (Hb meta 7–8 g/dL; transfundir de más aumenta la presión portal). Endoscopia en las primeras 12 h con ligadura. Si falla: TIPS. Profilaxis secundaria: betabloqueador no selectivo (propranolol o carvedilol) + ligadura."
     },
     {
       "id": "gastro-c15",
@@ -217,10 +157,10 @@
       "caso": "Estudiante de 22 años que regresó de un viaje y tiene 4 evacuaciones acuosas al día sin sangre, sin fiebre, con cólico leve. Tolera la vía oral.",
       "pregunta": "¿Cuál es el manejo?",
       "opciones": [
-        "Ciprofloxacino 7 días",
-        "Hidratación oral; loperamida si es necesario",
-        "Metronidazol",
-        "Coprocultivo y hospitalización"
+        "Ciprofloxacino por 7 días",
+        "Hidratación oral ± loperamida",
+        "Metronidazol por 5 días",
+        "Coprocultivo y hospitalizar"
       ],
       "correcta": 1,
       "pista": "Leve y sin datos de invasión.",
@@ -247,10 +187,10 @@
       "caso": "Niño de 4 años que hace 7 días tuvo diarrea con sangre tras comer hamburguesa. Ahora está pálido, con orina escasa, plaquetas de 45,000, esquistocitos en el frotis y creatinina elevada.",
       "pregunta": "¿Cuál es el diagnóstico y qué NO se debe dar?",
       "opciones": [
-        "Púrpura de Henoch-Schönlein; esteroides",
-        "Síndrome hemolítico urémico por E. coli O157:H7; antibióticos",
-        "Apendicitis; analgésicos",
-        "Leucemia; transfusión"
+        "Henoch-Schönlein; esteroides",
+        "SHU por E. coli O157:H7; antibióticos",
+        "Apendicitis complicada; analgésicos",
+        "Leucemia aguda; transfusión"
       ],
       "correcta": 1,
       "pista": "Toxina Shiga.",
@@ -262,10 +202,10 @@
       "caso": "Mujer de 28 años con distensión, diarrea crónica, anemia ferropénica que no mejora con hierro oral y lesiones vesiculares pruriginosas en codos y rodillas.",
       "pregunta": "¿Qué estudio inicial pides?",
       "opciones": [
-        "Colonoscopia",
-        "Anticuerpos antitransglutaminasa tisular IgA + IgA total",
+        "Colonoscopia con biopsias",
+        "Antitransglutaminasa IgA + IgA total",
         "Prueba de aliento con lactulosa",
-        "Calprotectina fecal"
+        "Calprotectina fecal cuantitativa"
       ],
       "correcta": 1,
       "pista": "Dermatitis herpetiforme.",
@@ -277,9 +217,9 @@
       "caso": "Mujer de 29 años con dolor abdominal 2 días por semana desde hace 6 meses, que mejora con la evacuación, con evacuaciones más frecuentes y blandas. Sin sangrado, sin pérdida de peso, sin anemia ni síntomas nocturnos.",
       "pregunta": "¿Cuál es el diagnóstico más probable?",
       "opciones": [
-        "Enfermedad de Crohn",
-        "Síndrome de intestino irritable con predominio de diarrea",
-        "Cáncer de colon",
+        "Enfermedad de Crohn ileal",
+        "Intestino irritable con diarrea",
+        "Cáncer de colon derecho",
         "Enfermedad celiaca segura"
       ],
       "correcta": 1,
@@ -307,10 +247,10 @@
       "caso": "Mujer de 30 años con colitis ulcerosa extensa de actividad leve a moderada, con 4 evacuaciones al día con algo de sangre.",
       "pregunta": "¿Cuál es el tratamiento de inducción de primera línea?",
       "opciones": [
-        "Infliximab",
-        "Mesalazina (5-ASA) oral + rectal",
+        "Infliximab de entrada",
+        "Mesalazina oral + rectal",
         "Prednisona de por vida",
-        "Colectomía"
+        "Colectomía total"
       ],
       "correcta": 1,
       "pista": "Aminosalicilatos.",
@@ -323,9 +263,9 @@
       "pregunta": "¿Cuál es el manejo?",
       "opciones": [
         "Solo dieta líquida, sin antibiótico",
-        "Antibiótico IV + drenaje percutáneo guiado por imagen",
-        "Cirugía de Hartmann urgente",
-        "Colonoscopia inmediata"
+        "Antibiótico IV + drenaje percutáneo",
+        "Cirugía de Hartmann urgente hoy",
+        "Colonoscopia inmediata diagnóstica"
       ],
       "correcta": 1,
       "pista": "Hinchey I–II y absceso ≥ 3–4 cm.",
@@ -353,9 +293,9 @@
       "pregunta": "¿Cuál es el diagnóstico y el tratamiento?",
       "opciones": [
         "Síndrome de Lynch; colonoscopia anual",
-        "Poliposis adenomatosa familiar (gen APC); colectomía profiláctica",
-        "Síndrome de Peutz-Jeghers; observación",
-        "Pólipos hiperplásicos; nada"
+        "PAF (gen APC); colectomía profiláctica",
+        "Peutz-Jeghers; solo observación",
+        "Pólipos hiperplásicos; no hacer nada"
       ],
       "correcta": 1,
       "pista": "Más de 100 adenomas.",
@@ -367,10 +307,10 @@
       "caso": "Mujer de 42 años con obesidad que tiene dolor en hipocondrio derecho de 30 minutos a 2 horas después de comidas grasosas, que cede solo. Sin fiebre. El ultrasonido muestra litos vesiculares sin engrosamiento de la pared.",
       "pregunta": "¿Cuál es el tratamiento definitivo?",
       "opciones": [
-        "Ácido ursodesoxicólico",
+        "Ácido ursodesoxicólico por 6 meses",
         "Colecistectomía laparoscópica electiva",
-        "CPRE",
-        "Antibiótico"
+        "CPRE con esfinterotomía",
+        "Antibiótico oral y dieta baja en grasa"
       ],
       "correcta": 1,
       "pista": "Litiasis sintomática.",
@@ -382,9 +322,9 @@
       "caso": "Mujer de 50 años con dolor en hipocondrio derecho de 12 horas, fiebre de 38.5 °C, leucocitosis y signo de Murphy. El ultrasonido muestra litos, pared vesicular de 6 mm y líquido perivesicular.",
       "pregunta": "¿Cuál es el manejo?",
       "opciones": [
-        "Alta con analgésico",
-        "Antibiótico IV y colecistectomía laparoscópica temprana (en las primeras 72 h)",
-        "CPRE urgente",
+        "Alta con analgésico y dieta",
+        "Antibiótico y colecistectomía temprana",
+        "CPRE urgente con esfinterotomía",
         "Colecistectomía en 6 semanas siempre"
       ],
       "correcta": 1,
@@ -398,9 +338,9 @@
       "pregunta": "¿Necesitas TAC para el diagnóstico?",
       "opciones": [
         "Sí, siempre en las primeras 24 h",
-        "No: ya cumple 2 de 3 criterios (dolor típico + lipasa ≥ 3 veces)",
-        "Sí, porque la lipasa no sirve",
-        "No, pero necesita CPRE"
+        "No: ya cumple 2 de 3 criterios",
+        "Sí, porque la lipasa no es confiable",
+        "No, pero necesita CPRE de entrada"
       ],
       "correcta": 1,
       "pista": "Criterios de Atlanta.",
@@ -412,10 +352,10 @@
       "caso": "Mismo paciente con pancreatitis aguda, sin falla orgánica, PA normal.",
       "pregunta": "¿Cómo deben ser la hidratación y la alimentación?",
       "opciones": [
-        "Líquidos agresivos 20 mL/kg/h y ayuno 7 días",
-        "Hidratación moderada con Ringer lactato y dieta oral temprana cuando tolere (en 24–72 h)",
+        "Líquidos agresivos y ayuno 7 días",
+        "Ringer moderado y comer pronto",
         "Sin líquidos y nutrición parenteral",
-        "Antibiótico profiláctico"
+        "Antibiótico profiláctico y ayuno"
       ],
       "correcta": 1,
       "pista": "Estudio WATERFALL.",
@@ -428,9 +368,9 @@
       "pregunta": "¿Cuál es el manejo?",
       "opciones": [
         "Necrosectomía abierta inmediata",
-        "Antibiótico (carbapenémico) y, si no mejora, drenaje con abordaje escalonado (step-up), idealmente después de 4 semanas",
-        "Solo observación",
-        "Esteroides"
+        "Carbapenémico y drenaje escalonado",
+        "Solo observación y analgesia",
+        "Esteroides IV a dosis altas"
       ],
       "correcta": 1,
       "pista": "Necrosis infectada.",
@@ -442,10 +382,10 @@
       "caso": "Hombre de 68 años con ictericia progresiva sin dolor, prurito, coluria, acolia y pérdida de peso. Se palpa la vesícula, pero no duele.",
       "pregunta": "¿Qué signo es y qué sugiere?",
       "opciones": [
-        "Signo de Murphy; colecistitis",
-        "Signo de Courvoisier-Terrier; obstrucción maligna distal (cabeza de páncreas)",
-        "Signo de Cullen; pancreatitis hemorrágica",
-        "Signo de Grey Turner; ruptura de aorta"
+        "Murphy; colecistitis aguda",
+        "Courvoisier; cáncer de cabeza de páncreas",
+        "Cullen; pancreatitis hemorrágica",
+        "Grey Turner; ruptura de aorta abdominal"
       ],
       "correcta": 1,
       "pista": "Vesícula grande sin dolor + ictericia.",
@@ -453,38 +393,6 @@
     }
   ],
   "quiensoy": [
-    {
-      "id": "gastro-q01",
-      "respuesta": "Enfermedad de Wilson",
-      "pistas": [
-        "Soy genética y me manifiesto en jóvenes.",
-        "Afecto el hígado y el cerebro.",
-        "Bajo la ceruloplasmina.",
-        "Dejo un anillo de Kayser-Fleischer en tu córnea."
-      ],
-      "opciones": [
-        "Hemocromatosis",
-        "Enfermedad de Wilson",
-        "Hepatitis autoinmune",
-        "Déficit de alfa-1 antitripsina"
-      ]
-    },
-    {
-      "id": "gastro-q02",
-      "respuesta": "Hemocromatosis hereditaria",
-      "pistas": [
-        "Me acumulo en hígado, páncreas, corazón y piel.",
-        "Te pongo bronceado y te doy diabetes.",
-        "Mi saturación de transferrina es mayor a 45 %.",
-        "Me quitan con flebotomías."
-      ],
-      "opciones": [
-        "Hemocromatosis hereditaria",
-        "Enfermedad de Wilson",
-        "Porfiria",
-        "Talasemia"
-      ]
-    },
     {
       "id": "gastro-q03",
       "respuesta": "Colangitis aguda",
@@ -562,12 +470,6 @@
       "tipo": "mnemotecnia",
       "frente": "Charcot y Reynolds",
       "reverso": "Charcot (3): fiebre, ictericia, dolor en HCD.\nReynolds (5): Charcot + confusión + hipotensión."
-    },
-    {
-      "id": "gastro-f03",
-      "tipo": "concepto",
-      "frente": "Wilson vs hemocromatosis",
-      "reverso": "Wilson: cobre; ceruloplasmina ↓, cobre urinario ↑, anillo de Kayser-Fleischer, jóvenes.\nHemocromatosis: hierro; saturación de transferrina > 45 %, ferritina ↑, gen HFE, flebotomías."
     },
     {
       "id": "gastro-f04",
