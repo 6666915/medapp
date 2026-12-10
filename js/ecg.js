@@ -1,6 +1,6 @@
 const PXS = 100;
 const MV = 38;
-const DUR = 6;
+const DUR = 4;
 
 const g = (t, c, w, a) => a * Math.exp(-((t - c) ** 2) / (2 * w * w));
 
@@ -95,5 +95,5 @@ export function ecg(tipo) {
   let grid = '';
   for (let x = 0; x <= W; x += 4) grid += `<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="${x % 20 ? '#F9D3D3' : '#F0A3A3'}" stroke-width="${x % 20 ? 0.5 : 1}"/>`;
   for (let y = 0; y <= H; y += 4) grid += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="${y % 20 ? '#F9D3D3' : '#F0A3A3'}" stroke-width="${y % 20 ? 0.5 : 1}"/>`;
-  return `<svg class="ecg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Trazo de ECG">${grid}<path d="${d}" fill="none" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/><text x="6" y="14" font-size="11" font-weight="700" fill="#7F1D1D">DII · 25 mm/s · 10 mm/mV</text></svg>`;
+  return `<svg class="ecg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Trazo de ECG">${grid}<path d="${d}" fill="none" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/><text x="6" y="14" font-size="11" font-weight="700" fill="#7F1D1D">DII · 25 mm/s · 10 mm/mV</text></svg>`;
 }

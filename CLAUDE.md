@@ -10,6 +10,9 @@ PWA de estudio para medicina (estudiantes del ICB). HTML + CSS + JS puro con mó
 - `js/content.js` — carga `data/materias.json` y los JSON por sistema.
 - `js/mascota.js` — mascotas SVG (generadas del diseño); `mascota(tipo, estado, nivel, size)`.
 - `js/views/*` — pantallas. `quiz.js` corre todos los modos de preguntas (practica, reto, simulacro, repaso, mini, rescate).
+- `js/views/nuevos.js` — juegos v1: Paciente del día, Contrarreloj, Interpreta el estudio, Calcula el score, Ordena el manejo. Datos en `data/juegos/*.json`.
+- `js/ecg.js` (trazos de ECG en SVG generados por código), `js/sonido.js` (sonidos WebAudio), `js/compartir.js` (imagen del reto para compartir).
+- Simulacro = modo examen (reloj, sin vidas, respuestas al final). Repaso de errores espaciado 1-3-7 días (`srs` en el store).
 
 ## Reglas
 - Los `id` del contenido no se cambian nunca (el progreso se guarda por `id`).
